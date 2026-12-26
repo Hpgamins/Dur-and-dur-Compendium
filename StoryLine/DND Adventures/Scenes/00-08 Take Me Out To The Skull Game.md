@@ -5,11 +5,13 @@ id: 19fb919a-1d43-413e-b03a-52484fc656e5
 sequence: 8
 location: "[[Plains]]"
 status: minigame
-wordcount: 681
-charcount: 3664
+wordcount: 679
+charcount: 3654
 created: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-26
 subtitle: Minigame
+tags:
+  - "#Keenan"
 ---
 
 As the party travels, they hear a scream from over a hill.

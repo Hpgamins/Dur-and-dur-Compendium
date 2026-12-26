@@ -5,10 +5,12 @@ id: f241b73e-6973-40c1-b580-5b428aafda39
 sequence: 12
 location: "[[Urban]]"
 status: minigame
-wordcount: 1058
-charcount: 5892
+wordcount: 1059
+charcount: 5945
 created: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-26
+tags:
+  - "#Keenan"
 ---
 
 While enjoying drinks at the local tavern, the party notices a man stumbling up from the basement. As he opens the door, there is raucous shouting and cheering coming up from behind him.

@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "22b94a4c2f20aa1d",
+        "id": "6dd4af020c7637c8",
         "type": "tabs",
         "children": [
           {
-            "id": "598479d112559741",
+            "id": "3cd5d351f7836024",
             "type": "leaf",
             "state": {
               "type": "story-line-timeline",
@@ -18,12 +18,12 @@
             }
           },
           {
-            "id": "473c788f7e17df90",
+            "id": "c051077eff54321c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homebrew/placeholder.md",
+                "file": "Kompendium/placeholder.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -231,6 +231,16 @@
             "state": {
               "type": "DICE_ROLLER_VIEW",
               "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "da662eea5e98ba54",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
               "icon": "dices",
               "title": "Dice Tray"
             }
@@ -274,44 +284,45 @@
       "initiative-tracker:Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "473c788f7e17df90",
+  "active": "d73842b81665be86",
   "lastOpenFiles": [
-    "Test folder/Test folder.md",
+    "Players/Nanzi.md",
+    "Players/Mio.md",
+    "Players/Kai.md",
+    "Players/Connor.md",
+    "StoryLine/DND Adventures/Scenes/Act 5/05-17 test.md",
+    "StoryLine/DND Adventures/Scenes/Act 2/02-16 And this example shows phase 2 .md",
+    "StoryLine/DND Adventures/Scenes/Act 5",
+    "StoryLine/DND Adventures/Scenes/Act 1/01-15 Example for Phase system 1.md",
+    "Idea's for the world -Work in progress stuff-/Mechanics/Level up.md",
+    "World Map/Brassmarch Map v0.1.png",
+    "Idea's for the world -Work in progress stuff-/Setting/World setting.md",
+    "World Lore/Locations/placeholder.md",
+    "World Lore/Setting/placeholder.md",
+    "World Lore/Region/Cheshire.md",
+    "World Lore/Setting",
+    "Idea's for the world -Work in progress stuff-/Culture/Dominant species.md",
+    "Idea's for the world -Work in progress stuff-/Culture/Intergrater.md",
+    "World Lore/Towns/placeholder.md",
+    "World Lore/Region",
+    "Idea's for the world -Work in progress stuff-/Laws",
+    "Idea's for the world -Work in progress stuff-/Culture",
+    "Idea's for the world -Work in progress stuff-/Culture.md",
+    "Idea's for the world -Work in progress stuff-/Setting",
+    "Idea's for the world -Work in progress stuff-/Mechanics",
+    "Idea's for the world -Work in progress stuff-",
+    "StoryLine/DND Adventures/Notes/00-00 Untitled.md",
+    "Untitled.md",
+    "World Map/Dnd map wonderquest file.wonderdraft_map",
     "Homebrew/placeholder.md",
-    "Test folder",
+    "World Map",
+    "Test folder/Test folder.md",
     "Kompendium/placeholder.md",
     "StoryLine/DND Adventures/Codex/Characters/placeholder.md",
     "StoryLine/DND Adventures/Codex/placeholder.md",
     "StoryLine/DND Adventures/Codex/Locations/placeholder.md",
-    "StoryLine/DND Adventures/System/codex-digests.json",
     "StoryLine/DND Adventures/Encounters/Encounters Link.md",
     "StoryLine/DND Adventures/Encounters/Completed Encounters.md",
-    "StoryLine/DND Adventures/Notes/placeholder.md",
-    "StoryLine/DND Adventures/Research/placeholder.md",
-    "StoryLine/DND Adventures/SceneNotes/placeholder.md",
-    "StoryLine/DND Adventures/Scenes/00-14 Get Lucky with Lute Boxes.md",
-    "StoryLine/DND Adventures/Scenes/placeholder.md",
-    "StoryLine/DND Adventures/System/placeholder.md",
-    "World Lore/Cities/placeholder.md",
-    "World Lore/Culture/placeholder.md",
-    "World Lore/History/placeholder.md",
-    "World Lore/Landmarks/placeholder.md",
-    "World Lore/Laws/placeholder.md",
-    "World Lore/Locations/placeholder.md",
-    "World Lore/Society/placeholder.md",
-    "World Lore/Towns/placeholder.md",
-    "Players/Mio.md",
-    "Players/Kai.md",
-    "Players/Connor.md",
-    "StoryLine/DND Adventures/Archive/placeholder.md",
-    "Dur and dur Compendium",
-    "World Lore/Laws",
-    "World Lore/History",
-    "World Lore/Locations",
-    "World Lore/Landmarks",
-    "World Lore/Society",
-    "World Lore/Culture",
-    "World Lore/Towns",
     "Pasted image 20261224183827.png",
     "Untitled.canvas",
     "Nemeia.png"
