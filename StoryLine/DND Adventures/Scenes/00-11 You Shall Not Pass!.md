@@ -5,10 +5,12 @@ id: a50a71ee-27d3-47ec-a319-d4dedbb9c6f4
 sequence: 11
 location: "[[Plains]]"
 status: side_quest
-wordcount: 1157
-charcount: 6882
+wordcount: 1158
+charcount: 6927
 created: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-26
+tags:
+  - "#Keenan"
 ---
 
 A balor needs help finishing his final project if he hopes to graduate

@@ -8,7 +8,9 @@ status: side_quest
 wordcount: 634
 charcount: 3703
 created: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-26
+tags:
+  - "#Keenan"
 ---
 
 As the party arrives in a city, they struggle to navigate through the streets because of ankle-deep piles of discarded toy lutes. If the players stop to investigate, they will determine that these lutes, although some may have variations in patterns or designs, are largely unremarkable and cheap in construction.
