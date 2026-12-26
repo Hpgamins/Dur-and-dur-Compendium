@@ -1,0 +1,310 @@
+{
+  "main": {
+    "id": "5182de467b6798af",
+    "type": "split",
+    "children": [
+      {
+        "id": "22b94a4c2f20aa1d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "598479d112559741",
+            "type": "leaf",
+            "state": {
+              "type": "story-line-timeline",
+              "state": {},
+              "icon": "clock",
+              "title": "StoryLine - DND Adventures"
+            }
+          },
+          {
+            "id": "e53d23d71668a60d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "00-08 Take Me Out To The Skull Game"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f19b460bb186f801",
+    "type": "split",
+    "children": [
+      {
+        "id": "af35bc56c4be37c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d73842b81665be86",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a8112ded7f7531a9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c1acdefa598536dc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "b51705e534cb2867",
+            "type": "leaf",
+            "state": {
+              "type": "story-line-navigator",
+              "state": {},
+              "icon": "compass",
+              "title": "StoryLine navigator"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 301.5
+  },
+  "right": {
+    "id": "d577ce3c637cef10",
+    "type": "split",
+    "children": [
+      {
+        "id": "1eb61f62cbf857f9",
+        "type": "tabs",
+        "dimension": 85.63218390804597,
+        "children": [
+          {
+            "id": "05b4f45774e5e013",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "35fa39e7e48f0752",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "cd64a8cd541f408d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8045d4cbd8181029",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "647b52a46e9b302d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "baf4e7770222c3d5",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
+          },
+          {
+            "id": "762d391982dc904f",
+            "type": "leaf",
+            "state": {
+              "type": "story-line-scene-inspector",
+              "state": {},
+              "icon": "file-search",
+              "title": "Scene details"
+            }
+          },
+          {
+            "id": "d1fab5e0b7791a99",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-view",
+              "state": {},
+              "icon": "dices",
+              "title": "Initiative Tracker"
+            }
+          }
+        ],
+        "currentTab": 6
+      },
+      {
+        "id": "7c8c3529692c0519",
+        "type": "tabs",
+        "dimension": 14.367816091954023,
+        "children": [
+          {
+            "id": "c296c6e372b26226",
+            "type": "leaf",
+            "state": {
+              "type": "fantasy-statblocks-creature-pane",
+              "state": {},
+              "icon": "skull",
+              "title": "Combatant"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 524.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "onednd-character-sheet:Create Character sheet": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "storyline:StoryLine projects": false,
+      "initiative-tracker:Initiative Tracker Encounter Builder": false
+    }
+  },
+  "active": "e53d23d71668a60d",
+  "lastOpenFiles": [
+    "Dur and dur Compendium",
+    "StoryLine/DND Adventures/Scenes/00-14 Get Lucky with Lute Boxes.md",
+    "World Lore/Laws",
+    "World Lore/History",
+    "World Lore/Locations",
+    "World Lore/Landmarks",
+    "society.md",
+    "StoryLine/DND Adventures/World Lore/Untitled.md",
+    "World Lore/Society",
+    "World Lore/Culture",
+    "World Lore/Towns",
+    "World Lore/Cities",
+    "World Lore",
+    "Kompendium/Test.md",
+    "Kompendium/Character Sheet Data/abc9724d/Defenses.md",
+    "Kompendium/Character Sheet Data/abc9724d/Conditions.md",
+    "Kompendium/Character Sheet Data/abc9724d/Features.md",
+    "Kompendium/Character Sheet Data/abc9724d/Abilities.md",
+    "Kompendium/Character Sheet Data/abc9724d",
+    "example-vault/Monsters/Adult Blue Dragon.md",
+    "example-vault/Monsters/Adult Black Dragon.md",
+    "Encounter test.md",
+    "example-vault/Monsters/Killer Whale.md",
+    "example-vault/Monsters/Young Copper Dragon.md",
+    "example-vault/Monsters/Young Black Dragon.md",
+    "Test.md",
+    "example-vault/Spells/Cantrips/Dancing Lights.md",
+    "StoryLine/DND Adventures/DND Adventures.md",
+    "example-vault/Monsters/Iron Golem.md",
+    "example-vault/Monsters/Kobold Warrior.md",
+    "example-vault/Monsters/Kai.md",
+    "example-vault/Monsters/Aboleth.md",
+    "example-vault/Monsters/Adult Brass Dragon.md",
+    "StoryLine/DND Adventures/Scenes/00-09 The Cake is a Lie.md",
+    "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+    "StoryLine/DND Adventures/Encounters/Completed Encounters.md",
+    "Pasted image 20261224183827.png",
+    "Untitled.canvas",
+    "Nemeia.png"
+  ]
+}

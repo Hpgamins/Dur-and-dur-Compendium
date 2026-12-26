@@ -1,0 +1,58 @@
+{
+  "newCharacterFolder": "Kompendium",
+  "exportFolder": "Character Exports",
+  "itemLibraryFolder": "example-vault/Items",
+  "featLibraryFolder": "example-vault/Conditions",
+  "monsterLibraryFolder": "example-vault/Monsters",
+  "spellLibraryFolder": "example-vault/Spells",
+  "partyGroups": [
+    {
+      "id": "my1tn4uwugc1e9",
+      "name": "New Party",
+      "members": []
+    }
+  ],
+  "atlasSync": true,
+  "atlasSpellText": false,
+  "homebrewDataFolder": "Homebrew",
+  "nonSrdDataFolder": ".obsidian/plugins/onednd-character-sheet/nonsrd-data",
+  "nonSrdClasses": [],
+  "nonSrdSubclasses": [],
+  "nonSrdRaces": [],
+  "nonSrdAncestries": [],
+  "nonSrdFeatures": [],
+  "nonSrdBackgrounds": [],
+  "dataFolder": "Kompendium/Character Sheet Data",
+  "newCharacterIcon": "FasUser",
+  "diceRollerEnabled": true,
+  "mobileHomebrewCreationEnabled": true,
+  "customSections": [
+    {
+      "heading": "Backstory",
+      "content": "Write the character's backstory here."
+    },
+    {
+      "heading": "DnD Beyond",
+      "content": "<iframe src=\"\" allow=\"fullscreen\" allowfullscreen=\"\" style=\"height: 100%; width: 100%; aspect-ratio: 1 / 1;\"></iframe>"
+    },
+    {
+      "heading": "Life Events",
+      "content": "- "
+    },
+    {
+      "heading": "Cíle",
+      "content": "- "
+    },
+    {
+      "heading": "Plány DM",
+      "content": "- "
+    }
+  ],
+  "homebrewClasses": [],
+  "classFeatureOverrides": {},
+  "homebrewSubclasses": [],
+  "homebrewRaces": [],
+  "homebrewAncestries": [],
+  "homebrewFeatures": [],
+  "homebrewBackgrounds": []
+}

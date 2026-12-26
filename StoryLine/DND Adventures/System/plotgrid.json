@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "id": "r-my20840l-l3koae",
+      "label": "Nanzi's Quests",
+      "height": 80,
+      "bgColor": ""
+    }
+  ],
+  "columns": [
+    {
+      "id": "c-my20as6w-z9xb1y",
+      "label": "Col 3",
+      "width": 160,
+      "bgColor": ""
+    },
+    {
+      "id": "c-my20asgp-9ho3w5",
+      "label": "Col 4",
+      "width": 160,
+      "bgColor": ""
+    }
+  ],
+  "cells": {
+    "r-my20840l-l3koae-c-my20as6w-z9xb1y": {
+      "id": "r-my20840l-l3koae-c-my20as6w-z9xb1y",
+      "content": "",
+      "bgColor": "",
+      "textColor": "",
+      "bold": false,
+      "italic": false,
+      "align": "center"
+    },
+    "r-my20840l-l3koae-c-my20asgp-9ho3w5": {
+      "id": "r-my20840l-l3koae-c-my20asgp-9ho3w5",
+      "content": "",
+      "bgColor": "",
+      "textColor": "",
+      "bold": false,
+      "italic": false,
+      "align": "center"
+    }
+  },
+  "zoom": 1,
+  "stickyHeaders": false,
+  "labelColumnWidth": 110,
+  "collapsedSections": {}
+}
