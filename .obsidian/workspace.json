@@ -18,12 +18,12 @@
             }
           },
           {
-            "id": "e53d23d71668a60d",
+            "id": "473c788f7e17df90",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "file": "Homebrew/placeholder.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00-08 Take Me Out To The Skull Game"
+              "title": "placeholder"
             }
           }
         ],
@@ -103,8 +103,7 @@
               "title": "StoryLine navigator"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -202,8 +201,8 @@
             "state": {
               "type": "DICE_ROLLER_VIEW",
               "state": {},
-              "icon": "dices",
-              "title": "Dice Tray"
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
             }
           },
           {
@@ -222,8 +221,18 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
+              "icon": "lucide-ghost",
+              "title": "initiative-tracker-view"
+            }
+          },
+          {
+            "id": "26824be394705362",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
               "icon": "dices",
-              "title": "Initiative Tracker"
+              "title": "Dice Tray"
             }
           }
         ],
@@ -260,49 +269,49 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "onednd-character-sheet:Create Character sheet": false,
-      "obsidian-5e-statblocks:Open Creature pane": false,
       "storyline:StoryLine projects": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false
     }
   },
-  "active": "e53d23d71668a60d",
+  "active": "473c788f7e17df90",
   "lastOpenFiles": [
-    "Dur and dur Compendium",
+    "Test folder/Test folder.md",
+    "Homebrew/placeholder.md",
+    "Test folder",
+    "Kompendium/placeholder.md",
+    "StoryLine/DND Adventures/Codex/Characters/placeholder.md",
+    "StoryLine/DND Adventures/Codex/placeholder.md",
+    "StoryLine/DND Adventures/Codex/Locations/placeholder.md",
+    "StoryLine/DND Adventures/System/codex-digests.json",
+    "StoryLine/DND Adventures/Encounters/Encounters Link.md",
+    "StoryLine/DND Adventures/Encounters/Completed Encounters.md",
+    "StoryLine/DND Adventures/Notes/placeholder.md",
+    "StoryLine/DND Adventures/Research/placeholder.md",
+    "StoryLine/DND Adventures/SceneNotes/placeholder.md",
     "StoryLine/DND Adventures/Scenes/00-14 Get Lucky with Lute Boxes.md",
+    "StoryLine/DND Adventures/Scenes/placeholder.md",
+    "StoryLine/DND Adventures/System/placeholder.md",
+    "World Lore/Cities/placeholder.md",
+    "World Lore/Culture/placeholder.md",
+    "World Lore/History/placeholder.md",
+    "World Lore/Landmarks/placeholder.md",
+    "World Lore/Laws/placeholder.md",
+    "World Lore/Locations/placeholder.md",
+    "World Lore/Society/placeholder.md",
+    "World Lore/Towns/placeholder.md",
+    "Players/Mio.md",
+    "Players/Kai.md",
+    "Players/Connor.md",
+    "StoryLine/DND Adventures/Archive/placeholder.md",
+    "Dur and dur Compendium",
     "World Lore/Laws",
     "World Lore/History",
     "World Lore/Locations",
     "World Lore/Landmarks",
-    "society.md",
-    "StoryLine/DND Adventures/World Lore/Untitled.md",
     "World Lore/Society",
     "World Lore/Culture",
     "World Lore/Towns",
-    "World Lore/Cities",
-    "World Lore",
-    "Kompendium/Test.md",
-    "Kompendium/Character Sheet Data/abc9724d/Defenses.md",
-    "Kompendium/Character Sheet Data/abc9724d/Conditions.md",
-    "Kompendium/Character Sheet Data/abc9724d/Features.md",
-    "Kompendium/Character Sheet Data/abc9724d/Abilities.md",
-    "Kompendium/Character Sheet Data/abc9724d",
-    "example-vault/Monsters/Adult Blue Dragon.md",
-    "example-vault/Monsters/Adult Black Dragon.md",
-    "Encounter test.md",
-    "example-vault/Monsters/Killer Whale.md",
-    "example-vault/Monsters/Young Copper Dragon.md",
-    "example-vault/Monsters/Young Black Dragon.md",
-    "Test.md",
-    "example-vault/Spells/Cantrips/Dancing Lights.md",
-    "StoryLine/DND Adventures/DND Adventures.md",
-    "example-vault/Monsters/Iron Golem.md",
-    "example-vault/Monsters/Kobold Warrior.md",
-    "example-vault/Monsters/Kai.md",
-    "example-vault/Monsters/Aboleth.md",
-    "example-vault/Monsters/Adult Brass Dragon.md",
-    "StoryLine/DND Adventures/Scenes/00-09 The Cake is a Lie.md",
-    "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
-    "StoryLine/DND Adventures/Encounters/Completed Encounters.md",
     "Pasted image 20261224183827.png",
     "Untitled.canvas",
     "Nemeia.png"
