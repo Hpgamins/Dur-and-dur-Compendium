@@ -11,6 +11,7 @@ created: 2026-12-24
 modified: 2026-12-26
 tags:
   - "#Keenan"
+  - "#Level 1-3"
 ---
 
 This is a follow-up to another Omikyr related encounter, The Buck Stops Here.

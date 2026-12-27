@@ -1,0 +1,3 @@
+The Northern most region of [[Brassmarch]], home of the [[Dwarves]] and the [[Khazad Imperium]] 
+In the past it was an ordinary region like any other in the continent, however after years of industrial exploitation it has become a wasteland, very little vegetation grows and it is defined by it's stained appearance, this is also the hive of the Imperial [[Slavery]] camps used to further the dwarves agenda's 
+#WorldLore #Keenan #Region 

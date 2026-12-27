@@ -1,2 +1,2 @@
 Steam punk high fantasy divination world
-#mio #Nanzi
+#mio #Nanzi #idea

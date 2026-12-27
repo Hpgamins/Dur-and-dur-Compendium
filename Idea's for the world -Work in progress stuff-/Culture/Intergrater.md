@@ -24,4 +24,4 @@ I'm still fleshing out the idea and working through the implications, but I want
 
 Not saying it has to be an integral part of the story btw. Although I think if it was it would make our game play really interesting/harder. Because it would mean one cant cast without the acquisition of an artifact if your character isn't natrual born.
 
-#culture #Nanzi 
+#culture #Nanzi  #idea

@@ -1,0 +1,5 @@
+Blackships are the primary method of the [[Khazad Imperium|Empire]] to collect their manpower resources from their [[Vassal States]].
+
+Blackships are [[Skyships]] colored with a dark black stain that are used to collect children from the various regions, these children are specifically chosen as they have aptitudes in different fields that can be used within either the [[Administration]] or within the [[Loyalist]] legions of the Empire, the children are collected and often never return to their homeland, and are believed to be brought to the [[Dwarves|dwarven]] homeland of [[Khazad-dûm]] in the city of [[Middlesteel]] where they are either trained to join the ranks of the Imperium, or are [[Slavery|enslaved]] and work in the [[Dwarven Mines|Great Dwarven Mines]]
+ 
+ #Keenan #History #culture #Dwarf #WorldLore #History 

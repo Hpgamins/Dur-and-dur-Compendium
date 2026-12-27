@@ -5,15 +5,15 @@ id: 7315cddc-f684-498d-a238-ebc2d936f951
 sequence: 9
 location: "[[Dungeon]]"
 status: minigame
-wordcount: 2253
-charcount: 13022
+wordcount: 2252
+charcount: 13014
 created: 2026-12-24
 modified: 2026-12-26
 tags:
   - "#Keenan"
+  - "#level 4-7"
 ---
 
-Summary
 Players participate in a magical “study” that involves using a pair or portal-making wands to navigate challenges. As they progress, the rooms involve more and more morally questionable tests (robberies, destruction, etc.), culminating in the players receiving a cake (that is actually a ferocious mimic) and facing off with the witch Gladys.
 
 Hook

@@ -8,4 +8,5 @@ Side note:
 
 Whispers have it the first integrater hailed from these very woods, and the 5th of his highly coveted journals can be found deep in her bosom.
 
-#Location #Region #Nanzi 
+#Region #Nanzi #WorldLore
+
