@@ -12,6 +12,7 @@ modified: 2026-12-26
 subtitle: Minigame
 tags:
   - "#Keenan"
+  - "#level 4-7"
 ---
 
 As the party travels, they hear a scream from over a hill.

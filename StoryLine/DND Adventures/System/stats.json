@@ -1,18 +1,25 @@
 {
   "writingTrackerData": {
     "history": {
-      "2026-12-24": 6689
+      "2026-12-24": 6689,
+      "2026-12-26": 2474
     },
     "characterHistory": {
-      "2026-12-24": 46416
+      "2026-12-24": 46416,
+      "2026-12-26": 14010
     },
     "revisionHistory": {
-      "2026-12-24": 7325
+      "2026-12-24": 7325,
+      "2026-12-26": 2476
     },
     "changeHistory": {
       "2026-12-24": {
         "added": 548,
         "deleted": 5
+      },
+      "2026-12-26": {
+        "added": 1,
+        "deleted": 1
       }
     },
     "projectDeadlineIncludeWeekends": false,
