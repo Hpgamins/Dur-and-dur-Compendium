@@ -1,0 +1,3223 @@
+{
+  "schemaVersion": 253,
+  "characterId": "481157d6-8a00-4b71-bb48-e630ebc70bba",
+  "revision": 10,
+  "createdAt": "2026-12-27T15:34:47.058Z",
+  "updatedAt": "2026-12-27T15:39:25.112Z",
+  "rulesContext": {
+    "defaultEdition": "2024",
+    "allowMixedEditions": true,
+    "houseRules": {
+      "dyingExhaustion": "standard",
+      "unarmedDamage": "standard"
+    },
+    "contentRoots": []
+  },
+  "identity": {
+    "name": "Tests",
+    "playerName": "",
+    "pronouns": "",
+    "campaign": "",
+    "status": "Active",
+    "portraitPath": "",
+    "portraitPosition": {
+      "x": 50,
+      "y": 50,
+      "zoom": 100
+    }
+  },
+  "build": {
+    "abilityGeneration": {
+      "method": null
+    },
+    "leveling": {
+      "mode": "milestone",
+      "experiencePoints": 0
+    },
+    "species": {
+      "id": "7c47c254-ef36-43df-b528-5fb593cdcb19",
+      "name": "Human",
+      "edition": "2024",
+      "size": "Medium",
+      "source": {
+        "provider": "vault-markdown",
+        "sourceId": "srd-2024:races:human",
+        "edition": "2024",
+        "documentPath": "@dnd5e-srd/2024/races/human.md",
+        "revision": "6",
+        "contentHash": null
+      },
+      "appliedEffects": {
+        "abilityBonuses": {},
+        "speeds": {
+          "walk": 30,
+          "fly": 0,
+          "swim": 0,
+          "climb": 0,
+          "burrow": 0
+        },
+        "senses": {
+          "darkvision": 0,
+          "blindsight": 0,
+          "tremorsense": 0,
+          "truesight": 0
+        }
+      }
+    },
+    "background": {
+      "id": "0c65068a-1092-4206-b17b-fa440a85d9c8",
+      "name": "Soldier",
+      "edition": "2024",
+      "source": {
+        "provider": "vault-markdown",
+        "sourceId": "srd-2024:backgrounds:soldier",
+        "edition": "2024",
+        "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+        "revision": "6",
+        "contentHash": null
+      },
+      "appliedEffects": {
+        "abilityBonuses": {
+          "dexterity": 1,
+          "strength": 1,
+          "constitution": 1
+        },
+        "speeds": {
+          "walk": 0,
+          "fly": 0,
+          "swim": 0,
+          "climb": 0,
+          "burrow": 0
+        },
+        "senses": {
+          "darkvision": 0,
+          "blindsight": 0,
+          "tremorsense": 0,
+          "truesight": 0
+        }
+      }
+    },
+    "classInstances": [
+      {
+        "id": "e3c05b09-a170-4af9-9e34-37903c844a31",
+        "name": "Barbarian",
+        "subclassName": "",
+        "subclassSource": null,
+        "edition": "2024",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        }
+      }
+    ],
+    "levelHistory": [
+      {
+        "id": "286843f4-d15a-4ec6-bbae-6f25a4e06ca8",
+        "level": 1,
+        "classInstanceId": "e3c05b09-a170-4af9-9e34-37903c844a31",
+        "choices": [
+          "c464106c-f8fd-46a8-9833-8e4521085c8f",
+          "51083aa1-9510-4e4b-a7ac-87454ca5e83b"
+        ],
+        "hitPoints": {
+          "method": "maximum",
+          "dieSize": 12,
+          "dieValue": 12
+        }
+      }
+    ],
+    "choices": [
+      {
+        "id": "c464106c-f8fd-46a8-9833-8e4521085c8f",
+        "key": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "value": {
+          "skills": [
+            "Animal Handling",
+            "Nature"
+          ]
+        }
+      },
+      {
+        "id": "51083aa1-9510-4e4b-a7ac-87454ca5e83b",
+        "key": "class:e3c05b09-a170-4af9-9e34-37903c844a31:level:1:features",
+        "value": {
+          "level": 1,
+          "selections": [
+            {
+              "name": "Rage",
+              "choices": {}
+            },
+            {
+              "name": "Unarmored Defense",
+              "choices": {}
+            },
+            {
+              "name": "Weapon Mastery",
+              "choices": {
+                "weapon-mastery": [
+                  "Battleaxe",
+                  "Greatsword"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "8536bef5-e099-4f6c-9abd-538d57501122",
+        "key": "species:selection",
+        "value": {
+          "values": {
+            "size": [
+              "Medium"
+            ],
+            "skillful-skills": [
+              "Acrobatics"
+            ]
+          },
+          "abilityBonuses": {},
+          "featureOverrides": {
+            "resourceful": {
+              "actionActivation": null,
+              "uses": null,
+              "buildNotesMarkdown": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "4d30d4e0-f713-41d0-861b-17be338d52e8",
+        "key": "background:selection",
+        "value": {
+          "values": {},
+          "abilityBonuses": {
+            "dexterity": 1,
+            "strength": 1,
+            "constitution": 1
+          },
+          "featureOverrides": {}
+        }
+      }
+    ],
+    "advancements": [
+      {
+        "id": "ab4025f1-628a-43fd-9672-e7be242ee1ad",
+        "identity": "vault-markdown|srd-2024:races:human|2024|species|7c47c254-ef36-43df-b528-5fb593cdcb19|feat:versatile:1|restricted-capability|feat|1",
+        "type": "restricted-capability",
+        "catalogueKind": "feat",
+        "acquisitionSource": "species",
+        "sourceOwnerId": "7c47c254-ef36-43df-b528-5fb593cdcb19",
+        "sourceFeatureKey": "feat:versatile:1",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "edition": "2024",
+        "selection": {
+          "minimum": 1,
+          "maximum": 1
+        },
+        "constraints": {
+          "allowedEditions": [
+            "2024"
+          ],
+          "allowedCategories": [
+            "origin"
+          ],
+          "allowedSourceIdentities": [],
+          "allowRepeatedSource": false
+        },
+        "resolution": {
+          "kind": "capability-selections",
+          "acquisitions": [
+            {
+              "id": "ed0f9364-81fd-4d98-8812-3c326a4c10cb",
+              "sourceIdentity": "vault-markdown|srd-2024:feat:alert|2024",
+              "catalogueKind": "feat",
+              "name": "Alert",
+              "category": "origin",
+              "edition": "2024",
+              "source": {
+                "provider": "vault-markdown",
+                "sourceId": "srd-2024:feat:alert",
+                "edition": "2024",
+                "documentPath": "@dnd5e-srd/2024/feats/alert.md",
+                "revision": "6",
+                "contentHash": null
+              },
+              "sourceSnapshot": {
+                "descriptionMarkdown": "You gain the following benefits.\n\n_**Initiative Proficiency.**_ When you roll Initiative, you can add your Proficiency Bonus to the roll.\n\n_**Initiative Swap.**_ Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the Incapacitated condition.",
+                "prerequisiteText": "",
+                "repeatable": false,
+                "mappingStatus": "structured"
+              },
+              "choices": [],
+              "appliedFeatureId": "2fbecc87-4c88-47ab-85af-81fcf927ff08"
+            }
+          ]
+        },
+        "status": "resolved",
+        "message": "",
+        "legacyAppliedRecordIds": []
+      },
+      {
+        "id": "bfdff088-4e16-461d-a8db-65ab1c32b2df",
+        "identity": "vault-markdown|srd-2024:backgrounds:soldier|2024|background|0c65068a-1092-4206-b17b-fa440a85d9c8|feat:savage-attacker:1|fixed-capability|feat|1",
+        "type": "fixed-capability",
+        "catalogueKind": "feat",
+        "acquisitionSource": "background",
+        "sourceOwnerId": "0c65068a-1092-4206-b17b-fa440a85d9c8",
+        "sourceFeatureKey": "feat:savage-attacker:1",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "edition": "2024",
+        "selection": {
+          "minimum": 1,
+          "maximum": 1
+        },
+        "constraints": {
+          "allowedEditions": [
+            "2024"
+          ],
+          "allowedCategories": [
+            "origin"
+          ],
+          "allowedSourceIdentities": [
+            "vault-markdown|srd-2024:feat:savage-attacker|2024"
+          ],
+          "allowRepeatedSource": false
+        },
+        "resolution": null,
+        "status": "unresolved",
+        "message": "This background grants [Savage Attacker](/@dnd5e-srd/2024/feats/savage-attacker.md).",
+        "legacyAppliedRecordIds": []
+      }
+    ],
+    "rulesOverrides": [
+      {
+        "id": "54a47629-d9fe-43ca-9bfe-9622ef8ee9bb",
+        "target": {
+          "kind": "acquisition",
+          "id": "a7f15724-d114-4f02-ac64-1c2d7fa8e1b6"
+        },
+        "restrictionCodes": [
+          "capability.repeatability"
+        ],
+        "originalValidation": [
+          {
+            "code": "capability.repeatability",
+            "status": "invalid-overrideable",
+            "message": "Alert normally cannot be acquired more than once.",
+            "restrictionSource": "Alert repeatability rule"
+          }
+        ],
+        "reason": "",
+        "recordedAt": "2026-12-27T15:38:44.087Z",
+        "recordedSchemaVersion": 253,
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:feat:alert",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/feats/alert.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "rulesContext": {
+          "characterEdition": "2024",
+          "contentEdition": "2024"
+        },
+        "state": "cleared",
+        "clearedAt": "2026-12-27T15:38:44.553Z"
+      }
+    ],
+    "equipmentAcquisitions": [],
+    "grants": [
+      {
+        "id": "eb4a6498-3dec-4a0c-ad0d-6fb33f6ff6c9",
+        "key": "proficiency:saving-throw:strength",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "3d42e2c3-2234-4663-8713-0602395272a2"
+      },
+      {
+        "id": "ff223b26-4b30-4fd5-8256-358d73d554ca",
+        "key": "proficiency:saving-throw:constitution",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "706ffa47-2306-4eeb-a698-b961d87ce65b"
+      },
+      {
+        "id": "74b3274b-5df5-417a-8353-a5b32a069311",
+        "key": "proficiency:weapon:simpleweapons",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "bdd7f1a7-26ce-424c-9e2b-ae9897736980"
+      },
+      {
+        "id": "58f4d9c6-ac9c-4ca5-a3ca-b192a9bfa1c2",
+        "key": "proficiency:weapon:martialweapons",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "7240e6aa-c59b-4f87-9d57-1c27fd125881"
+      },
+      {
+        "id": "242a0c9f-0253-4765-9b1f-dc619b0ce26b",
+        "key": "proficiency:armor:lightarmor",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "f18f392d-d143-430c-babd-2a23b9ecf13a"
+      },
+      {
+        "id": "f2dc05cf-da8d-41e3-baf0-a99018332c7f",
+        "key": "proficiency:armor:mediumarmor",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "798a75b2-0b16-484e-b1ad-36cf29becbc1"
+      },
+      {
+        "id": "13139960-28e7-4579-a573-af8e0f3d04bd",
+        "key": "proficiency:armor:shields",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "72a914b2-72b6-4c8a-af63-81a09cfa5ddc"
+      },
+      {
+        "id": "43fa7290-c9d1-438f-a0bb-b8b3c2096e3d",
+        "key": "proficiency:skill:animalhandling",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "7d7423aa-6de7-4914-914d-e60c0f940f49"
+      },
+      {
+        "id": "fa1f2935-686e-49cb-8c5d-f8aeaa0aa897",
+        "key": "proficiency:skill:nature",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:starting-proficiencies",
+        "appliedRecordId": "2e2c7345-0f72-4de5-a750-ec4841790003"
+      },
+      {
+        "id": "fb6288bc-660e-453b-97ee-9101c2019417",
+        "key": "feature:rage",
+        "kind": "feature",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      {
+        "id": "50a22db9-81c6-441c-9cd8-912abfcc68cd",
+        "key": "property:rage:feature:defence:resistance:bludgeoning",
+        "kind": "defence",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "f8ec4e2b-e840-42d2-8037-0aebaf0ace36"
+      },
+      {
+        "id": "a988274b-8e4c-49c1-9c4f-e28ddac0a834",
+        "key": "property:rage:feature:defence:resistance:piercing",
+        "kind": "defence",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "8527e453-54ef-46a6-944e-6f3e2a14342e"
+      },
+      {
+        "id": "8ce4e5a9-994c-4a9e-a580-ba971835197e",
+        "key": "property:rage:feature:defence:resistance:slashing",
+        "kind": "defence",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "020ba542-f3fd-4662-9806-f069971906a3"
+      },
+      {
+        "id": "86b576f7-6f3f-4a23-8d1f-359286c60cbb",
+        "key": "property:rage:feature:effect:damage:weapon-or-unarmed:review:rage",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "746e5670-4d1e-4bd3-bfc4-52d6cf4995ec"
+      },
+      {
+        "id": "f7e9ef7a-0cce-49fc-bdd7-832279be382a",
+        "key": "property:rage:feature:roll:ability-check:strength:advantage",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "b64f6469-9c6a-4816-8590-8a7fec0bcb38"
+      },
+      {
+        "id": "4a77e65b-8a26-4e30-b0d6-ba6d2b49bc91",
+        "key": "property:rage:feature:roll:saving-throw:strength:advantage",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "2fd3dd64-ea8a-4c26-aef9-042edc22b763"
+      },
+      {
+        "id": "ceb46e45-3aff-495b-ae4e-f04cc19bdb85",
+        "key": "property:rage:feature:casting-restriction:spells-and-concentration",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "2a9529eb-e701-4c32-b207-6537eca60f9d"
+      },
+      {
+        "id": "d45485d9-7517-4876-b380-760b7198c50f",
+        "key": "feature:unarmored-defense",
+        "kind": "feature",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "e069cea6-323d-46e3-81c9-c64b744b180b"
+      },
+      {
+        "id": "c39ebc25-1890-4945-9945-04621fa17bfd",
+        "key": "property:unarmored-defense:feature:armor-class:calculation",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "c9e811ce-8641-4309-94f9-c30ec1ad3c66"
+      },
+      {
+        "id": "ff0e9ba9-247a-4b9a-bb2c-a3ff46fe7d2f",
+        "key": "feature:weapon-mastery",
+        "kind": "feature",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1",
+        "appliedRecordId": "ddc7e787-7b21-42d2-8afa-561b6ea248b7"
+      },
+      {
+        "id": "ae02c1d1-342d-4ebf-aa3e-0a7b8e0ee871",
+        "key": "resource:rages",
+        "kind": "resource",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:resources",
+        "appliedRecordId": "41af007a-c70f-4f75-9165-79c91b351132"
+      },
+      {
+        "id": "938e263c-85c0-44f7-b4f6-aefe37d92272",
+        "key": "proficiency:language:common",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "species",
+        "appliedRecordId": "ef4038fd-f032-4e31-88e5-db003e16e0c9"
+      },
+      {
+        "id": "ac2982fd-827a-483c-8da8-3a28e3802c26",
+        "key": "proficiency:skill:acrobatics",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "species",
+        "appliedRecordId": "c7b4e007-2a3a-46d3-9b23-7bbcc130612d"
+      },
+      {
+        "id": "bf3e0047-94fd-4829-99a0-1c2d50b3121e",
+        "key": "feature:resourceful",
+        "kind": "feature",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "species",
+        "appliedRecordId": "dc037f3c-3d68-4ecb-8279-0a005fbcb203"
+      },
+      {
+        "id": "9ce47cb9-08d5-43f5-86b6-ccc3f8d61fbb",
+        "key": "property:resourceful:rest-benefit",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "species",
+        "appliedRecordId": "7deeee03-b0e6-45ea-bdd5-b690a5aa04e5"
+      },
+      {
+        "id": "d1340343-c620-45b9-892f-8af03d9a7a18",
+        "key": "feature:skillful",
+        "kind": "feature",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "species",
+        "appliedRecordId": "aba1fba4-4d80-4608-94a6-3bdeabd3c78c"
+      },
+      {
+        "id": "1a952e20-42aa-4f5c-b69a-ff4680639fbc",
+        "key": "capability:feat:vault-markdown|srd-2024:feat:alert|2024",
+        "kind": "feature",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:feat:alert",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/feats/alert.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "advancement:ab4025f1-628a-43fd-9672-e7be242ee1ad:acquisition:ed0f9364-81fd-4d98-8812-3c326a4c10cb",
+        "appliedRecordId": "2fbecc87-4c88-47ab-85af-81fcf927ff08"
+      },
+      {
+        "id": "1a3a9b87-507c-48f8-9bf1-25c6eaeb5cee",
+        "key": "capability-property:roll:initiative:proficiency-bonus",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:feat:alert",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/feats/alert.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "advancement:ab4025f1-628a-43fd-9672-e7be242ee1ad:acquisition:ed0f9364-81fd-4d98-8812-3c326a4c10cb",
+        "appliedRecordId": "3b16713b-cfa7-43b7-9896-08707a37d767"
+      },
+      {
+        "id": "140e7985-8c4e-4cb7-8fbd-5cf4282b763a",
+        "key": "ability:dexterity",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "background",
+        "appliedRecordId": "f07a983f-6763-4b3c-a86a-6841a6e986ce"
+      },
+      {
+        "id": "2636ab7a-a7e4-4f81-a03b-cce515a94c03",
+        "key": "ability:strength",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "background",
+        "appliedRecordId": "d7ae112f-8d8c-41b1-ab68-a9f1e9c25614"
+      },
+      {
+        "id": "1bdf8871-3aca-4f96-a409-6a94f5ef8483",
+        "key": "ability:constitution",
+        "kind": "modifier",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "background",
+        "appliedRecordId": "45f9c7e5-7212-484e-a177-68f6bf2b343f"
+      },
+      {
+        "id": "c4133643-2804-49ee-8e2f-34ffa79cacd1",
+        "key": "proficiency:skill:athletics",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "background",
+        "appliedRecordId": "86f4a51d-c465-4a10-ab15-54d4f7d4e173"
+      },
+      {
+        "id": "708681f6-10bd-4bba-9d92-ed96148d167e",
+        "key": "proficiency:skill:intimidation",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "background",
+        "appliedRecordId": "32859346-2256-4cc7-aad3-d78772539a40"
+      },
+      {
+        "id": "bbb026ab-6437-4d31-8fbb-d37684afa027",
+        "key": "proficiency:tool:chooseonekindofgamingsetseeequipment",
+        "kind": "proficiency",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "scope": "background",
+        "appliedRecordId": "cca099ff-17df-4825-a61e-511da41da98d"
+      }
+    ],
+    "suppressedGrants": []
+  },
+  "abilities": {
+    "strength": {
+      "base": 10,
+      "modifiers": [
+        {
+          "id": "d7ae112f-8d8c-41b1-ab68-a9f1e9c25614",
+          "key": "ability:strength",
+          "label": "Background: Soldier",
+          "operation": "add",
+          "value": 1,
+          "owner": {
+            "kind": "background",
+            "id": "0c65068a-1092-4206-b17b-fa440a85d9c8"
+          },
+          "activation": "always",
+          "enabled": true,
+          "source": {
+            "provider": "vault-markdown",
+            "sourceId": "srd-2024:backgrounds:soldier",
+            "edition": "2024",
+            "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+            "revision": "6",
+            "contentHash": null
+          }
+        }
+      ],
+      "manualOverride": null
+    },
+    "dexterity": {
+      "base": 10,
+      "modifiers": [
+        {
+          "id": "f07a983f-6763-4b3c-a86a-6841a6e986ce",
+          "key": "ability:dexterity",
+          "label": "Background: Soldier",
+          "operation": "add",
+          "value": 1,
+          "owner": {
+            "kind": "background",
+            "id": "0c65068a-1092-4206-b17b-fa440a85d9c8"
+          },
+          "activation": "always",
+          "enabled": true,
+          "source": {
+            "provider": "vault-markdown",
+            "sourceId": "srd-2024:backgrounds:soldier",
+            "edition": "2024",
+            "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+            "revision": "6",
+            "contentHash": null
+          }
+        }
+      ],
+      "manualOverride": null
+    },
+    "constitution": {
+      "base": 10,
+      "modifiers": [
+        {
+          "id": "45f9c7e5-7212-484e-a177-68f6bf2b343f",
+          "key": "ability:constitution",
+          "label": "Background: Soldier",
+          "operation": "add",
+          "value": 1,
+          "owner": {
+            "kind": "background",
+            "id": "0c65068a-1092-4206-b17b-fa440a85d9c8"
+          },
+          "activation": "always",
+          "enabled": true,
+          "source": {
+            "provider": "vault-markdown",
+            "sourceId": "srd-2024:backgrounds:soldier",
+            "edition": "2024",
+            "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+            "revision": "6",
+            "contentHash": null
+          }
+        }
+      ],
+      "manualOverride": null
+    },
+    "intelligence": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "wisdom": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "charisma": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    }
+  },
+  "hitPoints": {
+    "adjustments": [],
+    "legacy": null
+  },
+  "rollModifiers": [],
+  "proficiencies": [
+    {
+      "id": "3d42e2c3-2234-4663-8713-0602395272a2",
+      "kind": "saving-throw",
+      "name": "Strength",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "saving-throw",
+          "name": "Strength",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "706ffa47-2306-4eeb-a698-b961d87ce65b",
+      "kind": "saving-throw",
+      "name": "Constitution",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "saving-throw",
+          "name": "Constitution",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "bdd7f1a7-26ce-424c-9e2b-ae9897736980",
+      "kind": "weapon",
+      "name": "Simple Weapons",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "weapon",
+          "name": "Simple Weapons",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "7240e6aa-c59b-4f87-9d57-1c27fd125881",
+      "kind": "weapon",
+      "name": "Martial Weapons",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "weapon",
+          "name": "Martial Weapons",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "f18f392d-d143-430c-babd-2a23b9ecf13a",
+      "kind": "armor",
+      "name": "Light Armor",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "armor",
+          "name": "Light Armor",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "798a75b2-0b16-484e-b1ad-36cf29becbc1",
+      "kind": "armor",
+      "name": "Medium Armor",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "armor",
+          "name": "Medium Armor",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "72a914b2-72b6-4c8a-af63-81a09cfa5ddc",
+      "kind": "armor",
+      "name": "Shields",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "armor",
+          "name": "Shields",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "7d7423aa-6de7-4914-914d-e60c0f940f49",
+      "kind": "skill",
+      "name": "Animal Handling",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "skill",
+          "name": "Animal Handling",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "2e2c7345-0f72-4de5-a750-ec4841790003",
+      "kind": "skill",
+      "name": "Nature",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "skill",
+          "name": "Nature",
+          "multiplier": 1,
+          "grantScope": "starting-proficiencies"
+        }
+      }
+    },
+    {
+      "id": "ef4038fd-f032-4e31-88e5-db003e16e0c9",
+      "kind": "language",
+      "name": "Common",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "language",
+          "name": "Common",
+          "multiplier": 1,
+          "grantScope": "species"
+        }
+      }
+    },
+    {
+      "id": "c7b4e007-2a3a-46d3-9b23-7bbcc130612d",
+      "kind": "skill",
+      "name": "Acrobatics",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "skill",
+          "name": "Acrobatics",
+          "multiplier": 1,
+          "grantScope": "species",
+          "originChoiceKey": "skillful-skills"
+        }
+      }
+    },
+    {
+      "id": "86f4a51d-c465-4a10-ab15-54d4f7d4e173",
+      "kind": "skill",
+      "name": "Athletics",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "skill",
+          "name": "Athletics",
+          "multiplier": 1,
+          "grantScope": "background"
+        }
+      }
+    },
+    {
+      "id": "32859346-2256-4cc7-aad3-d78772539a40",
+      "kind": "skill",
+      "name": "Intimidation",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "skill",
+          "name": "Intimidation",
+          "multiplier": 1,
+          "grantScope": "background"
+        }
+      }
+    },
+    {
+      "id": "cca099ff-17df-4825-a61e-511da41da98d",
+      "kind": "tool",
+      "name": "Choose One Kind Of Gaming Set (See \"Equipment\")",
+      "multiplier": 1,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:backgrounds:soldier",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/backgrounds/soldier.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "kind": "tool",
+          "name": "Choose One Kind Of Gaming Set (See \"Equipment\")",
+          "multiplier": 1,
+          "grantScope": "background"
+        }
+      }
+    }
+  ],
+  "defences": [],
+  "mechanicalProperties": [
+    {
+      "id": "f8ec4e2b-e840-42d2-8037-0aebaf0ace36",
+      "order": 10,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "modifier",
+      "label": "Bludgeoning resistance",
+      "payload": {
+        "kind": "defence",
+        "defence": "resistance",
+        "subject": {
+          "kind": "damage-type",
+          "name": "Bludgeoning"
+        },
+        "qualifier": ""
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "2179922e-7902-45f2-8c8b-f78cdf8ee73e",
+            "all": [
+              {
+                "id": "cbe52ba6-5f48-4c02-81d8-b420750ca256",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|defence|property:rage:feature:defence:resistance:bludgeoning",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "modifier",
+            "label": "Bludgeoning resistance",
+            "payload": {
+              "kind": "defence",
+              "defence": "resistance",
+              "subject": {
+                "kind": "damage-type",
+                "name": "Bludgeoning"
+              },
+              "qualifier": ""
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "2179922e-7902-45f2-8c8b-f78cdf8ee73e",
+                  "all": [
+                    {
+                      "id": "cbe52ba6-5f48-4c02-81d8-b420750ca256",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|defence|property:rage:feature:defence:resistance:bludgeoning",
+          "recordedAt": "2026-12-27T15:35:36.532Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:defence:resistance:bludgeoning",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "8527e453-54ef-46a6-944e-6f3e2a14342e",
+      "order": 20,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "modifier",
+      "label": "Piercing resistance",
+      "payload": {
+        "kind": "defence",
+        "defence": "resistance",
+        "subject": {
+          "kind": "damage-type",
+          "name": "Piercing"
+        },
+        "qualifier": ""
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "56cb8092-9d00-4aae-8616-e798257612a2",
+            "all": [
+              {
+                "id": "1dc73f71-1217-4675-8a5c-38779595d3e1",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|defence|property:rage:feature:defence:resistance:piercing",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "modifier",
+            "label": "Piercing resistance",
+            "payload": {
+              "kind": "defence",
+              "defence": "resistance",
+              "subject": {
+                "kind": "damage-type",
+                "name": "Piercing"
+              },
+              "qualifier": ""
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "56cb8092-9d00-4aae-8616-e798257612a2",
+                  "all": [
+                    {
+                      "id": "1dc73f71-1217-4675-8a5c-38779595d3e1",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|defence|property:rage:feature:defence:resistance:piercing",
+          "recordedAt": "2026-12-27T15:35:36.535Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:defence:resistance:piercing",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "020ba542-f3fd-4662-9806-f069971906a3",
+      "order": 30,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "modifier",
+      "label": "Slashing resistance",
+      "payload": {
+        "kind": "defence",
+        "defence": "resistance",
+        "subject": {
+          "kind": "damage-type",
+          "name": "Slashing"
+        },
+        "qualifier": ""
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "55d87f7f-c588-4dd3-8b88-ea79e84761cf",
+            "all": [
+              {
+                "id": "6c100d11-7a56-4b15-8d46-d89fcc699201",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|defence|property:rage:feature:defence:resistance:slashing",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "modifier",
+            "label": "Slashing resistance",
+            "payload": {
+              "kind": "defence",
+              "defence": "resistance",
+              "subject": {
+                "kind": "damage-type",
+                "name": "Slashing"
+              },
+              "qualifier": ""
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "55d87f7f-c588-4dd3-8b88-ea79e84761cf",
+                  "all": [
+                    {
+                      "id": "6c100d11-7a56-4b15-8d46-d89fcc699201",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|defence|property:rage:feature:defence:resistance:slashing",
+          "recordedAt": "2026-12-27T15:35:36.535Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:defence:resistance:slashing",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "746e5670-4d1e-4bd3-bfc4-52d6cf4995ec",
+      "order": 40,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "descriptive",
+      "label": "Attack damage progression",
+      "payload": {
+        "kind": "text",
+        "textKind": "unsupported-mechanic",
+        "summary": "The exact attack restriction and named numeric progression require review.",
+        "rulesMarkdown": "When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table."
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "c8f75ce2-d2c8-4c36-8cfe-f208b03b3eb2",
+            "all": [
+              {
+                "id": "8fad55db-d60f-43bf-8819-f2915291960b",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "partial",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "No first-column, level-only or unqualified damage bonus was inferred.",
+        "reviewed": false
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:effect:damage:weapon-or-unarmed:review:rage",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "descriptive",
+            "label": "Attack damage progression",
+            "payload": {
+              "kind": "text",
+              "textKind": "unsupported-mechanic",
+              "summary": "The exact attack restriction and named numeric progression require review.",
+              "rulesMarkdown": "When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table."
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "c8f75ce2-d2c8-4c36-8cfe-f208b03b3eb2",
+                  "all": [
+                    {
+                      "id": "8fad55db-d60f-43bf-8819-f2915291960b",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "partial",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "No first-column, level-only or unqualified damage bonus was inferred.",
+              "reviewed": false
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:effect:damage:weapon-or-unarmed:review:rage",
+          "recordedAt": "2026-12-27T15:35:36.535Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:effect:damage:weapon-or-unarmed:review:rage",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "b64f6469-9c6a-4816-8590-8a7fec0bcb38",
+      "order": 50,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "modifier",
+      "label": "Strength checks",
+      "payload": {
+        "kind": "roll-modifier",
+        "target": {
+          "kind": "ability-check",
+          "abilities": [
+            "strength"
+          ]
+        },
+        "operation": "advantage",
+        "value": null
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "7a3a653d-3087-4a31-88ff-0bdb6d7eb58d",
+            "all": [
+              {
+                "id": "6490bdcb-326b-47e7-876f-26d16c6bc1bb",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:roll:ability-check:strength:advantage",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "modifier",
+            "label": "Strength checks",
+            "payload": {
+              "kind": "roll-modifier",
+              "target": {
+                "kind": "ability-check",
+                "abilities": [
+                  "strength"
+                ]
+              },
+              "operation": "advantage",
+              "value": null
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "7a3a653d-3087-4a31-88ff-0bdb6d7eb58d",
+                  "all": [
+                    {
+                      "id": "6490bdcb-326b-47e7-876f-26d16c6bc1bb",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:roll:ability-check:strength:advantage",
+          "recordedAt": "2026-12-27T15:35:36.535Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:roll:ability-check:strength:advantage",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "2fd3dd64-ea8a-4c26-aef9-042edc22b763",
+      "order": 60,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "modifier",
+      "label": "Strength saving throws",
+      "payload": {
+        "kind": "roll-modifier",
+        "target": {
+          "kind": "saving-throw",
+          "abilities": [
+            "strength"
+          ]
+        },
+        "operation": "advantage",
+        "value": null
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "c4379cfa-75dd-4d46-82e1-848423a5ddaa",
+            "all": [
+              {
+                "id": "2e45a4ab-3c04-4bf7-8bb4-3da9ed83d2db",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:roll:saving-throw:strength:advantage",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "modifier",
+            "label": "Strength saving throws",
+            "payload": {
+              "kind": "roll-modifier",
+              "target": {
+                "kind": "saving-throw",
+                "abilities": [
+                  "strength"
+                ]
+              },
+              "operation": "advantage",
+              "value": null
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "c4379cfa-75dd-4d46-82e1-848423a5ddaa",
+                  "all": [
+                    {
+                      "id": "2e45a4ab-3c04-4bf7-8bb4-3da9ed83d2db",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:roll:saving-throw:strength:advantage",
+          "recordedAt": "2026-12-27T15:35:36.536Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:roll:saving-throw:strength:advantage",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "2a9529eb-e701-4c32-b207-6537eca60f9d",
+      "order": 70,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+      },
+      "role": "rule-effect",
+      "label": "No spellcasting or concentration",
+      "payload": {
+        "kind": "casting-restriction",
+        "spells": true,
+        "concentration": "cannot-concentrate"
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "34f7b4b2-7846-4f4e-8ecd-d834633d48a2",
+            "all": [
+              {
+                "id": "bfd50046-234f-4a3a-836f-c85060115816",
+                "not": false,
+                "predicate": {
+                  "kind": "feature-state",
+                  "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                  "actionId": null,
+                  "active": true
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-active-state",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:casting-restriction:spells-and-concentration",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391"
+            },
+            "role": "rule-effect",
+            "label": "No spellcasting or concentration",
+            "payload": {
+              "kind": "casting-restriction",
+              "spells": true,
+              "concentration": "cannot-concentrate"
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "34f7b4b2-7846-4f4e-8ecd-d834633d48a2",
+                  "all": [
+                    {
+                      "id": "bfd50046-234f-4a3a-836f-c85060115816",
+                      "not": false,
+                      "predicate": {
+                        "kind": "feature-state",
+                        "featureId": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+                        "actionId": null,
+                        "active": true
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-active-state",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:rage:feature:casting-restriction:spells-and-concentration",
+          "recordedAt": "2026-12-27T15:35:36.536Z"
+        },
+        "rawSource": {
+          "heading": "Rage",
+          "markdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+          "fields": {
+            "grantKey": "property:rage:feature:casting-restriction:spells-and-concentration",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "c9e811ce-8641-4309-94f9-c30ec1ad3c66",
+      "order": 80,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "e069cea6-323d-46e3-81c9-c64b744b180b"
+      },
+      "role": "modifier",
+      "label": "Unarmored Defense",
+      "payload": {
+        "kind": "armor-class",
+        "operation": "candidate-formula",
+        "value": null,
+        "calculation": {
+          "base": 10,
+          "terms": [
+            {
+              "id": "00000000-0000-4000-8000-000000000021",
+              "value": {
+                "kind": "ability-modifier",
+                "ability": "dexterity",
+                "multiplier": 1,
+                "minimum": null
+              },
+              "cap": null
+            },
+            {
+              "id": "00000000-0000-4000-8000-000000000022",
+              "value": {
+                "kind": "ability-modifier",
+                "ability": "constitution",
+                "multiplier": 1,
+                "minimum": null
+              },
+              "cap": null
+            }
+          ]
+        },
+        "formulaNote": "10 + DEX + CON"
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [
+          {
+            "id": "00000000-0000-4000-8000-000000000011",
+            "all": [
+              {
+                "id": "00000000-0000-4000-8000-000000000012",
+                "not": false,
+                "predicate": {
+                  "kind": "equipment-state",
+                  "state": "unarmored"
+                }
+              }
+            ]
+          }
+        ],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-armor-class-calculation",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:unarmored-defense:feature:armor-class:calculation",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "e069cea6-323d-46e3-81c9-c64b744b180b"
+            },
+            "role": "modifier",
+            "label": "Unarmored Defense",
+            "payload": {
+              "kind": "armor-class",
+              "operation": "candidate-formula",
+              "value": null,
+              "calculation": {
+                "base": 10,
+                "terms": [
+                  {
+                    "id": "00000000-0000-4000-8000-000000000021",
+                    "value": {
+                      "kind": "ability-modifier",
+                      "ability": "dexterity",
+                      "multiplier": 1,
+                      "minimum": null
+                    },
+                    "cap": null
+                  },
+                  {
+                    "id": "00000000-0000-4000-8000-000000000022",
+                    "value": {
+                      "kind": "ability-modifier",
+                      "ability": "constitution",
+                      "multiplier": 1,
+                      "minimum": null
+                    },
+                    "cap": null
+                  }
+                ]
+              },
+              "formulaNote": "10 + DEX + CON"
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [
+                {
+                  "id": "00000000-0000-4000-8000-000000000011",
+                  "all": [
+                    {
+                      "id": "00000000-0000-4000-8000-000000000012",
+                      "not": false,
+                      "predicate": {
+                        "kind": "equipment-state",
+                        "state": "unarmored"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-armor-class-calculation",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1|modifier|property:unarmored-defense:feature:armor-class:calculation",
+          "recordedAt": "2026-12-27T15:35:36.549Z"
+        },
+        "rawSource": {
+          "heading": "Unarmored Defense",
+          "markdown": "While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.",
+          "fields": {
+            "grantKey": "property:unarmored-defense:feature:armor-class:calculation",
+            "grantScope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:1"
+          }
+        }
+      }
+    },
+    {
+      "id": "7deeee03-b0e6-45ea-bdd5-b690a5aa04e5",
+      "order": 90,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "dc037f3c-3d68-4ecb-8279-0a005fbcb203"
+      },
+      "role": "rule-effect",
+      "label": "Heroic Inspiration after a Long Rest",
+      "payload": {
+        "kind": "rest-benefit",
+        "benefit": "long-rest-inspiration"
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "rest-benefit",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": true
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:races:human|2024|species|modifier|property:resourceful:rest-benefit",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "dc037f3c-3d68-4ecb-8279-0a005fbcb203"
+            },
+            "role": "rule-effect",
+            "label": "Heroic Inspiration after a Long Rest",
+            "payload": {
+              "kind": "rest-benefit",
+              "benefit": "long-rest-inspiration"
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "rest-benefit",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": true
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:races:human|2024|species|modifier|property:resourceful:rest-benefit",
+          "recordedAt": "2026-12-27T15:36:44.657Z"
+        },
+        "rawSource": {
+          "heading": "Resourceful",
+          "markdown": "You gain Heroic Inspiration whenever you finish a Long Rest.",
+          "fields": {
+            "grantKey": "property:resourceful:rest-benefit",
+            "grantScope": "species",
+            "documentPath": "@dnd5e-srd/2024/races/human.md"
+          }
+        }
+      }
+    },
+    {
+      "id": "3b16713b-cfa7-43b7-9896-08707a37d767",
+      "order": 100,
+      "enabled": true,
+      "notes": "",
+      "owner": {
+        "kind": "feature",
+        "id": "2fbecc87-4c88-47ab-85af-81fcf927ff08"
+      },
+      "role": "modifier",
+      "label": "Initiative",
+      "payload": {
+        "kind": "roll-modifier",
+        "target": {
+          "kind": "initiative"
+        },
+        "operation": "add",
+        "value": {
+          "kind": "proficiency-bonus",
+          "multiplier": 1,
+          "minimum": null
+        }
+      },
+      "applicability": {
+        "activation": "always",
+        "any": [],
+        "descriptiveCondition": ""
+      },
+      "choice": null,
+      "automation": {
+        "status": "automated",
+        "mapper": "source-feature-initiative-rule",
+        "mapperVersion": 1,
+        "message": "",
+        "reviewed": false
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:feat:alert",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/feats/alert.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "grantIdentity": "vault-markdown|srd-2024:feat:alert|2024|advancement:ab4025f1-628a-43fd-9672-e7be242ee1ad:acquisition:ed0f9364-81fd-4d98-8812-3c326a4c10cb|modifier|capability-property:roll:initiative:proficiency-bonus",
+        "appliedSnapshot": {
+          "sourceState": {
+            "owner": {
+              "kind": "feature",
+              "id": "2fbecc87-4c88-47ab-85af-81fcf927ff08"
+            },
+            "role": "modifier",
+            "label": "Initiative",
+            "payload": {
+              "kind": "roll-modifier",
+              "target": {
+                "kind": "initiative"
+              },
+              "operation": "add",
+              "value": {
+                "kind": "proficiency-bonus",
+                "multiplier": 1,
+                "minimum": null
+              }
+            },
+            "applicability": {
+              "activation": "always",
+              "any": [],
+              "descriptiveCondition": ""
+            },
+            "choice": null,
+            "automation": {
+              "status": "automated",
+              "mapper": "source-feature-initiative-rule",
+              "mapperVersion": 1,
+              "message": "",
+              "reviewed": false
+            }
+          },
+          "grantIdentity": "vault-markdown|srd-2024:feat:alert|2024|advancement:ab4025f1-628a-43fd-9672-e7be242ee1ad:acquisition:ed0f9364-81fd-4d98-8812-3c326a4c10cb|modifier|capability-property:roll:initiative:proficiency-bonus",
+          "recordedAt": "2026-12-27T15:36:56.851Z"
+        },
+        "rawSource": {
+          "heading": "Alert",
+          "markdown": "You gain the following benefits.\n\n_**Initiative Proficiency.**_ When you roll Initiative, you can add your Proficiency Bonus to the roll.\n\n_**Initiative Swap.**_ Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the Incapacitated condition.",
+          "fields": {
+            "grantKey": "capability-property:roll:initiative:proficiency-bonus",
+            "grantScope": "advancement:ab4025f1-628a-43fd-9672-e7be242ee1ad:acquisition:ed0f9364-81fd-4d98-8812-3c326a4c10cb",
+            "documentPath": "@dnd5e-srd/2024/feats/alert.md"
+          }
+        }
+      }
+    }
+  ],
+  "recordReviews": [],
+  "playState": {
+    "hitPoints": {
+      "current": 12,
+      "temporary": 0
+    },
+    "inspiration": false,
+    "exhaustion": 0,
+    "conditions": [],
+    "deathSaves": {
+      "successes": 0,
+      "failures": 0
+    },
+    "stable": false,
+    "zeroHpSaveAttempts": [],
+    "pendingZeroHpSave": null,
+    "concentration": null,
+    "activeEffects": [],
+    "skillAbilityOverrides": {},
+    "checkCustomizations": {},
+    "favourites": [],
+    "mechanicReminders": [],
+    "customSkillChecks": [],
+    "toolChecks": [],
+    "combat": {
+      "armorClassMode": "automatic",
+      "manualArmorClass": 10,
+      "initiativeBonus": 0,
+      "cover": "none",
+      "speeds": {
+        "walk": 30,
+        "fly": 0,
+        "swim": 0,
+        "climb": 0,
+        "burrow": 0
+      },
+      "senses": {
+        "darkvision": 0,
+        "blindsight": 0,
+        "tremorsense": 0,
+        "truesight": 0
+      },
+      "customSenses": []
+    },
+    "hitDice": [
+      {
+        "id": "775fa60a-aace-4f57-8091-fd7423cec876",
+        "classInstanceId": "e3c05b09-a170-4af9-9e34-37903c844a31",
+        "label": "Barbarian",
+        "dieSize": 12,
+        "current": 1,
+        "maximum": 1
+      }
+    ]
+  },
+  "actions": [],
+  "features": [
+    {
+      "id": "349fd9b2-191e-49eb-adad-6cfbb85b8391",
+      "name": "Rage",
+      "descriptionMarkdown": "You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren't wearing Heavy armor.\n\nYou can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhile active, your Rage follows the rules below.\n\n_**Damage Resistance.**_ You have Resistance to Bludgeoning, Piercing, and Slashing damage.\n\n_**Rage Damage.**_ When you make an attack using Strength — with either a weapon or an Unarmed Strike — and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table.\n\n_**Strength Advantage.**_ You have Advantage on Strength checks and Strength saving throws.\n\n_**No Concentration or Spells.**_ You can't maintain Concentration, and you can't cast spells.\n\n_**Duration.**_ The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following:\n\n- Make an attack roll against an enemy.\n- Force an enemy to make a saving throw.\n- Take a Bonus Action to extend your Rage.\n\nEach time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to 10 minutes.",
+      "notesMarkdown": "",
+      "mechanics": {
+        "activation": "bonus-action",
+        "activationRequirement": {
+          "levelSource": {
+            "kind": "character"
+          },
+          "minimumLevel": 1,
+          "requiresState": {
+            "any": [
+              {
+                "id": "e64fe5d8-7036-4eac-8eec-682ea9280c68",
+                "all": [
+                  {
+                    "id": "2999b6e3-c6ac-4ccf-86a5-d7b5570b90b3",
+                    "not": true,
+                    "predicate": {
+                      "kind": "equipment-state",
+                      "state": "heavy-armor"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "endsWhen": {
+          "any": [
+            {
+              "id": "ed69f8c1-bfa6-492d-889c-252f120ba1f1",
+              "all": [
+                {
+                  "id": "a71218a3-e69c-4277-8293-bb41bdc3cb13",
+                  "not": false,
+                  "predicate": {
+                    "kind": "equipment-state",
+                    "state": "heavy-armor"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "7c687b42-462d-41be-88c7-94185d2d32b2",
+              "all": [
+                {
+                  "id": "ace0202e-cf6e-4d32-8955-374c81d0365e",
+                  "not": false,
+                  "predicate": {
+                    "kind": "condition-state",
+                    "conditionId": "incapacitated",
+                    "active": true
+                  }
+                },
+                {
+                  "id": "db1b39c3-7a2a-4197-87a0-a0f981981893",
+                  "not": true,
+                  "predicate": {
+                    "kind": "feature-acquired",
+                    "requirement": {
+                      "kind": "source-grant",
+                      "sourceIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024",
+                      "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:15",
+                      "key": "feature:persistent-rage"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b6f6ed0a-6a1f-438e-839a-70e0d7ad4f5a",
+              "all": [
+                {
+                  "id": "034183a6-4344-4602-8a07-e1e4f874adf6",
+                  "not": false,
+                  "predicate": {
+                    "kind": "condition-state",
+                    "conditionId": "unconscious",
+                    "active": true
+                  }
+                },
+                {
+                  "id": "b5bbdfbb-57b0-4a87-8711-345110b85fab",
+                  "not": false,
+                  "predicate": {
+                    "kind": "feature-acquired",
+                    "requirement": {
+                      "kind": "source-grant",
+                      "sourceIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024",
+                      "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:15",
+                      "key": "feature:persistent-rage"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "duration": "up to 10 minutes",
+        "durationOverrides": [
+          {
+            "id": "f1b496f8-f16a-4b6c-824e-7c52ae51b6a8",
+            "key": "source-state:rage:duration:persistent-rage",
+            "base": "up to 10 minutes",
+            "replacement": "10 minutes",
+            "availability": {
+              "levelSource": {
+                "kind": "class",
+                "classInstanceId": "e3c05b09-a170-4af9-9e34-37903c844a31"
+              },
+              "minimumLevel": 15,
+              "requiresFeature": {
+                "kind": "source-grant",
+                "sourceIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024",
+                "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:15",
+                "key": "feature:persistent-rage"
+              }
+            }
+          }
+        ],
+        "trigger": "",
+        "triggers": [],
+        "reminders": [
+          {
+            "id": "1204dd6e-ef4b-4b2a-8d70-bf2406cbe07e",
+            "key": "source-state:rage:maintenance",
+            "text": "If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following: - Make an attack roll against an enemy. - Force an enemy to make a saving throw. - Take a Bonus Action to extend your Rage. Each time the Rage is extended, it lasts until the end of your next turn.",
+            "availability": {
+              "levelSource": {
+                "kind": "character"
+              },
+              "minimumLevel": 1,
+              "requiresState": {
+                "any": [
+                  {
+                    "id": "450bff8f-0c73-4ad3-883a-6bad8abbd21f",
+                    "all": [
+                      {
+                        "id": "a9234e21-320f-4e3d-881a-b1f7078888b1",
+                        "not": true,
+                        "predicate": {
+                          "kind": "feature-acquired",
+                          "requirement": {
+                            "kind": "source-grant",
+                            "sourceIdentity": "vault-markdown|srd-2024:srd-2024-barbarian|2024",
+                            "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:class-features:15",
+                            "key": "feature:persistent-rage"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "roll": {
+          "kind": "none",
+          "ability": null,
+          "proficient": false,
+          "bonus": 0,
+          "formula": ""
+        },
+        "save": {
+          "calculation": "none",
+          "targetAbility": null,
+          "ability": null,
+          "dc": 10
+        },
+        "target": {
+          "range": "self",
+          "normal": null,
+          "long": null,
+          "area": "none",
+          "areaSize": null
+        },
+        "effects": [],
+        "ammunition": {
+          "mode": "automatic",
+          "family": "automatic",
+          "customFamily": "",
+          "consumption": 1
+        },
+        "outcomes": [],
+        "spending": {
+          "mode": "prompt",
+          "options": [
+            {
+              "id": "06ea5777-6026-45d7-ae75-7a512908577a",
+              "key": "spend-resource:dnd5e:rages",
+              "label": "Spend 1 Rages",
+              "costs": [
+                {
+                  "id": "d64331b4-b1fd-4f5c-bebd-c195829f9c71",
+                  "key": "cost:dnd5e:rages:on-use",
+                  "target": {
+                    "kind": "resource",
+                    "recordId": "41af007a-c70f-4f75-9165-79c91b351132",
+                    "unitKey": null
+                  },
+                  "amount": {
+                    "kind": "fixed",
+                    "value": 1
+                  },
+                  "timing": "on-use"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "showInActions": true,
+      "additionalActions": [],
+      "uses": null,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "name": "Rage",
+          "level": 1,
+          "choices": {},
+          "grantScope": "class-features:1",
+          "mechanicsCustomized": false,
+          "additionalActionsCustomized": false,
+          "sourceActionIds": [],
+          "ownedActionUseBindingOverrides": {},
+          "usesCustomized": false,
+          "usageMaximumFormula": null,
+          "componentDependencyReview": [
+            {
+              "key": "parent-active-state:rage",
+              "component": "Rage",
+              "kind": "parent-active-state",
+              "message": "Labelled rules belong to the exact parent active state. Supported duration, entry and early-ending clauses use canonical state rules; later replacements require acquired source identity. Extension remains player/DM guidance, not turn scheduling. Damage progression and unsupported sibling rules still require separate review; a parent record is not full Feature completeness."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e069cea6-323d-46e3-81c9-c64b744b180b",
+      "name": "Unarmored Defense",
+      "descriptionMarkdown": "While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.",
+      "notesMarkdown": "",
+      "mechanics": null,
+      "showInActions": false,
+      "additionalActions": [],
+      "uses": null,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "name": "Unarmored Defense",
+          "level": 1,
+          "choices": {},
+          "grantScope": "class-features:1",
+          "mechanicsCustomized": false,
+          "additionalActionsCustomized": false,
+          "sourceActionIds": [],
+          "ownedActionUseBindingOverrides": {},
+          "usesCustomized": false,
+          "usageMaximumFormula": null,
+          "componentDependencyReview": []
+        }
+      }
+    },
+    {
+      "id": "ddc7e787-7b21-42d2-8afa-561b6ea248b7",
+      "name": "Weapon Mastery",
+      "descriptionMarkdown": "Your training with weapons allows you to use the mastery properties of two kinds of Simple or Martial Melee weapons of your choice, such as Greataxes and Handaxes. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices.\n\nWhen you reach certain Barbarian levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Barbarian Features table.\n\n**Build choices**\n\n- **Weapon Masteries:** Battleaxe, Greatsword",
+      "notesMarkdown": "",
+      "mechanics": null,
+      "showInActions": false,
+      "additionalActions": [],
+      "uses": null,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "name": "Weapon Mastery",
+          "level": 1,
+          "choices": {
+            "weapon-mastery": [
+              "Battleaxe",
+              "Greatsword"
+            ]
+          },
+          "grantScope": "class-features:1",
+          "mechanicsCustomized": false,
+          "additionalActionsCustomized": false,
+          "sourceActionIds": [],
+          "ownedActionUseBindingOverrides": {},
+          "usesCustomized": false,
+          "usageMaximumFormula": null,
+          "componentDependencyReview": []
+        }
+      }
+    },
+    {
+      "id": "dc037f3c-3d68-4ecb-8279-0a005fbcb203",
+      "name": "Resourceful",
+      "descriptionMarkdown": "You gain Heroic Inspiration whenever you finish a Long Rest.",
+      "notesMarkdown": "",
+      "mechanics": null,
+      "showInActions": false,
+      "additionalActions": [],
+      "uses": null,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "name": "Resourceful",
+          "grantScope": "species",
+          "mechanicsCustomized": true,
+          "additionalActionsCustomized": false,
+          "sourceActionIds": [],
+          "ownedActionUseBindingOverrides": {},
+          "usesCustomized": false,
+          "sourceAttackEmpowerment": false,
+          "usageMaximumFormula": null
+        }
+      }
+    },
+    {
+      "id": "aba1fba4-4d80-4608-94a6-3bdeabd3c78c",
+      "name": "Skillful",
+      "descriptionMarkdown": "You gain proficiency in one skill of your choice.",
+      "notesMarkdown": "",
+      "mechanics": null,
+      "showInActions": false,
+      "additionalActions": [],
+      "uses": null,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:races:human",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/races/human.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "name": "Skillful",
+          "grantScope": "species",
+          "mechanicsCustomized": false,
+          "additionalActionsCustomized": false,
+          "sourceActionIds": [],
+          "ownedActionUseBindingOverrides": {},
+          "usesCustomized": false,
+          "sourceAttackEmpowerment": false,
+          "usageMaximumFormula": null
+        }
+      }
+    },
+    {
+      "id": "2fbecc87-4c88-47ab-85af-81fcf927ff08",
+      "name": "Alert",
+      "descriptionMarkdown": "You gain the following benefits.\n\n_**Initiative Proficiency.**_ When you roll Initiative, you can add your Proficiency Bonus to the roll.\n\n_**Initiative Swap.**_ Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can't make this swap if you or the ally has the Incapacitated condition.",
+      "notesMarkdown": "",
+      "mechanics": null,
+      "showInActions": false,
+      "additionalActions": [],
+      "uses": null,
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:feat:alert",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/feats/alert.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "name": "Alert",
+          "opportunityId": "ab4025f1-628a-43fd-9672-e7be242ee1ad",
+          "acquisitionId": "ed0f9364-81fd-4d98-8812-3c326a4c10cb",
+          "sourceIdentity": "vault-markdown|srd-2024:feat:alert|2024",
+          "catalogueKind": "feat",
+          "category": "origin",
+          "grantScope": "advancement:ab4025f1-628a-43fd-9672-e7be242ee1ad:acquisition:ed0f9364-81fd-4d98-8812-3c326a4c10cb",
+          "mechanicsCustomized": false,
+          "additionalActionsCustomized": false,
+          "sourceActionIds": [],
+          "usesCustomized": false,
+          "selectedOptionMaterialization": {
+            "overall": "complete",
+            "execution": "none",
+            "dependencyReview": [],
+            "requiresConfiguration": false,
+            "facets": {
+              "activation": "not-applicable",
+              "trigger": "not-applicable",
+              "rollOrSave": "not-applicable",
+              "target": "not-applicable",
+              "effect": "not-applicable",
+              "scaling": "not-applicable",
+              "usesRecovery": "not-applicable",
+              "resources": "not-applicable",
+              "properties": "automated",
+              "grants": "not-applicable",
+              "improvements": "not-applicable",
+              "descriptiveExternal": "not-applicable"
+            }
+          },
+          "acquisitionTrainingSkills": []
+        }
+      }
+    }
+  ],
+  "spellcasting": {
+    "profiles": [],
+    "spells": [],
+    "slotPools": []
+  },
+  "inventory": {
+    "carryingSize": "Medium",
+    "ammunitionSelections": {},
+    "ammunitionLastShots": {},
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "items": []
+  },
+  "sharedResources": [
+    {
+      "id": "41af007a-c70f-4f75-9165-79c91b351132",
+      "familyKey": "dnd5e:rages",
+      "poolScope": "owner",
+      "name": "Rages",
+      "description": "Barbarian resource extracted from its generated progression table.\n\nYou regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.\n\nWhen you roll Initiative, you can regain all expended uses of Rage. After you regain uses of Rage in this way, you can't do so again until you finish a Long Rest.",
+      "owner": {
+        "kind": "class-instance",
+        "id": "e3c05b09-a170-4af9-9e34-37903c844a31"
+      },
+      "unit": {
+        "kind": "uses",
+        "label": "uses",
+        "dieSize": null
+      },
+      "capacity": {
+        "kind": "class-progression",
+        "classInstanceId": "e3c05b09-a170-4af9-9e34-37903c844a31",
+        "entries": [
+          {
+            "level": 1,
+            "capacity": 2,
+            "dieSize": null
+          },
+          {
+            "level": 3,
+            "capacity": 3,
+            "dieSize": null
+          },
+          {
+            "level": 6,
+            "capacity": 4,
+            "dieSize": null
+          },
+          {
+            "level": 12,
+            "capacity": 5,
+            "dieSize": null
+          },
+          {
+            "level": 17,
+            "capacity": 6,
+            "dieSize": null
+          }
+        ]
+      },
+      "contributions": [],
+      "state": {
+        "spent": 0,
+        "spentUnits": [],
+        "cooldown": null
+      },
+      "recovery": [
+        {
+          "id": "91663f50-a076-46e4-8644-b50956608003",
+          "trigger": "short-rest",
+          "amount": {
+            "kind": "fixed",
+            "value": 1
+          },
+          "selection": "automatic",
+          "minimumClassLevel": null
+        },
+        {
+          "id": "0fa84e34-143b-460a-9b4a-3dd72612e40e",
+          "trigger": "long-rest",
+          "amount": {
+            "kind": "full"
+          },
+          "selection": "automatic",
+          "minimumClassLevel": null
+        }
+      ],
+      "manualOverride": null,
+      "grant": {
+        "identity": "vault-markdown|srd-2024:srd-2024-barbarian|2024|class:e3c05b09-a170-4af9-9e34-37903c844a31:resources|resource|rages",
+        "key": "resource:rages",
+        "scope": "class:e3c05b09-a170-4af9-9e34-37903c844a31:resources",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        }
+      },
+      "reconciliation": {
+        "status": "synchronized",
+        "message": ""
+      },
+      "provenance": {
+        "origin": "build-grant",
+        "state": "linked",
+        "source": {
+          "provider": "vault-markdown",
+          "sourceId": "srd-2024:srd-2024-barbarian",
+          "edition": "2024",
+          "documentPath": "@dnd5e-srd/2024/classes/srd-2024-barbarian.md",
+          "revision": "6",
+          "contentHash": null
+        },
+        "appliedSnapshot": {
+          "key": "rages",
+          "familyKey": "dnd5e:rages",
+          "classLevel": 1,
+          "confidence": "structured",
+          "capacity": {
+            "kind": "class-progression",
+            "classInstanceId": "e3c05b09-a170-4af9-9e34-37903c844a31",
+            "entries": [
+              {
+                "level": 1,
+                "capacity": 2,
+                "dieSize": null
+              },
+              {
+                "level": 3,
+                "capacity": 3,
+                "dieSize": null
+              },
+              {
+                "level": 6,
+                "capacity": 4,
+                "dieSize": null
+              },
+              {
+                "level": 12,
+                "capacity": 5,
+                "dieSize": null
+              },
+              {
+                "level": 17,
+                "capacity": 6,
+                "dieSize": null
+              }
+            ]
+          },
+          "recovery": [
+            {
+              "trigger": "short-rest",
+              "amount": {
+                "kind": "fixed",
+                "value": 1
+              },
+              "selection": "automatic",
+              "minimumClassLevel": null
+            },
+            {
+              "trigger": "long-rest",
+              "amount": {
+                "kind": "full"
+              },
+              "selection": "automatic",
+              "minimumClassLevel": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "background": {
+    "backstory": "",
+    "appearance": "",
+    "personalityTraits": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "organizations": "",
+    "allies": "",
+    "enemies": ""
+  },
+  "notes": {
+    "entries": [
+      {
+        "id": "1ff3d028-d606-4264-a7c9-71338c057f92",
+        "title": "Campaign Hooks",
+        "bodyMarkdown": ""
+      },
+      {
+        "id": "e9f79d49-fbd9-4aba-a7e5-43d691e281b4",
+        "title": "Current Campaign State",
+        "bodyMarkdown": ""
+      },
+      {
+        "id": "3f004b14-f0ef-44bf-ada0-1432d337d288",
+        "title": "Connections",
+        "bodyMarkdown": "### Quests\n\n### Groups\n\n### People"
+      },
+      {
+        "id": "8c3cf5c6-85a1-43e9-bb31-980eb0c4b47b",
+        "title": "Faction Standings",
+        "bodyMarkdown": ""
+      },
+      {
+        "id": "31f5679d-8789-4856-85e3-34b39cd8157d",
+        "title": "Session Journal",
+        "bodyMarkdown": ""
+      }
+    ]
+  },
+  "extras": {
+    "companions": [],
+    "vehicles": [],
+    "customEntries": []
+  },
+  "presentation": {
+    "activeTab": "build",
+    "collapsedSections": [],
+    "compactMode": false,
+    "theme": "fantasy"
+  },
+  "extensions": {}
+}

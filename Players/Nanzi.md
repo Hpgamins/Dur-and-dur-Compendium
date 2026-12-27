@@ -1,2 +1,7 @@
-Nanzi has taken claim and is responsible for [[Cheshire]]'s lore
+
+```query
+tag:#Nanzi
+```
+
+
 #player

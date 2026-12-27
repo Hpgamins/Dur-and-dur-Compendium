@@ -1,5 +1,5 @@
 {
-  "newCharacterFolder": "Kompendium",
+  "newCharacterFolder": "Characters",
   "exportFolder": "Character Exports",
   "itemLibraryFolder": "example-vault/Items",
   "featLibraryFolder": "example-vault/Conditions",
@@ -22,7 +22,7 @@
   "nonSrdAncestries": [],
   "nonSrdFeatures": [],
   "nonSrdBackgrounds": [],
-  "dataFolder": "Kompendium/Character Sheet Data",
+  "dataFolder": "Characters/Character Sheet Data",
   "newCharacterIcon": "FasUser",
   "diceRollerEnabled": true,
   "mobileHomebrewCreationEnabled": true,

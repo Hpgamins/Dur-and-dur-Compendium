@@ -95,6 +95,26 @@
       "x": 640,
       "y": 230,
       "z": 21
+    },
+    "StoryLine/DND Adventures/Scenes/00-15 Web Of Lies.md": {
+      "x": 960,
+      "y": 230,
+      "z": 24
+    },
+    "StoryLine/DND Adventures/Scenes/00-16 They’re Not Bay Gulls.md": {
+      "x": 0,
+      "y": 460,
+      "z": 25
+    },
+    "StoryLine/DND Adventures/Scenes/00-17 The Bear Witch Project.md": {
+      "x": 320,
+      "y": 460,
+      "z": 26
+    },
+    "StoryLine/DND Adventures/Scenes/Khazad-dûm Kingdom.md": {
+      "x": 640,
+      "y": 460,
+      "z": 27
     }
   }
 }

@@ -2,7 +2,7 @@
 
 Overview 
 
-- **Vibe & Culture:** Elves often value art, song, poetry, lore, and martial grace, though their long lifespans can make them feel detached, patient, or occasionally aloof to shorter-lived folk. [[1]]
+- **Vibe & Culture:** Elves often value art, song, poetry, lore, and martial grace, though their long lifespans can make them feel detached, patient, or occasionally aloof to shorter-lived folk. 
 - **Aging & Rest:** Rather than sleeping like humans, elves enter a 4-hour **Trance** meditation for a Long Rest.
 
 Common Subraces & Lineages

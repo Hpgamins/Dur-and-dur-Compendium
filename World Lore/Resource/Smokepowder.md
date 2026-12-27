@@ -5,5 +5,6 @@ Smoke powder, an earlier variant of the famous [[Runepowder]] it still has many 
 - Cheaper to produce than Runepowder
 - Unstable and prone to pre-mature detonation
 
+![[example-vault/Images assets/Smokepowder-5e.webp]]
 
 #Keenan #Resource #WorldLore
