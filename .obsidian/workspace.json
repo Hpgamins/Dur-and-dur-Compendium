@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Idea's for the world -Work in progress stuff-/Primer Information/World Primer.md",
+                "file": "World Lore/Races/Elves/Elves.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "World Primer"
+              "title": "Elves"
             }
           }
         ]
@@ -275,8 +275,13 @@
   },
   "active": "07d72df20f899023",
   "lastOpenFiles": [
-    "World Lore/History/Khazad-dûm Kingdom.md",
+    "World Lore/Culture/Elven hatred.md",
+    "World Lore/Races/Elves/Elves.md",
+    "World Lore/Races/Elves",
+    "Implemented Idea's/Dominant species.md",
     "Idea's for the world -Work in progress stuff-/Primer Information/World Primer.md",
+    "Implemented Idea's",
+    "World Lore/History/Khazad-dûm Kingdom.md",
     "Kompendium/placeholder.md",
     "World Lore/Cities/Middlesteel.md",
     "World Lore/Laws/Slavery.md",
@@ -300,9 +305,6 @@
     "World Lore/Characters/Thergroic Nightfoot.md",
     "World Lore/Laws/Administration.md",
     "World Lore/Politics/Vassal States.md",
-    "World Lore/Races/Dwarves/Dwarves.md",
-    "World Lore/Resource/Smokepowder.md",
-    "World Lore/Resource/Runepowder.md",
     "World Lore/Politics",
     "World Lore/Weapons",
     "World Lore/Region/Khazad-dûm/Khazad-dûm image.png",
@@ -318,8 +320,6 @@
     "World Lore/Region/Khazad-dûm",
     "World Lore/Resource",
     "World Lore/Planets",
-    "World Lore/Characters",
-    "World Lore/Continents",
     "Pasted image 20261224183827.png",
     "Untitled.canvas"
   ]
