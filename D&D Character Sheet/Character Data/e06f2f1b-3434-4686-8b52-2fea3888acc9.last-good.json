@@ -1,9 +1,9 @@
 {
   "schemaVersion": 253,
   "characterId": "e06f2f1b-3434-4686-8b52-2fea3888acc9",
-  "revision": 28,
+  "revision": 29,
   "createdAt": "2026-12-27T15:42:15.291Z",
-  "updatedAt": "2026-12-27T15:46:47.802Z",
+  "updatedAt": "2026-12-27T15:46:58.577Z",
   "rulesContext": {
     "defaultEdition": "2024",
     "allowMixedEditions": true,
@@ -2852,7 +2852,59 @@
       }
     ]
   },
-  "actions": [],
+  "actions": [
+    {
+      "id": "cc63f76e-faad-4204-83ca-2377c0171932",
+      "name": "New Action",
+      "descriptionMarkdown": "",
+      "owner": null,
+      "mechanics": {
+        "activation": "action",
+        "duration": "",
+        "trigger": "",
+        "reminders": [],
+        "roll": {
+          "kind": "none",
+          "ability": null,
+          "proficient": false,
+          "bonus": 0,
+          "formula": ""
+        },
+        "save": {
+          "calculation": "none",
+          "targetAbility": null,
+          "ability": null,
+          "dc": 10
+        },
+        "target": {
+          "range": "self",
+          "normal": null,
+          "long": null,
+          "area": "none",
+          "areaSize": null
+        },
+        "effects": [],
+        "ammunition": {
+          "mode": "automatic",
+          "family": "automatic",
+          "customFamily": "",
+          "consumption": 1
+        },
+        "outcomes": [],
+        "spending": {
+          "mode": "informational",
+          "options": []
+        }
+      },
+      "uses": null,
+      "provenance": {
+        "origin": "manual",
+        "state": "detached",
+        "source": null,
+        "appliedSnapshot": null
+      }
+    }
+  ],
   "features": [
     {
       "id": "59f1d50c-1c42-4446-abf1-25aeca3a10cc",

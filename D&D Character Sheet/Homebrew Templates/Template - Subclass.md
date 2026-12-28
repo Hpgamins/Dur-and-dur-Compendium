@@ -1,9 +1,9 @@
 ---
 cssclasses:
-- json5e-class
+  - json5e-class
 tags:
-- ttrpg-cli/subclass
-- ttrpg-cli/compendium/src/5e/homebrew-2024
+  - ttrpg-cli/subclass
+  - ttrpg-cli/compendium/src/5e/homebrew-2024
 ---
 # [Subclass name]
 *[Parent class name](./[parent class file name].md): [Class feature that gives the subclass]*

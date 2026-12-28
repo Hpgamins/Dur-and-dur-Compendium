@@ -1,7 +1,9 @@
 {
   "dataFolder": "D&D Character Sheet/Character Data",
-  "characterFolder": "1-Characters",
-  "generatedContentRoots": [],
+  "characterFolder": "Characters",
+  "generatedContentRoots": [
+    "Homebrew"
+  ],
   "showSrdCharacterChoices": true,
   "sheetTextSize": "default",
   "showAutomationDetails": false,

@@ -1,5 +1,6 @@
 {
   "readableLineLength": false,
   "propertiesInDocument": "visible",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
 }

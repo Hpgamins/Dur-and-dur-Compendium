@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiWebhook",
       "LiShieldEllipsis",
       "FasUser",
       "LiBookmarkOff",
-      "LiBookOpenText",
-      "LiShovel"
+      "LiBookOpenText"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -88,6 +88,5 @@
   "Note Making Resources": "LiShovel",
   "StoryLine": "LiBookOpenText",
   "Unfinished Lore": "LiBookmarkOff",
-  "Characters/test.md": "FasUser",
   "D&D Character Sheet": "LiShieldEllipsis"
 }
