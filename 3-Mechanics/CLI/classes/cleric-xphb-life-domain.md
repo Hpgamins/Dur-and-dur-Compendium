@@ -58,13 +58,13 @@ At each indicated cleric level, you add the listed spells to your spells prepare
 
 **Life Domain Spells**
 
-| Cleric Level | Spells |
-|--------------|--------|
-| 1st | [bless](/3-Mechanics/CLI/spells/bless.md), [cure wounds](/3-Mechanics/CLI/spells/cure-wounds.md) |
-| 3rd | [lesser restoration](/3-Mechanics/CLI/spells/lesser-restoration.md), [spiritual weapon](/3-Mechanics/CLI/spells/spiritual-weapon.md) |
-| 5th | [beacon of hope](/3-Mechanics/CLI/spells/beacon-of-hope.md), [revivify](/3-Mechanics/CLI/spells/revivify.md) |
-| 7th | [death ward](/3-Mechanics/CLI/spells/death-ward.md), [guardian of faith](/3-Mechanics/CLI/spells/guardian-of-faith.md) |
-| 9th | [mass cure wounds](/3-Mechanics/CLI/spells/mass-cure-wounds.md), [raise dead](/3-Mechanics/CLI/spells/raise-dead.md) |
+| Cleric Level | Spells                                                                                                                               |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| 1st          | [bless](/3-Mechanics/CLI/spells/bless.md), [cure wounds](/3-Mechanics/CLI/spells/cure-wounds.md)                                     |
+| 3rd          | [lesser restoration](/3-Mechanics/CLI/spells/lesser-restoration.md), [spiritual weapon](/3-Mechanics/CLI/spells/spiritual-weapon.md) |
+| 5th          | [beacon of hope](/3-Mechanics/CLI/spells/beacon-of-hope.md), [revivify](/3-Mechanics/CLI/spells/revivify.md)                         |
+| 7th          | [death ward](/3-Mechanics/CLI/spells/death-ward.md), [guardian of faith](/3-Mechanics/CLI/spells/guardian-of-faith.md)               |
+| 9th          | [mass cure wounds](/3-Mechanics/CLI/spells/mass-cure-wounds.md), [raise dead](/3-Mechanics/CLI/spells/raise-dead.md)                 |
 ^life-domain-spells
 
 ### Bonus Proficiency (Level 1)

@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "e336a39f0c8d984a",
+        "id": "47b69710e3ce4317",
         "type": "tabs",
         "children": [
           {
-            "id": "80384917043c45a3",
+            "id": "5e00789e09f501dd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-FR Wiki/05-History & Culture/Books & Texts/Planar & Cosmological Works/Planar & Cosmological Works.md",
+                "file": "5-Resources/DND Character Sheet Assets/5.2.1b Classes/Bard.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Planar & Cosmological Works"
+              "title": "Bard"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:Category/Item",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -113,7 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 423.5
+    "width": 411.5
   },
   "right": {
     "id": "c96eb0764330115e",
@@ -272,52 +272,53 @@
       "storyline:StoryLine projects": false
     }
   },
-  "active": "80384917043c45a3",
+  "active": "5e00789e09f501dd",
   "lastOpenFiles": [
-    "4-FR Wiki/05-History & Culture/Books & Texts/Books & Texts.md",
-    "4-FR Wiki/05-History & Culture/05-History & Culture.md",
-    "4-FR Wiki/4-FR Wiki.md",
-    "3-Mechanics/3-Mechanics.md",
-    "2-World/01-Regions/Brassmarch.md",
-    "2-World/01-Regions/01-Regions.md",
-    "2-World/2-World.md",
-    "4-FR Wiki/08-Objects & Resources/08-Objects & Resources.md",
-    "4-FR Wiki/09-Sources & Meta/09-Sources & Meta.md",
-    "1-DM Toolkit/0-Home.md",
-    "1-Party/Character Sheets/Character Sheets.md",
-    "1-Party/1-Party.md",
-    "1-DM Toolkit/1-DM Toolkit.md",
-    "1-Party/DM style Sheets/DM style Sheets.md",
-    "1-Party/DM style Sheets/Lyra Thistledown.md",
-    "1-Party/DM style Sheets/Bram Ironford.md",
-    "2-World/01-Regions/Cheshire.md",
-    "2-World/01-Regions/Khazad-dûm.md",
-    "2-World/02-Hubs/02-Hubs.md",
+    "5-Resources/DND Character Sheet Assets/5.2.1b Classes/Cleric.md",
+    "5-Resources/DND Character Sheet Assets/5.2.1a Species/Dragonborn.md",
+    "5-Resources/DND Character Sheet Assets/5.2.1a Species/_Species Index.md",
+    "5-Resources/z_Assets/z_Assets.md",
+    "5-Resources/Hex codes for Icon Colouring/Colours general.md",
+    "5-Resources/z_Assets/Maps/BaldursGate.webp",
+    "5-Resources/z_Assets/Map Icons/Codex - Room Ring.svg",
+    "5-Resources/z_Assets/Images/troll skull manor-tavern floor.jpg",
+    "5-Resources/z_Assets/Images/the_wide-baldurs_gate.webp",
+    "5-Resources/z_Assets/Images/nerise vael.jpg",
+    "5-Resources/z_Assets/Images/Ellyn_Harbreeze.webp",
+    "5-Resources/z_Assets/Images/Elfsong_Tavern_Overview.jpg",
+    "5-Resources/z_Assets/Images/Baldurs Gate.webp",
+    "5-Resources/z_Assets/Images/2024-phb-half-elf.png",
+    "5-Resources/z_Assets/Images/-phb-hill-dwarf.webp",
+    "5-Resources/Content from Original Vault/Baldur's Gate.md",
+    "5-Resources/Content from Original Vault/Baldur's Gate 2/Baldur's Gate.md",
+    "5-Resources/Content from Original Vault/Baldur's Gate/Baldur's Gate.md",
+    "5-Resources/Character Sheet Data/Character Sheet Data.md",
+    "5-Resources/Character Sheet Data/V2/V2.md",
+    "5-Resources/z_Templates/z_Templates.md",
+    "5-Resources/Homebrew Templates/Homebrew Templates.md",
     "5-Resources/5-Resources.md",
-    "2-World/08-Items/08-Items.md",
-    "2-World/08-Items/Dwarven War Weapons.md",
-    "5-Resources/Images assets/Armoury.webp",
+    "3-Mechanics/3-Mechanics.md",
+    "3-Mechanics/CLI/CLI.md",
+    "3-Mechanics/CLI/vehicles/vehicles.md",
+    "3-Mechanics/CLI/bestiary/bestiary.md",
+    "5-Resources/StoryLine/DND Adventures/DND Adventures.md",
+    "5-Resources/SRD 5.1 - 2014/5.1c Subclasses/Path of the Berserker.md",
+    "5-Resources/SRD 5.1 - 2014/5.1c Subclasses/School of Evocation.md",
+    "5-Resources/SRD 5.1 - 2014/5.1c Subclasses/Way of the Open Hand.md",
+    "5-Resources/SRD 5.1 - 2014/5.1i Spells/Contagion.md",
+    "5-Resources/SRD 5.1 - 2014/5.1i Spells/Clone.md",
+    "5-Resources/SRD 5.1 - 2014/5.1i Spells/Blight.md",
+    "5-Resources/SRD 5.1 - 2014/5.1f Feats/_Feats Index.md",
+    "5-Resources/SRD 5.1 - 2014/5.1f Feats/Grappler.md",
+    "D&D Character Sheet/Character Data/9acbc7b6-b8ce-4234-9aad-8aed941b7a92.json",
+    "D&D Character Sheet/Character Data",
+    "D&D Character Sheet",
     "5-Resources/Images assets/Unconfirmed 273302.crdownload",
-    "World Lore/Weapons/Dwarven War Weapons.md",
-    "2-World/10-History/10-History.md",
-    "2-World/09-Planet/09-Planet.md",
-    "2-World/06-People/06-People.md",
     "2-World/08-Items/Resource",
     "example-vault/Images assets/Cheshire Image.markers.json",
     "example-vault/Images assets",
     "example-vault",
     "World Lore/Cities",
-    "World Lore/Continents",
-    "World Lore/Culture",
-    "2-World/08-Items/Resources",
-    "5-Resources/z_Assets/Placeholder Images/MapPlaceholder.png",
-    "Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png.markers.json",
-    "Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png",
-    "5-Resources/Images assets/Middlesteel.png",
-    "5-Resources/Images assets/Khazad-dûm image.png",
-    "5-Resources/Images assets/Smokepowder-5e.webp",
-    "5-Resources/Images assets/Runepowder.webp",
-    "5-Resources/Images assets/Propaganda posters.webp",
-    "5-Resources/Images assets/Cheshire Image.png"
+    "World Lore/Continents"
   ]
 }
