@@ -1,0 +1,34 @@
+{
+  "size": {
+    "w": 7680,
+    "h": 4320
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    "5-Resources/Images assets/Brassmarch Map v0.2 Without Names.png"
+  ],
+  "overlays": [],
+  "activeBase": "5-Resources/Images assets/Brassmarch Map v0.2 Without Names.png",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {},
+  "textLayers": []
+}

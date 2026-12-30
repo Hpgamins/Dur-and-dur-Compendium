@@ -8,7 +8,7 @@
   "autoCreateFocusFiles": true,
   "autoCreateForAttachmentFolder": false,
   "autoCreateForFiles": false,
-  "enableCollapsing": true,
+  "enableCollapsing": false,
   "excludeFolders": [],
   "whitelistFolders": [],
   "showDeleteConfirmation": true,
@@ -63,7 +63,7 @@
     "explorer": true,
     "path": true
   },
-  "settingsTab": "general",
+  "settingsTab": "file_explorer",
   "supportedFileTypes": [
     "md",
     "canvas"

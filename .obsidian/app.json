@@ -1,9 +1,10 @@
 {
   "readableLineLength": false,
   "alwaysUpdateLinks": true,
-  "propertiesInDocument": "visible",
+  "propertiesInDocument": "hidden",
   "promptDelete": true,
   "defaultViewMode": "source",
   "livePreview": true,
-  "attachmentFolderPath": "5-Resources/z_Assets/Review"
+  "attachmentFolderPath": "5-Resources/z_Assets/Review",
+  "showInlineTitle": false
 }

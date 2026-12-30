@@ -4,24 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "e336a39f0c8d984a",
+        "id": "4cf44a4403d5805a",
         "type": "tabs",
         "children": [
           {
-            "id": "80384917043c45a3",
+            "id": "ee19ca97ee8bb019",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-FR Wiki/05-History & Culture/Books & Texts/Planar & Cosmological Works/Planar & Cosmological Works.md",
-                "mode": "source",
+                "file": "5-Resources/5-Resources.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Planar & Cosmological Works"
+              "title": "5-Resources"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:Category/Item",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -113,7 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 423.5
+    "width": 615.5
   },
   "right": {
     "id": "c96eb0764330115e",
@@ -228,12 +228,32 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
+              "icon": "dices",
+              "title": "Initiative Tracker"
             }
           },
           {
             "id": "d3e09ef9cf5acb6f",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "16a2ca95edfce609",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "028162e421f84292",
             "type": "leaf",
             "state": {
               "type": "DICE_ROLLER_VIEW",
@@ -247,8 +267,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 849.5,
-    "collapsed": true
+    "width": 849.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -261,9 +280,9 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian42-brat:BRAT": false,
       "obsidian-custom-frames:Open Interactive Mapping": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-5e-statblocks:Open Creature pane": false,
       "helpmate:HelpMate": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-kanban:Create new board": false,
       "obsidian-import-json:JSON/CSV Importer": false,
       "pexels-banner:🚩 Pixel Banner Menu": false,
@@ -272,49 +291,49 @@
       "storyline:StoryLine projects": false
     }
   },
-  "active": "80384917043c45a3",
+  "active": "9a69b9ddada17e37",
   "lastOpenFiles": [
-    "4-FR Wiki/05-History & Culture/Books & Texts/Books & Texts.md",
-    "4-FR Wiki/05-History & Culture/05-History & Culture.md",
-    "4-FR Wiki/4-FR Wiki.md",
-    "3-Mechanics/3-Mechanics.md",
-    "2-World/01-Regions/Brassmarch.md",
-    "2-World/01-Regions/01-Regions.md",
-    "2-World/2-World.md",
-    "4-FR Wiki/08-Objects & Resources/08-Objects & Resources.md",
-    "4-FR Wiki/09-Sources & Meta/09-Sources & Meta.md",
-    "1-DM Toolkit/0-Home.md",
-    "1-Party/Character Sheets/Character Sheets.md",
-    "1-Party/1-Party.md",
-    "1-DM Toolkit/1-DM Toolkit.md",
-    "1-Party/DM style Sheets/DM style Sheets.md",
-    "1-Party/DM style Sheets/Lyra Thistledown.md",
-    "1-Party/DM style Sheets/Bram Ironford.md",
-    "2-World/01-Regions/Cheshire.md",
-    "2-World/01-Regions/Khazad-dûm.md",
-    "2-World/02-Hubs/02-Hubs.md",
+    "1-Party/Character Sheets/New Character.md",
     "5-Resources/5-Resources.md",
-    "2-World/08-Items/08-Items.md",
-    "2-World/08-Items/Dwarven War Weapons.md",
+    "D&D Character Sheet/Character Data/7dc53de0-0b12-4ac4-97a8-7a05e74a6fe7.json",
+    "D&D Character Sheet/Character Data",
+    "D&D Character Sheet",
+    "3-Mechanics/3-Mechanics.md",
+    "1-Party/1-Party.md",
+    "2-World/2-World.md",
+    "1-DM Toolkit/1-DM Toolkit.md",
+    "0-The DMs Codex Starter Vault Tutorial/0-The DMs Codex Starter Vault Tutorial.md",
+    "2-World/01-Regions/01-Regions.md",
+    "2-World/01-Regions/Brassmarch.md",
+    "2-World/01-Regions/Cheshire.md",
+    "5-Resources/Images assets/Brassmarch Map v0.2 Without Names.png.markers.json",
+    "0-Scratch Notes/Campaign Workflow/Campaign Workflow.md",
+    "0-Scratch Notes/Campaign Workflow/01 - Session Prep/01 - Session Prep.md",
+    "5-Resources/Images assets/Brassmarch Map v0.2 Without Names.png",
+    "5-Resources/Images assets/Khazad-dûm image.png",
+    "5-Resources/Images assets/Current map.md",
+    "1-Party/DM style Sheets/DM style Sheets.md",
+    "1-Party/Character Sheets/Test.md",
+    "D&D Character Sheet/Character Data/8d6738fb-2328-43d8-84d1-cb62f853902d.json",
+    "D&D Character Sheet/Character Data/8d6738fb-2328-43d8-84d1-cb62f853902d.last-good.json",
+    "1-Party/Character Sheets/New Character 2.md",
+    "0-Scratch Notes/0-Scratch Notes.md",
+    "2-World/10-History/10-History.md",
+    "2-World/07-Quests/07-Quests.md",
+    "2-World/06-People/06-People.md",
+    "1-DM Toolkit/Campaign Workflow.md",
+    "2-Session Journals/2-Session Journals.md",
+    "5-Resources/Character Sheet Data/Character Sheet Data.md",
+    "3-Mechanics/CLI/CLI.md",
+    "3-Mechanics/CLI/vehicles/vehicles.md",
+    "D&D Character Sheet/Character Data/9acbc7b6-b8ce-4234-9aad-8aed941b7a92.json",
     "5-Resources/Images assets/Armoury.webp",
     "5-Resources/Images assets/Unconfirmed 273302.crdownload",
-    "World Lore/Weapons/Dwarven War Weapons.md",
-    "2-World/10-History/10-History.md",
-    "2-World/09-Planet/09-Planet.md",
-    "2-World/06-People/06-People.md",
     "2-World/08-Items/Resource",
     "example-vault/Images assets/Cheshire Image.markers.json",
-    "example-vault/Images assets",
-    "example-vault",
-    "World Lore/Cities",
-    "World Lore/Continents",
-    "World Lore/Culture",
-    "2-World/08-Items/Resources",
     "5-Resources/z_Assets/Placeholder Images/MapPlaceholder.png",
-    "Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png.markers.json",
     "Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png",
     "5-Resources/Images assets/Middlesteel.png",
-    "5-Resources/Images assets/Khazad-dûm image.png",
     "5-Resources/Images assets/Smokepowder-5e.webp",
     "5-Resources/Images assets/Runepowder.webp",
     "5-Resources/Images assets/Propaganda posters.webp",

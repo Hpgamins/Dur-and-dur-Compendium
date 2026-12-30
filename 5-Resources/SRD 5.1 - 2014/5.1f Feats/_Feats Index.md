@@ -1,3 +1,0 @@
-# Feats
-
-- [Grappler](Grappler.md)

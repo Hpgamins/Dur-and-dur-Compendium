@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiPen",
-      "LiPersonStanding",
-      "LiBox",
-      "LiBookText",
-      "LiWrench"
+      "LiAlertTriangle",
+      "LiAlarmClockCheck",
+      "‼",
+      "⁉",
+      "LiPen"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -35,29 +35,16 @@
     "useInternalPlugins": false
   },
   "Kompendium/test.md": "FasUser",
-  "Maps/World map/Current map.md": {
-    "iconName": "LiMap",
-    "iconColor": "#85ea6d"
-  },
-  "Maps": "LiMap",
-  "Maps/Cheshire/Cheshire.md": {
-    "iconName": "LiMountain",
-    "iconColor": "#bbdaa4"
-  },
   "example-vault/Monsters": "RaMonsterSkull",
   "example-vault/Spells": "LiWand",
-  "Idea's for the world -Work in progress stuff-": "LiQuestionMarkGlyph",
-  "Implemented Idea's": "LiLaptopMinimalCheck",
-  "Unfinished Lore": "LiBookmarkOff",
   "1-Party/Players": "RaPlayerKing",
   "0-Scratch Notes": "LiNotebook",
   "0-The DMs Codex Starter Vault Tutorial": "LiHelpingHand",
   "1-DM Toolkit": "LiToolbox",
   "1-Party": "LiGroup",
-  "2-Session Journals": "RaBook",
   "2-World": "LiGlobe",
   "3-Mechanics": "LiWrench",
   "4-FR Wiki": "LiBookText",
   "5-Resources": "LiBox",
-  "Homebrew": "LiPen"
+  "D&D Character Sheet": "LiAlertTriangle"
 }

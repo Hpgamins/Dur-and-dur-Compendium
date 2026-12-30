@@ -14,6 +14,7 @@ aliases:
 > [!tldr] Class and Feature Progression
 > 
 > <table class="class-progression">
+
 > <thead>
 > <tr><th colspan='5'></th></tr>
 > <tr class="class-progression"><th class"level">Level</th><th class"pb">PB</th><th class"feature">Features</th><th class="value">Rages</th><th class="value">Rage Damage</th></tr>
@@ -39,6 +40,7 @@ aliases:
 > <tr class="class-progression"><td class"level">19th</td><td class"pb">+6</td><td class"feature"><a href='#Ability Score Improvement (Level 19)' class='internal-link'>Ability Score Improvement</a></td><td class="value">6</td><td class="value">+4</td></tr>
 > <tr class="class-progression"><td class"level">20th</td><td class"pb">+6</td><td class"feature"><a href='#Primal Champion (Level 20)' class='internal-link'>Primal Champion</a></td><td class="value">Unlimited</td><td class="value">+4</td></tr>
 > </tbody></table>
+
 
 ^class-progression
 

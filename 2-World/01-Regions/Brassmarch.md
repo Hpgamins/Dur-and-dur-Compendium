@@ -37,7 +37,7 @@ reference_image:
 Use the Zoom-map block below for a zoomable regional map. Replace the placeholder image with the real map asset and adjust the display settings to taste.
 
 ```zoommap
-image: Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png
+image: 5-Resources/Images assets/Brassmarch Map v0.2 Without Names.png
 # markers is optional; defaults to <image>.markers.json
 # markers: 5-Resources/z_Assets/Placeholder Images/MapPlaceholder.png.markers.json
 

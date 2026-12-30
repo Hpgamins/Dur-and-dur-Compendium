@@ -1,3 +1,0 @@
-There is a cool homebrew dnd mechanic used in critical role. Instead of just leveling up your dm tells you that you are due to level up. Then at some point during the story or campaign you decide when the level up occurs so it can be integrated into…
-#mechanic #Connor
-

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 253,
+  "characterId": "7dc53de0-0b12-4ac4-97a8-7a05e74a6fe7",
+  "revision": 1,
+  "createdAt": "2026-12-30T21:17:46.299Z",
+  "updatedAt": "2026-12-30T21:17:46.307Z",
+  "rulesContext": {
+    "defaultEdition": "2024",
+    "allowMixedEditions": true,
+    "houseRules": {
+      "dyingExhaustion": "standard",
+      "unarmedDamage": "standard"
+    },
+    "contentRoots": [
+      "3-Mechanics"
+    ]
+  },
+  "identity": {
+    "name": "New Character",
+    "playerName": "",
+    "pronouns": "",
+    "campaign": "",
+    "status": "Active",
+    "portraitPath": "",
+    "portraitPosition": {
+      "x": 50,
+      "y": 50,
+      "zoom": 100
+    }
+  },
+  "build": {
+    "abilityGeneration": {
+      "method": null
+    },
+    "leveling": {
+      "mode": "xp",
+      "experiencePoints": 0
+    },
+    "species": null,
+    "background": null,
+    "classInstances": [],
+    "levelHistory": [],
+    "choices": [],
+    "advancements": [],
+    "rulesOverrides": [],
+    "equipmentAcquisitions": [],
+    "grants": [],
+    "suppressedGrants": []
+  },
+  "abilities": {
+    "strength": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "dexterity": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "constitution": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "intelligence": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "wisdom": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    },
+    "charisma": {
+      "base": 10,
+      "modifiers": [],
+      "manualOverride": null
+    }
+  },
+  "hitPoints": {
+    "adjustments": [],
+    "legacy": null
+  },
+  "rollModifiers": [],
+  "proficiencies": [],
+  "defences": [],
+  "mechanicalProperties": [],
+  "playState": {
+    "hitPoints": {
+      "current": 0,
+      "temporary": 0
+    },
+    "inspiration": false,
+    "exhaustion": 0,
+    "conditions": [],
+    "deathSaves": {
+      "successes": 0,
+      "failures": 0
+    },
+    "stable": false,
+    "zeroHpSaveAttempts": [],
+    "pendingZeroHpSave": null,
+    "concentration": null,
+    "activeEffects": [],
+    "skillAbilityOverrides": {},
+    "checkCustomizations": {},
+    "favourites": [],
+    "mechanicReminders": [],
+    "customSkillChecks": [],
+    "toolChecks": [],
+    "combat": {
+      "armorClassMode": "automatic",
+      "manualArmorClass": 10,
+      "initiativeBonus": 0,
+      "cover": "none",
+      "speeds": {
+        "walk": 30,
+        "fly": 0,
+        "swim": 0,
+        "climb": 0,
+        "burrow": 0
+      },
+      "senses": {
+        "darkvision": 0,
+        "blindsight": 0,
+        "tremorsense": 0,
+        "truesight": 0
+      },
+      "customSenses": []
+    },
+    "hitDice": []
+  },
+  "actions": [],
+  "features": [],
+  "spellcasting": {
+    "profiles": [],
+    "spells": [],
+    "slotPools": []
+  },
+  "recordReviews": [],
+  "inventory": {
+    "carryingSize": "Medium",
+    "ammunitionSelections": {},
+    "ammunitionLastShots": {},
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "items": []
+  },
+  "sharedResources": [],
+  "background": {
+    "backstory": "",
+    "appearance": "",
+    "personalityTraits": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": "",
+    "organizations": "",
+    "allies": "",
+    "enemies": ""
+  },
+  "notes": {
+    "entries": [
+      {
+        "id": "c243bd67-629f-4eb7-bcbf-2b6d99e9199d",
+        "title": "Campaign Hooks",
+        "bodyMarkdown": ""
+      },
+      {
+        "id": "4f514287-1a74-4ae2-9c12-28974a100918",
+        "title": "Current Campaign State",
+        "bodyMarkdown": ""
+      },
+      {
+        "id": "d1aedbf8-6f00-4044-85fb-5a047f728c38",
+        "title": "Connections",
+        "bodyMarkdown": "### Quests\n\n### Groups\n\n### People"
+      },
+      {
+        "id": "6aa9c5d3-3b74-4e29-a7a5-91f59e544f85",
+        "title": "Faction Standings",
+        "bodyMarkdown": ""
+      },
+      {
+        "id": "90edffe4-915f-4cc7-acaf-e6d38203b647",
+        "title": "Session Journal",
+        "bodyMarkdown": ""
+      }
+    ]
+  },
+  "extras": {
+    "companions": [],
+    "vehicles": [],
+    "customEntries": []
+  },
+  "presentation": {
+    "activeTab": "build",
+    "collapsedSections": [],
+    "compactMode": false,
+    "theme": "fantasy"
+  },
+  "extensions": {}
+}
