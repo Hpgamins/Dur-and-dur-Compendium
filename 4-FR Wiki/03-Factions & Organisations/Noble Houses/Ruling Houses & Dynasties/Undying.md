@@ -1,0 +1,17 @@
+---
+title: "Undying"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Undying"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Undying
+
+The **Undying** referred to the trio of [[rom|undead giants]] who were the true rulers of the necropolis of [[Sokkar]] as of [[1367 DR]].
+
+Their names were Noq the Inspired, Arun the Ever-Vigilant, and Merodach the Deprived.
+
+1. Activities
+The rom left Sokkar to itself unless a pressing matter arose. When the city was still inhabited the Undying entertained the [[human]] rulers who made yearly pilgrimages seeking the wisdom of the undead.

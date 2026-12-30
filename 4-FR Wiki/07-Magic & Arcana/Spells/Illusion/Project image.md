@@ -1,0 +1,25 @@
+---
+title: "Project image"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Project_image"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Project image
+
+- Project image*** was an [[illusion]] spell that created an illusory double that could talk and cast spells.
+
+1. Effects
+The spell created a shadow duplicate of the spellcaster. It looked, sounded, and smelled like the caster but was intangible. The shadow mimicked actions (including speech), unless the caster concentrated on making it act differently. Casters could see through a mimic's eyes and hear through its ears as if they were standing where it was. A caster could choose to switch from seeing through its eyes to seeing normally&mdash;or back again.
+
+If desired, any spell transferred by touch could originate from the shadow instead of from the body of the caster. (The shadow was quasi-real, just real enough to cast spells that originated from the caster.) The shadow could cast spells on itself only if those spells affected shadows.
+
+The caster required an unobstructed path to the shadow duplicate. Any obstruction or instantaneous movement by the caster caused the spell to end.
+
+1. Components
+In addition to somatic and verbal components, the spell required a doll resembling the caster, worth at least 5 [[Currency|gp]] in materials.
+
+1. History
+The spell was attributed to [[Arcanist|Netherese arcanist]] [[Toscudlo]] in  and was originally called ***Toscudlo's project image***.

@@ -1,0 +1,12 @@
+---
+title: "Phantasmal terrain"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Phantasmal_terrain"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Phantasmal terrain
+
+- Phantasmal terrain*** is a [[spell]] of the [[illusion|illusion school]] [[illusion]] used by [[wizard]]ly initiates to hinder their enemies. When cast, *phantasmal terrain* creates the illusion of forbidding and difficult to cross terrain within an area of five feet in radius within 100 feet of the wizard. This effect can last for several minutes, slowing the movements of creatures within by as much as half, who become so distracted that they become vulnerable to far more mundane traps and hazards. *Phantasmal terrain* is taxing on the mind of its caster, however, and can only be cast once per day.

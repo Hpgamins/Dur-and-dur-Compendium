@@ -1,0 +1,38 @@
+---
+title: "Estanil"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Estanil"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Estanil
+
+> [!infobox|right]+
+> # Estanil
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Town |
+> | **Region** | [[Semphar]], [[Hordelands]] |
+> | **Races** | Humans, [[Elf|elves]], [[goblinoid]]s |
+
+- Estanil** was a small burg located in northern [[Semphar]] on the banks of the [[River Estan]] near the [[Shalhoond]] forest.
+
+1. Description
+The town of Estanil was considered a rarity in Semphar, for the fact that its buildings were made mostly out of wood, a rare resource in that land.
+
+The town was surrounded on three sides by a wooden stockade, and on the fourth by the waters of [[Gbor Nor]]. Built around a small harbor, the town's primary center was a collection of sawmills located on the River Estan.
+
+Most houses inside the city were two-stories high, though poorer farmers lived in smaller homes outside the stockade.
+
+1. Economy
+Considered bustling for its size, the town was a major center of the lumber industry in the region, taking lumber from the nearby Shalhoond forest and shipping it to the other ports on  Gbor Nor. Some of the lumber cut there was shipped as far as [[Thay]] and [[Mulhorand]].
+
+1. Population
+Largely independent in personality, the city contained a number of [[Elf|elves]] and [[Goblinoid|goblin-kind]], due to being so close to the forest. Each of these groups lived in different parts of the city, as riots and brawls between them were common.
+
+The Caliph of Semphar had stationed around 5,000 men in the city, led by [[Abul Fiydah|Amir Abui Fiydah]], in an attempt to hold on to such an isolated and independent town. However, the amir's power was limited, as he could rarely defy the [[Council of Loggers]], who used threats of strikes, embargoes, and even secession, to get what they wanted. As the city controlled the nation's only source of lumber, he was often forced to comply with their demands.
+
+The Caliph was not all powerless in the situation, however, and had several times burnt down the town and slain its citizens, when he grew tired of their actions.

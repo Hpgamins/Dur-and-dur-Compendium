@@ -1,0 +1,25 @@
+---
+title: "Krak al-Uruj"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Krak_al-Uruj"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Krak al-Uruj
+
+> [!infobox|right]+
+> # Krak al-Uruj
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Fortress |
+
+- Krak al-Uruj** was a *[[Midani dictionary|qal'at]]* found in the [[Cities of the Ancients]] region of [[Cities of the Ancients|east Zakhara]] in [[1367 DR]].
+
+1. Geography
+The fortress was located just north of where [[Al-Sayaj Mountains]] ended. The fortress occupied a brief expanse of land in far southern reaches of the desert of the [[Haunted Lands]] that was sandwiched between the mountains and the jungles of the Cities of the Ancients. It was approximately  west of the [[Nogaro River]].
+
+1. Activities
+Historically, the fortress was a strategic location to guard against any attackers skirting Al-Sayaj Mountains into the Cities of the Ancients. It was unoccupied as of 1367 DR.

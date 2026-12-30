@@ -1,0 +1,33 @@
+---
+title: "Lesser segarran"
+category: Humanoids
+source_url: "https://forgottenrealms.fandom.com/wiki/Lesser_segarran"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - humans
+---
+# Lesser segarran
+
+- Lesser [[segarran]]s** were unique servants of the savage goddess [[Ragarra]]. Their transformation was achieved by a [[Ragarran priest]]ess casting the spell *[[create jungle minions]]* if they desired the effect to be permanent, or *[[conjure jungle minions]]* to create a temporary lesser segarran.
+
+[[Crocodile]]s, as well as [[human]]s and [[3-Mechanics/CLI/bestiary/humanoid/humanoid]]s, could be transformed in this manner with or without their consent. In the case of crocodiles, babies were often used.
+
+1. Description
+Lesser segarrans were humanoid, having the head and tail of a large crocodile on a heavily muscled frame.
+
+1. Combat
+Lesser segarrans possessed the martial skills of average warriors, though their supernatural strength made them particularly dangerous during combat. These creatures could also attack with a savage bite.
+
+All lesser segarrans had a slight resistance to [[magic]].
+
+1. Habitat/Society
+Lesser segarrans were found within the [[Cities of the Ancients]] region of [[Cities of the Ancients|east Zakhara]]. All lesser segarrans, regardless of their previous origins, could communicate via [[Midani language|Midani]] or the dead tongues of [[Nog]] and [[Kadar]].
+
+When Ragarra's power and influence was at its height, lesser segarrans could transform into a human or humanoid form at will, allowing them to pass easily among civilization. They lost this ability with the decline of Ragarra's worship, though wise men might assume Ragarra would return this power to her minions should her influence rise again.
+
+1. Ecology
+As one might expect, lesser segarrans were ravenous carnivores. They consumed the flesh of both natural creatures and foes slain during combat. Consuming the flesh of fallen enemies was a ritual honoring Ragarra.
+
+Upon its death a lesser segarran would revert to its previous form.
+

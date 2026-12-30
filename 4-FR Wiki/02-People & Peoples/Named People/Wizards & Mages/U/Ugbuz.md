@@ -1,0 +1,22 @@
+---
+title: "Ugbuz"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Ugbuz"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Ugbuz
+
+- Ugbuz** was an [[orog]] veteran serving under a "scarred" [[wizard]] of the [[Cult of the Dragon]] in the ruins of [[Myth Drannor]] *circa* [[1369 DR]].
+
+1. Relationships
+Ugbuz did not like the Cult of the Dragon nor the wizard he was honor-bound serving. He disliked most members of the Cult, especially its leader, [[Kya Mordrayn]], as he felt she was usurping the titles of the deity Ugbuz worshiped, Shar.
+
+Ugbuz revered his dark lady Shar. He was convinced that he was touched by her avatar dressed in feathers, the event that turned him to worship the goddess. He spoke often and at length about his deity, to utter irritation of his fellow veteran stationed alongside Ugbuz in the Dwarven Dungeons.
+
+1. History
+In [[1369 DR]], Ugbuz, along with another fellow orog veteran, were honor-bound to serving one of the wizards of the Cult of the Dragon that occupied the ruins of Myth Drannor. Under the Cult's command, Ugbuz and the other veteran were stationed in the [[Dwarven Dungeons|Halls of Light]], tasked guarding the stairs up to the *Room of Words* inside the [[House of Gems]]. When the orogs encountered the group of adventurers opposing the Cult of the Dragon, the [[Veiled Ones]], the veterans were delighted to know that the heroes slew their master. Both orogs were friendly enough and shared information with the adventurers who freed them from servitude. The orog veterans shared the info on recently captured [[Halfling|hin]] junk dealer, and merchant [[Nottle]], the activities of the Cult and the *[[Pool of Radiance (disambiguation)|pool of radiance]]*, as well as warned the Veiled Ones of the high concentration of Cultists and fellow orogs in the House of Gems.
+
+When the heroes asked the orogs about the Mistress of the Night, Shar, Ugbuz started praising the goddess, claiming she touched him, to great disdain of the veteran orog next to him. The fellow orog attacked Ugbuz, trying to make him stop praising the goddess, killing the Shar's devotee in the process.

@@ -1,0 +1,24 @@
+---
+title: "Broken Pike"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Broken_Pike"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Broken Pike
+
+> [!infobox|right]+
+> # Broken Pike
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Tavern |
+
+- The Broken Pike** was a tavern in the subterranean city of [[Skullport]] in [[Undermountain]]. It was owned and run by [[Marks]] in [[1370 DR]].
+
+1. Description
+A one-story tavern of shabby quality yet average prices, the Broken Pike's patron were a motley crew of fences, pirates, and smugglers. They were a tight-knit bunch who saw all strangers as targets and prey. One had to stay alert and ready for tricks or violence.
+
+Some regulars used the Broken Pike as a venue to plan their crimes, from theft to murder to worse deeds. It was also a meeting place for the [[Unseen]], so some regular patrons were [[doppelganger]]s. The [[duergar]] fence [[Thurn Blackskull]] could be found here many afternoons.

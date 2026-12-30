@@ -1,0 +1,32 @@
+{
+  "writingTrackerData": {
+    "history": {
+      "2026-12-24": 6689,
+      "2026-12-26": 2474,
+      "2026-12-27": 30
+    },
+    "characterHistory": {
+      "2026-12-24": 46416,
+      "2026-12-26": 14010,
+      "2026-12-27": 193
+    },
+    "revisionHistory": {
+      "2026-12-24": 7325,
+      "2026-12-26": 2476,
+      "2026-12-27": 60,
+      "2026-12-28": 9330
+    },
+    "changeHistory": {
+      "2026-12-24": {
+        "added": 548,
+        "deleted": 5
+      },
+      "2026-12-26": {
+        "added": 1,
+        "deleted": 1
+      }
+    },
+    "projectDeadlineIncludeWeekends": false,
+    "sprintLog": []
+  }
+}

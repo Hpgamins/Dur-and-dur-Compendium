@@ -1,0 +1,18 @@
+---
+title: "Zircon"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Zircon"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Zircon
+
+- Zircon** was a mineral that could be cut into faceted [[gem]]s.
+
+1. Description
+Zircon was volcanic in origin, found in igneous rock formations. It was a brownish crystal that turned pale blue when heated sufficiently and could be cut into faceted gemstones. Zircons were sometimes substituted for more valuable gems to fool the uninitiated, but anyone with a passing knowledge of gemology (a jeweler, a [[dwarf]], or even a seasoned adventurer) could notice the difference. Zircons had an affinity for magic and could be enchanted easily, making them a favorite for use in creating [[Category-Magic items|magical items]]. A typical specimen had a base value of 50 gp.
+
+1. Reputation
+Zircon was a common stone among the drow, a gem worn by drow of average station. It was considered the "fine stone" among them.

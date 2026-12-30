@@ -1,0 +1,19 @@
+{
+  "dataFolder": "D&D Character Sheet/Character Data",
+  "characterFolder": "1-Party/Character Sheets",
+  "generatedContentRoots": [
+    "3-Mechanics"
+  ],
+  "showSrdCharacterChoices": true,
+  "sheetTextSize": "default",
+  "showAutomationDetails": false,
+  "showTechnicalSources": false,
+  "developerMode": false,
+  "diagnosticLogging": false,
+  "showWhatsNew": true,
+  "lastWhatsNewVersion": "0.40.830",
+  "houseRules": {
+    "dyingExhaustion": "standard",
+    "unarmedDamage": "standard"
+  }
+}

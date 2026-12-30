@@ -1,0 +1,31 @@
+---
+title: "Manycoins Hall"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Manycoins_Hall"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Manycoins Hall
+
+> [!infobox|right]+
+> # Manycoins Hall
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Bank |
+
+- Manycoins Hall** was the primary [[manycoins services]] establishment operated by the city of [[Khôltar]], [[south Faerûn]], *circa* the [[1372 DR|Year of Wild Magic, 1372 DR]].
+
+1. Location
+This edifice was located at the western end of [[Hael Way]], although it faced Dubrinlar (the gate through the west wall of Khôltar) across the wide intersection of the two triple-wide streets, Hael Way and [[Orntathtar Way]], as did its next door neighbor, the [[Malgart House]]. Across Hael Way, to the south, was the popular luthdren (restaurant) [[Vandanamer's]]. Diagonally to the southwest was the [[Maerador House of Welcome]]. Diagonally to the northwest was [[Darrusktraal]], the garthraun (police) station and duty-house for Dubrinlar.
+
+1. Structure
+Manycoins Hall was a large, almost cubic building that was styled to radiate dignity. Whether it succeeded or not was a matter of taste.
+
+1. Interior
+The lobby contained a map of the city that was large and detailed enough to show each building in the city. The buildings were not named but were labeled with codes that only had meaning to the tax collectors.
+
+1. Services
+The main purpose of Manycoins Hall was as a bank and currency exchange house, but they also drew up and witnessed trade agreements and contracts for a small fee. Scribes were available for hire to make copies of documents.

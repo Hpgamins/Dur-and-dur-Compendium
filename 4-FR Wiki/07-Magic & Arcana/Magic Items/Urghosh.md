@@ -1,0 +1,18 @@
+---
+title: "Urghosh"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Urghosh"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Urghosh
+
+- Urghosh** was a type of sophisticated locking mechanism of great cunning created by the [[orc]] tribes of [[north Faerûn]].
+
+1. Description
+Urghosh locks were of district make; for the unfamiliar, they simply looked peculiar, but [[Rogue|rogues]] could identify the mechanism's origin. They would also know that urghosh locks were often laced with [[poison]]s such as [[carrion crawler brain juice]], which causes paralysis, among others. Very few thieves and rogues could safely remove said mechanisms, apart from the expert orc rogues who installed them in the first place.
+
+1. History
+In [[1369 DR]], some of the chests that belonged to the orcish tribes that feuded for territory with other inhabitants of the ruins of [[Myth Drannor]] were locked and secured by the urghosh. The chests were notoriously hard, almost impossible to safely open for anyone but the owners.

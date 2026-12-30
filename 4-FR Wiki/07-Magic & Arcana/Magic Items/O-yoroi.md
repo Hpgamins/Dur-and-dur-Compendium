@@ -1,0 +1,17 @@
+---
+title: "O-yoroi"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/O-yoroi"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# O-yoroi
+
+The **o-yoroi** was a type of [[List of armor|armor]] used in [[Kara-Tur]].
+
+1. Description
+The o-yoroi was a comprehensive ensemble of laced armor, comprising various components such as [[kote]], [[do-maru]], [[sode]], [[haidate]], [[kabuto]], and [[sune-ate]]. Additionally, it included several smaller pieces, including the mempo (face mask), nodawa (neck guard), wakibiki (armpit guards), sendan-no-ita, and hato-wo-no-ita (guards for the front of the armpit).
+
+Crafted as a matched set, the o-yoroi exhibited harmonious colors and patterns that complemented each other. This not only enhanced the visual appeal but also improved the overall fit of the armor, resulting in a superior armor compared to a collection of mismatched pieces.

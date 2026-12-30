@@ -1,0 +1,15 @@
+---
+title: "Allister Marnley"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Allister_Marnley"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Allister Marnley
+
+- Allister Marnley** was an inhabitant of [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]] who died some years before the late 15 century [[Marking the years|DR]].
+
+1. History
+Allister died sometime before the  and was buried in the Lower City Graveyard, not far from the Durinbold Mausoleum. His gravestone was etched with a single inscription: "Here rests Allister Marnley, taken too soon." A single love letter was left on the man's grave marker. [[Shadowheart]], a member of the Absolute Adversaries had known the man in her past, but the memory was taken away by the [[Church of Shar]]. But even with the memories gone, she still felt a twinge of sorrow over that loss, implying that Allister was someone she loved in the past, possibly a fellow Sharran who led a clandestine life and hid his faith. His grave may had been accidentally desecrated, and his body risen as a [[zombie]] by Nina Dortmell, a talented child with a [[The Gift|gift]], who was trying to resurrect her recently deceased brother.

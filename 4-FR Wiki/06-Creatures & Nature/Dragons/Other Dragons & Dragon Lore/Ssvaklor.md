@@ -1,0 +1,29 @@
+---
+title: "Ssvaklor"
+category: Dragons
+source_url: "https://forgottenrealms.fandom.com/wiki/Ssvaklor"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - dragons
+---
+# Ssvaklor
+
+- Ssvaklors** were a species of lesser dragon that came to be because of [[Yuan-ti]] meddling.
+
+1. Description
+Ordinary ssvaklors were some  long and  in weight. Greater ssvaklors were twice as long and weighed more than three times as much, but otherwise had the same typically draconic build with wings that were too small for flight.
+
+1. Abilities
+Ssvaklors were capable at swimming but unable to fly; they had [[darkvision]], blindsense, and a keen sense of smell. They were immune to magic that caused sleep or paralysis; they were also immune to poisons, as they themselves were venomous. Ssvaklors also had a breath weapon in the form of a  (or  in the case of greater ssvaklors) cone of poisonous gas. Greater ssvaklors could also spit a glob of concentrated venom at targets up to  away.
+
+Ssvaklors had a few innate spell-like abilities, being able to replicate the effects of *[[animal trance]]*, *[[cause fear]]*, *[[darkness]]*, and *[[entangle]]* each once per day. Greater ssvaklors could replicate the effects of *[[animal shapes]]* (snakes only) once per day, as well.
+
+1. Combat
+Ssvaklors preferred to fight alone or with allies that were immune to poison, as they were too impatient to try and avoid hitting their allies with their breathe weapon. They preferred to open combat with their breathe weapon, then go into melee while the gas was still clearing.
+
+1. Ecology
+Ssvaklors naturally preferred to dwell in temperate marshes and often lived alongside and participated in the schemes of yuan-ti, though they themselves lacked the natural cunning and brilliance of that species.
+
+Ssvaklors were theoretically found anywhere yuan-ti dwelled, but they were most common in [[Najara]]. The [[House Extaminos]] of [[Hlondeth]] was known to be trying to hatch some ssvaklors as well.
+

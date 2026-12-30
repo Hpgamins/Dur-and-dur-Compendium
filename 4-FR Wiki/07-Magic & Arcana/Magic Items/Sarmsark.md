@@ -1,0 +1,17 @@
+---
+title: "Sarmsark"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Sarmsark"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Sarmsark
+
+- Sarmsark** was a common type of [[ale]] found and brewed all around the [[Sea of Fallen Stars]] as of the late 14 century [[Marking the years|DR]].
+
+1. Description
+The ale was a bitter and strong-tasting drink, flavored with [[orange]] rind, leaving a marmalade-like aftertaste in the drinker's mouth. Despite its flavor, Sarmsark was low in alcohol and allowed tavern goers to consume a great amount before becoming incapacitated. This made the drink a popular libation in cheap taverns.
+
+The brewing recipe was widely-known, and Sarmsark was created all around the nations of the Inner Sea, such as [[Sembia]], [[Thesk]], [[Turmish]], and many others.

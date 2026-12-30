@@ -1,0 +1,22 @@
+---
+title: "Hallucinatory terrain"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Hallucinatory_terrain"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Hallucinatory terrain
+
+- Hallucinatory terrain*** was an [[illusion]] spell that made one type of terrain look like another for a few hours.
+
+1. Effects
+This spell worked on natural terrain and areas with roads. A field could be made to look, sound, and smell like a swamp. A swamp could be covered with the illusion of a badlands, a badlands could look like rolling grassy hills, a hill
+like a cliff, a cliff like a gentle slope, a crevasse like a mountain pass, a road like a washed-out gully, and so on. Structures and creatures within the area were not hidden or their appearance altered, so an illusion that took this into account was more believable. The more subtle the change, like making a forest appear denser and darker, or increasing the slope of a hill, the less likely those in the area of effect would notice the change. Extreme changes, like a grassy field over a lake, were easily noticed as soon as person interacted with the scenery and fell victim to it.
+
+1. Components
+In addition to verbal and somatic components, this spell required a stone, a twig, and a blade of grass or piece of a green plant.
+
+1. History
+The spell was attributed to [[Arcanist|Netherese arcanist]] [[Toscudlo]] in  and was originally called *Toscudlo's hallucinatory terrain*.

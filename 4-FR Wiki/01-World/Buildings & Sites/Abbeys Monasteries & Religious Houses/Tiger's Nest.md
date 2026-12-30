@@ -1,0 +1,31 @@
+---
+title: "Tiger's Nest"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Tiger's_Nest"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Tiger's Nest
+
+> [!infobox|right]+
+> # Tiger's Nest
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | [[Monastery]] |
+
+The **Tiger's Nest** was an ancient [[monastery]] located in the [[Hordelands]].
+
+1. Description
+Built on the slopes of the [[A-Ling Shan]], and across the [[Jumpa River Gorge|Jumpa Chasm]], the monastery was inaccessible beyond the use of magic.
+
+1. History
+Built in the age of the [[Imaskar|Imaskari Empire]], the Tiger's Nest was originally an independent monastery of monks who fought against the evils of that empire, aiding the peasants of [[Imaskar]] against their rulers with powerful [[cleric]] spells. Their actions caused them to become known as the Invisible Tigers among the people, and their hidden fortress was nicknamed the Tiger's Nest.
+
+After the fall of the empire, most left the fortress, though the few that remained furthered their powers to the point they could survive on faith alone, without having to eat or even breathe.
+
+As of [[1359 DR]], only five monks remained at the Tiger's Nest, offering knowledge to those on the path of good. Their odd existence prevented them from fighting themselves, else they would vanish.
+
+The remaining Tigers viewed the Raja of [[Solon]], [[Ambuchar Devayam]], as their greatest enemy, though could do little against him due to his powers.

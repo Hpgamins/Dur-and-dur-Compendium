@@ -1,0 +1,99 @@
+---
+title: "Vaasa"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Vaasa"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Vaasa
+
+> [!infobox|right]+
+> # Vaasa
+> ###### Details
+> | | |
+> |---|---|
+> | **Region** | [[Cold Lands]], [[northeast Faerûn]] |
+> | **Government** | Feudal dictatorship |
+> | **Population** | 145,440 |
+> | **Religion** | [[Telos]], Dwarven pantheon, [[orc pantheon]], [[Auril]], [[Bane]], [[Cyric]] |
+> | **Languages** | [[Damaran language|Damaran]], Vaasan Creole |
+> | **Demonym** | Vaasan |
+> | **Imports** | Food, weapons |
+> | **Exports** | Copper, iron, silver, gems, furs |
+
+- Vaasa** () was an isolated and untamed land located in the [[Cold Lands]] of [[northeast Faerûn]]. It was the seat of power for the famed [[Zhengyi|Zhengyi the Witch-King]] in the mid 14 century [[Marking the years|DR]], and it was ruled by the [[Warlock Knights|Warlock Knights of Vaasa]] as of the late 15 century DR.
+
+1. Description
+Vaasa was an empty and inhospitable land of rolling hills, frozen wastes, meager grasslands, and open tundra with sporadic farms and the occasional wandering monster. It was always cold, with icy and dry winds blowing off the [[Great Glacier]] to the north. The winters brought deep freezes, and in the summers, fog blanketed the land and frigid waters from melting ice turned much of the tundra into boggy mud that was better traversed with [[sledge|sleds]] than [[wagon]]s.
+
+1. Geography
+Vaasa was the westernmost realm of the so-called [[Cold Lands]]. It was bordered to the north by the [[Great Glacier]] and surrounded to the south by the arc of the [[Galena Mountains|Galena and West Galena Mountains]]. [[Bloodstone Pass]] allowed access through the Galenas to [[Damara]] in the east, and these two nations were collectively known as the [[Bloodstone Lands]]. The West Galenas separated Vaasa from the lands of the [[Moonsea North]] to the west and from the [[Moonsea]] itself to the south. This region was dominated by the towns of [[Darmshall]] and [[Maur-Eturo]].
+
+   1. Geographical Features
+Vaasa was a realm of tundra, taking the form of moorlands in the west, wasteland in the north, and plains in the south.
+
+Every summer, the Great Glacier continued its retreat, inundating the tundra with icemelt and turning the land into mud&mdash;deep enough to reach a horse's stomach and treacherous enough that it could trap and drown unwary travelers&mdash;especially in the western moors where the [[Bottomless Bogs]] formed. This morass of muddy swampland was seasonal during the 14 century DR, but over the decades it became a permanent feature of the landscape. What icemelt did not seep into the mud found its way into the [[Beaumaris River]], which meandered from the Bogs through the central highlands at the bottom of a great gorge, known as the [[Clefts of Razack]], before arriving in the eastern lowlands and exiting Vaasa through Bloodstone Pass. The river bisected the realm, with the arid badlands of the [[Cinnabar Wastes]] in the north and the shortgrass steppes of [[Haatar-Baen]] and the Sunderland in the south.
+
+Because the Great Glacier kept melting, the northern border of Vaasa kept shifting northward. Between the 14 and 15 centuries DR, the [[Ice Run]]&mdash;labyrinthine ice formations in the Glacier’s edge&mdash;had melted away, thus adding the [[Lugsaas Chain]] Mountains to the landscape.
+
+   1. Flora & Fauna
+Little grew naturally in Vaasa save for the grasses of the southern steppes. There were no forests, and what few clumps of trees could be found were as often dead as alive. and Vaasan farmers cultivated a type of [[maize]] known as [[moon corn]]. However, the southwestern grasslands along the West Galena Mountains were locally known as the "Bleak Steppes" of Haatar-Baen because the soil was tainted and everything that grew in the area was inevitably poisonous.
+
+The land was inhospitable to all but the most hardy creatures and monsters. [[elk]], [[giant insect]]s (including [[Giant boring beetle|boring beetle]]s, [[giant leech|leeches]], [[giant tick|ticks]], and [[giant wasp|wasps]]), [[moon dog]]s,, [[snake]]s (including [[glacier snake]]s, venomous black snakes, Near the mountains and the Glacier to the north, it was not uncommon to encounter [[white dragon]]s, [[white pudding]]s, [[Winter wolf (disambiguation)|winter wolves]], and [[Polar bear|polar bears]], not to mention [[remorhaz]], so much so that hunting and killing a remorhaz was considered a right of passage among the [[White Worm]] [[barbarian]] tribe. The eastern and central badlands were home to [[Chromatic dragon|chromatic dragons]], [[bulette|bulettes]], and other similarly foul creatures. In the south, [[leucrotta]] stalked the steppes [[cave troll]]s, and [[Owlbear|owlbears]] haunted the mountains. Vaasans were known to tame the local [[griffon]]s as mounts. In the bogs to the west, [[troll]]s of the [[Bloodstone Lands|Kingdom of Bloodstone]], ruled by King [[Gareth Dragonsbane]] and his heirs.
+
+   1. The Warlock Knights
+As of the late 15 century DR, Vaasa was a feudal society in which all power rested with the [[Warlock Knights]]. Anyone who was not a member of the Knights was considered a lowly serf or a slave. All landowning nobility were members of the Knights called Fellthanes, who exercised total control over their fiefdoms and the people living within them. These fellthanes in turn were vassals of more powerful Knights known as Vindicators.
+
+The seat of the Warlock Knights' power was [[Telos (city)|Telos City]], where the Ironfell Council deliberated on matters of state within the grand [[Citadel of the Iron Sky]]. As these councilors had to journey from their holdings across Vaasa, they held court infrequently and often for no more than a total of five days out of each month.
+
+**14 Century**
+.]]As much of the land remained unclaimed, there were many prospectors who came to Vaasa seeking its natural treasures in the mid-to-late 14 century DR. Barter was also extremely common as the tools and supplies for survival could be far more valuable than [[gold]] to the average Vaasan. While some trade also occurred across the West Galenas to the Moonsea via [[Garumn's Climb]], more often than not this route was seldom used unless there were problems with the usual trade routes through Damara. 
+
+Vaasa's major imports were weapons and food. and their [[horse|workhorses]] came from both the [[Nars]] and [[Sosser]] breeds.
+
+**15 Century**
+.]]
+By the late 15 century DR, the Warlock Knights had transformed the Vaasan Gate into the "Iron Divide," completely sealing the Pass and using the Gate solely as a military fortification. However, this was seen as too long and too dangerous to be sustainable, even after incorporating the Beaumaris River between [[Moortown]] and [[Kond]] as part of the imports route. To solve the need for a faster route to the Moonsea, the Knights opened [[Gramble's Climb]] in the spring of [[1480 DR]] for a direct link between southeastern Vaasa and [[Hulburg]]. and while it was certainly true that their culture was largely informed by the harshness of their environment, it was tempered by the influence of [[Damaran]] culture from the east.
+
+As with most nations in the so-called [[Northeast Faerûn|Demonlands]], Vaasa used the [[Marking the years|Impilturan Calendar]], although in particular they spoke a guttural Many Vaasans also spoke some Dwarvish, [[Orc language|Orcish]], [[Chondathan]], or [[Uluik]], and knowing [[Goblin language|Goblin]], [[Giant language|Giant]], or even [[Abyssal language|Abyssal]] was not unheard of.
+
+[[Arcane magic]] was mistrusted but not unfamiliar to the people of Vaasa. With the rise of the Warlock Knights, however, the the practice of magic became strictly regulated as the Knights feared it could be used against them. Thus, any who wished to study magic had to first swear lifelong loyalty to the Knights as a [[nishaadhri]] (meaning "bound one").
+
+   1. Feudal Hierarchy
+During the latter half of the 15 century, the frontier-like spirit of Vaasa would be overshadowed by the oppressive class system put in place by the Warlock Knights. Only high-ranking Knights were entitled to own land, [[Auril]], [[Bane]], and [[Cyric]] had notable followings, and one of the legacies of Zhengyi the Witch-King was an enduring population of [[Orcus]] worshipers led by the [[Cult of the Goat's Head]]. As for [[Good]] or [[Category-Creatures with the lawful subtype|lawful]] deities, [[Tyr]] had a following as did [[Ilmater]], who was particularly popular given that hardship and suffering were endemic to life in Vaasa. The [[Church of Ilmater|Ilmatari faith]] was further encouraged by Gareth Dragonsbane and the [[Order of the Golden Cup]]. 
+
+Thanks to the large populations of orcs and half-orcs, worship of the [[orc pantheon]] was quite common, and likewise the longtime presence of the dwarves meant that the [[Morndinsamman]] were popular as well.
+
+1. Defenses
+Vaasa's strongest defensive asset was the land itself. Winters were harsh enough to destroy an army outright and summers brought on sucking mud that made marches arduous. Owing to the ever present dangers, most Vaasans in the 14 century DR had some training as [[Fighter|fighters]] and were familiar with the use of [[splint mail]] and the [[heavy mace|heavy]] or [[light mace|light]] [[mace]].
+
+During the reign of the Warlock Knights in the 15 century DR, Vaasa was defended by their fearsome standing armies bolstered by conscripted infantry, slave soldiers,
+
+1. History
+   1. Early History
+In the mythic past, the lands that would one day be Vaasa were part of the [[3-Mechanics/CLI/bestiary/giant/giant]] empire of [[Ostoria]]. The area was always known to be rich in gemstones, and the [[dwarf|dwarves]] established mining settlements in the region, including the twin mines of [[Delhalls]] and [[Talagbar]]. It wasn’t until the , that the Glacier began steadily melting, starting a centuries-long retreat northward that freed Vaasa, Damara, and [[Narfell]] from the ice for the first time in millennia.
+
+At this time, the edges of the Glacier were inhabited by tribes of nomadic [[Human|humans]], including the [[White Worm]] tribe, and as the ice melted they were followed by dwarven clans who settled the Galena Mountains. These waves of settlers swiftly pushed Vaasa's native herds of [[mammoth]] further and further east until there were no more left.
+
+For the first two centuries after the Glacier began retreating, Vaasa had little contact with or relevance to the rest of the Realms aside from serving as an inhospitable northern route for Damaran caravans to reach the [[Moonsea]]. Vaasa was often ignored by scholars and assumed by most to be an uncivilized frozen wasteland. Additionally, Vaasa was home to the great explorer Palus Frohm, who launched a 20 year expedition to the Great Glacier starting in the . Based on this experience, he wrote the definitive guide to arctic regions, 'Blood and Ice: Survival in the Great Glacier'. and Vaasa's reputation would be forever changed in the  when the [[lich]] [[Zhengyi|Zhengyi the Witch-King]] appeared. He raised [[Castle Perilous]] over the course of a single night, immediately claimed sovereignty of his new "Kingdom of Vaasa", and began recruiting an army of mercenaries, bandits, evil Vaasans, giants, monstrous humanoids, magical beasts&mdash;including many chromatic dragons&mdash;as well as raising a host of undead towards his cause of conquest. Within a year, he had full control of the region and had invaded neighboring Damara in what would come to be known as the [[Vaasan War]]. During this time, the Kingdom of Vaasa became feared as one of the most powerful realms in Faerûn. Within the Kingdom, evil religious practices flourished, and the locals were soon outnumbered by foreign mercenaries in service to the reclusive and evil Zhengyi,
+
+Zhengyi would be defeated two years later in the [[Bloodstone Wars]] of the , when [[Gareth Dragonsbane]] and a company of adventurers stormed Castle Perilous and severed Zhengyi's link to [[Orcus]], thus breaking the power of his undead armies. Despite his defeat and the destruction of Castle Perilous, Zhengyi's legacy and fears of his possible return continued to pollute the area for over a century. and a growing presence of worshipers of Tiamat at Castle Perilous. Gareth Dragonsbane, who had become King of Damara, made great efforts to fortify Bloodstone Pass against future incursions from Vaasa, including building the [[Vaasan Gate]], offering huge bounties for evil humanoids and bandits from the region, the creation of which had been a goal of his since he united Damara. This began to bear fruit when Palischuk all but swore fealty to his kingdom outright *circa* the , when he defeated a rival claim to the area from [[Bregan D'aerthe]].
+
+The most serious threat to Gareth Dragonsbane's growing power in Vaasa came in the , when [[Sammaster]], leader of the [[Cult of the Dragon]], unleashed the [[Rage of Dragons]] and began masquerading as a returned Zhengyi. This false Witch-King rallied an army of monstrous humanoids, giants, and raging dragons, and his horde seized the Vaasan and [[Damaran Gate]]s in a single night on [[Mirtul 3]], then invaded Damara. While this Witch-King was defeated fairly quickly, it took many months to rout the remains of his army and to reclaim the Vaasan Gate, Even after the Cult of the Dragon's defeat, it maintained cells in Vaasa and their agents would remain active near Moortown for over a century.
+
+At some point in the early 1370s DR, Gareth Dragonsbane appointed [[Rannek]] of [[Nesmé]], [[Zhai]] of [[Cedarleaf]], and [[Illius]] of [[Silverymoon]] as the first rulers of Vaasa.
+
+   1. The 15 Century DR
+During the rule of the Dragonsbanes, Vaasa was a peaceful if still largely inhospitable land. It continued to draw immigrants, especially from Impiltur. With this, they sealed Bloodstone Pass By this point, their conquests had driven thousands of Vaasan people and humanoids from their homes, and with Bloodstone Pass closed, these refugees gathered in [[Fugue (settlement)|tent cities]] or sought refuge in the Knights' own capital of [[Telos (city)|Telos]].
+| float  = 
+| width  = 
+| styles = 
+Vaasa was a land with two distinct populations. The first were the more civilized folk, including [[Vaasan]] and [[Damaran]] [[Human|humans]] in the [[Sunderland]] and southern cities, [[Half-orc|half-orcs]] and [[Sossrim]] humans in [[Palischuk]] to the north, and [[Shield dwarf|shield dwarves]] in the Galena mountains. These folk were largely farmers, trappers, and miners. The second population consisted of the nomadic tribes who inhabited the mountains and the wilds, mostly consisting of [[Gray orc|grey orcs]], [[Goblinoid|goblinoids]], [[3-Mechanics/CLI/bestiary/giant/giant|giants]], and human [[Barbarian|barbarians]]. These tribal humanoids vastly outnumbered the civilized folk as much as 25-to-1 in the mid-to-late 14 century DR, Some nomadic tribes were known to turn to cannibalism when food was scarce. The [[Underdark]] beneath Vaasa, particularly beneath the Galena mountains, was home to [[drow]] and [[duergar]].
+
+The humans who called themselves Vaasans were not a particularly honorable people, but they tended to honor their promises. They were persistent and sly hagglers with little sense of etiquette. Folk wore their hair and beards long, Marriages were referred to as "life pledges."
+- [[Ishe]], an outpost in Vaasa's far north.
+
+**Roads, passes, and waterways**
+- The [[Beaumaris River]], the main waterway which bisected the realm.

@@ -1,0 +1,13 @@
+.nia-hp-field {
+  display: inline-flex !important;
+  width: auto;
+}
+
+.nia-hp-field input[type="number"] {
+  width: 3.5rem;
+  min-width: 3.5rem;
+  max-width: 3.5rem;
+  text-align: center;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}

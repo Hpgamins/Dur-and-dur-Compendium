@@ -1,0 +1,17 @@
+---
+title: "Fanya bint Parigar"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Fanya_bint_Parigar"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Fanya bint Parigar
+
+- Fanya bint Parigar** was in charge of the [[Grand University of Huzuz]] located in the [[Huzuz-Pilgrims' District|Pilgrims' District]] of the City of Delights in [[1367 DR]].
+
+1. Activities
+Fanya was a priest of [[Zann]]. She was a proficient teacher who knew several languages, including [[Shou|Shou Lin]] from the distant northeast.
+
+She dreamed of the day that her school would be the grandest in all of Huzuz, though in reality she had a lot of work to do to accomplish such a feat.

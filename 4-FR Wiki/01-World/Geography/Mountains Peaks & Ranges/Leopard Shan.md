@@ -1,0 +1,32 @@
+---
+title: "Leopard Shan"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Leopard_Shan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Leopard Shan
+
+> [!infobox|right]+
+> # Leopard Shan
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Mountain range |
+> | **Also known as** | Mountain of the Leopard |
+
+The **Leopard Shan**, or the **Mountain of the Leopard**, was a mountain in the [[Hordelands]].
+
+1. Description
+Located east of the [[Howling Gap]], the lone peak of the Leopard Shan stood as a prominent landmark in the Hordelands.
+
+The ruins of an old monastery, Leopard Stupa, founded by monks from [[Khazari]], stood at the base of the peak. The monastery was once the westernmost influence of the [[Path of Enlightenment]], and stood for several centuries, providing shelter to travelers along the [[Silk Road]], only to be abandoned during the war between [[Solon]] and [[Ra-Khati]]. As of [[1359 DR]], travelers still used the ruins of the monastery for shelter, and kept them well preserved, often leaving supplies for the next traveler.
+
+An old [[Semphar|Sempharan]] saying “He’s gone east of the leopard” was used to describe people who passed by the mountain while fleeing the country, usually to avoid being arrested.
+
+Though free of monsters, bandits were a known problem in the region.
+
+1. Inhabitants
+The mountain was well known for the snow leopards that inhabited the upper portion of its peak.

@@ -1,0 +1,18 @@
+---
+title: "Osstiurr"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Osstiurr"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Osstiurr
+
+- Osstiurr** was a [[human]] House in [[Khôltar]], [[south Faerûn]], *circa* the [[1372 DR|Year of Wild Magic, 1372 DR]]. They held one of the twenty seats on the [[Onsruur]] (the hereditary council of lords) that was the *de facto* power in the Iron City.
+
+1. Organization
+The Osstiurr bloodline had an unfortunate tendency toward ugly facial features and short bodies that easily put on weight&mdash;most of them actually waddled when they walked&mdash;but no one dared laugh at their comical appearance. Despite their enormous wealth, they seemed to doubt their self-worth, because they trained their slaves to lavish each family member with praise a few times a day. There were dozens of bastard children, born of their kept slaves, that were allowed to live only if they showed promise as family factors and envoys. Partly as a hobby, and partly for lucrative sales, this family experimented with various vapors that caused sleep, gave crazed visions, broke the will, or brought death. The other Onsruur families were cautiously vigilant around the Osstiurr.
+
+1. Activities
+House Osstiurr was extremely wealthy from dealing in weapons, being moneylenders, and fencing stolen goods. They had extensive  business investments in [[Amn]] and [[Calimshan]] (where most of their bastard agents were sent to oversee the family's interests). Their dabbling with gaseous drugs was not a major source of income compared to their other activities.

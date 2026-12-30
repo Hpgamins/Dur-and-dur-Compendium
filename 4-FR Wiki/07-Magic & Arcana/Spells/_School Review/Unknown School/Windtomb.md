@@ -1,0 +1,26 @@
+---
+title: "Windtomb"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Windtomb"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Windtomb
+
+- Windtomb*** was a [[spell]] unique to [[Zakhara]], the Land of Fate.
+
+1. Effects
+This spell created an impenetrable tomb of wind that surrounded the target. This spell could be used on virtually anything ranging in size from a small animal to a fortress. Living creatures that were entombed entered a state of suspended animation similar to a [[temporal stasis|*temporal stasis*]] spell.
+
+The caster could determine if the windtomb was silent or if it howled or moaned. The cast also decided if the windtomb was invisible or consisted of colored air. Invisible windtombs imparted the invisibility to the target of the spell. Colored air blurred the contents of the windtomb. The caster also determined whether or not divination spells would ascertain the nature of the entombed target.
+
+Living creatures trying to break into or out of the wind tomb were thrown about and suffered damage accordingly. Creatures shifted into another plane could escape damage, though they still could not penetrate the windtomb.
+
+All magical attempts to enter or exit the windtomb failed.
+
+Windtombs were permanent unless dispelled by the caster or by using a full *[[wish]]*, making them the ultimate prisons or vaults.
+
+1. Components
+This spell required a custom-made figurine of the subject that was to be entombed to cast. These figurines cost at least 700 [[gold]] pieces.

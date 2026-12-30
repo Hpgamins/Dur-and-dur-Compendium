@@ -1,0 +1,20 @@
+---
+title: "Rosey"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Rosey"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Rosey
+
+The man known as "**Rosey**" was a sergeant, or [[Alzhedo dictionary|*musar*]] in the army of the bakkal of [[Cursrah]] between the time of [[Calim]]'s binding and that city-state's fall.
+
+1. Description
+Rosey had a birthmark on his cheek that looked something like a [[strawberry]] and that had earned him his nickname. He was a hulk of a man. As a *musar*, he wore a red braid.
+
+1. History
+Rosey served in the army of Cursrah for twelve years. In , while thoroughly inebriated, he participated in a friendly bar fight with the young officer cadet Tafir, but their raucous competition was stopped by their commanding officer.
+
+Upon leaving the bar, two assassins from the hatori guild attacked Tafir's female companion, having recognized that she was in fact the princess of Cursrah, Amenstar. Amenstar found herself nearly strangled to death by a [[Garotte|garrote]] and carried off to a thieves' den, but was pursued by her friends and many soldiers and civilians from the tavern. Rosey saved her life by punching her captor with a powerful blow, and he began carrying her to safety, but his neck was slit by another assassin, killing him.

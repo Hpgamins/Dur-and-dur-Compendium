@@ -1,0 +1,12 @@
+---
+title: "Merellan"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Merellan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Merellan
+
+- Merellan** was a veteran amongst the [[Blades of the Old Man]]. On the night of [[Tarsakh 25]], , he met up with [[Valmir]] at the door of the Tower of the Sun in [[Sentinelspire (fortress)|Sentinelspire]]. He relayed the situation, including that [[Talieth]] had been trapped by the vines, and that the vines were animate.

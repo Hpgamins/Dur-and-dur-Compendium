@@ -1,1 +1,1 @@
-[[Iron wall]]
+[[World Lore/Locations/Iron wall]]

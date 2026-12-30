@@ -1,0 +1,27 @@
+---
+title: "Landrise"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Landrise"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Landrise
+
+> [!infobox|right]+
+> # Landrise
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Cliffs |
+
+The **Landrise** was a large, sprawling cliff that speared through the middle of the [[Shaar]], effectively cutting the region into two halves.
+
+1. Geography
+The Landrise originated in the north on the eastern edge of the [[Firesteap Mountains]]. It stretched southward through the plains of the Shaar for many hundreds of miles, curving both east and west along the way. The [[River Shaar]] cascaded down the Landrise near the [[Great Rift]] and [[Trader's Way]] crossed the Landrise south of the river. The Landrise leveled-out within the [[Forest of Amtar]] near [[Dambrath]].
+
+1. Notable Locations
+- [[River Shaar]]
+- [[Trader's Way]]
+- [[Three Swords]]

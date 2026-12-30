@@ -1,0 +1,12 @@
+---
+title: "Lissa Uvarrk"
+category: Rogues
+source_url: "https://forgottenrealms.fandom.com/wiki/Lissa_Uvarrk"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rogues
+---
+# Lissa Uvarrk
+
+- Lissa Uvarrk** was a [[gnome]] of [[Thentia]], quite adept at [[transmutation]]. Per [[Rilitar Shadow-water]], she had died some time before [[Mirtul 20]] of . Presumably, this was because of a spirit she summoned, which slipped her leash. By [[Mirtul 26]], [[Taegan Nightwind]] and him were disabused of the idea, and certain that she had not summoned any spirits, but that a different magician had bound the fiend and used it to slay her.

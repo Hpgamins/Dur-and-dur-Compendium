@@ -1,0 +1,15 @@
+---
+title: "Maitung"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Maitung"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Maitung
+
+A **maitung** was a type of [[tunic]] worn by officials and scholars of [[Shou Lung]].
+
+1. Description
+A maitung was a floor-length jacket that hung to the floor and was buttoned up in the front all the way up to the high-collared neck. Most maitung were made of wool and silk in subdued colors.

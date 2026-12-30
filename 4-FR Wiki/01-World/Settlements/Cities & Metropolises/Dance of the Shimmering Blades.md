@@ -1,0 +1,18 @@
+---
+title: "Dance of the Shimmering Blades"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Dance_of_the_Shimmering_Blades"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Dance of the Shimmering Blades
+
+The **Dance of the Shimmering Blades** was a festival of [[3-Mechanics/Homebrew/psionics/psionics]]-users in the central plains of the [[Shaar]], established by the 1370s [[Marking the years|DR]].
+
+It took place every four years, sometime in the month of [[Calendar of Harptos|Eleasis]]. It was signaled, attendees reported, by pulses of energy felt through the earth, as if the land called to them with a welcoming invitation to return to their roots. Most passed through the trade city of [[Shaarmid]], swelling its transient population, before arriving at the festival site.
+
+There would be hundreds of people of many races, nearly all with some kind of psychic gift, whether a full power or a minor wild talent. Some never even knew they had psychic ability, but had been called anyway. But [[Wilder]]s felt the call with the most passion, and formed the majority of attendees.
+
+Attendees danced, drank and feasted, and partied well into the night over the course of seven days. Although none talked of why they'd come, they all felt a common connection and bond, even members of races and cultures traditionally opposed to one another. Attendees made lasting friendships and contemplated their own paths through life.

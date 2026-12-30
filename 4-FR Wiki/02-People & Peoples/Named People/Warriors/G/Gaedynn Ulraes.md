@@ -1,0 +1,36 @@
+---
+title: "Gaedynn Ulraes"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Gaedynn_Ulraes"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Gaedynn Ulraes
+
+- Gaedynn Ulraes** was a warrior and an officer in the [[Brotherhood of the Griffon]] mercenary company in the late 15 century [[Marking the years|DR]]. He was primarily known for his superb markmanship as an archer.
+
+1. History
+Gaedynn was from minor nobility and spent most of his youth as a hostage of the [[Elf|elves]] of the [[Yuirwood]], who taught him archery and woodcraft.
+
+He then traveled with Aoth and [[Cera Eurthos]] to [[Akanûl]] on a mission to convince the Akanûlans not to join Chessenta in a war against [[Tymanther]]. In order to convince Queen [[Arathane]] that the [[Dragonborn]] were not the ones responsible for attacks on villages and caravans, the Brotherhood and allied [[genasi]] journeyed to the lair of the [[Fang dragon|gray dragon]] [[Vairshekellabex]], killed him, and retrieved documents proving that clergy of [[Tiamat]] were responsible.
+
+Gaedynn returned to Chessenta with Aoth. He narrowly escaped death when Tchazzar discovered the Brotherhood's plotting and attempted to kill him while he was asleep with a common tart. Jhesrhi magically whisked him out of his room and flew him naked on the wind back to the Brotherhood's encampment outside Luthcheq. After he dressed himself for battle, he fought in the [[Battle of Luthcheq]], helping to defeat Tchazzar and Alasklerbanbastos.
+
+1. Relationships
+Gaedynn and Jhesrhi shared a common affection but, due to her fear of the touch of another sentient creature, their feelings never bloomed into romance. When Jhesrhi gain an aura of [[fire|elemental flame]] around her and was physically unable to stand close to other humans, it was unlikely they would ever develop their feelings.
+
+He was also the grandson of Aoth Fezim.
+
+1. Description
+Gaedynn was lanky and had shoulder-length reddish hair.
+
+1. Personality
+Gaedynn was intelligent and extremely cocky. He seemed to have a wisecrack for every situation. In spite of his fondness for Jhesrhi, he was quite a womanizer.
+
+1. Religion
+Although Gaedynn didn't appear to have strong faith in any gods, he sometimes called on the aid of [[Seldarine|elven deities]] such as [[Corellon]].
+
+1. Equipment
+Gaedynn carried an enchanted bow and wore [[brigandine]] armor. He flew the [[griffon]] Eider into battle.

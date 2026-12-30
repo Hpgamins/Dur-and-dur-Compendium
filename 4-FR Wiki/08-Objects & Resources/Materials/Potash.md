@@ -1,0 +1,20 @@
+---
+title: "Potash"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Potash"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Potash
+
+- Potash** was a manufactured substance that was widely used in the Realms.
+
+1. Availability
+Potash was widely produced around [[Faerûn]], in a process that involved soaking the ashes of wood fires.
+
+The [[Bedine]] of [[Anauroch]] produced and exported large amounts of potash, as well as the derivative [[soap]] and glass. The processes to make these were held as secrets by certain [[Bedine]] tribes, who did not believe that wider Faerûn knew how to produce potash, glass, or soap. If an outlander professed to know such a process, they were killed to protect the "secret".
+
+1. Usages
+Potash was used in a large array of techniques, including the production of glass, soap, and textiles, including felt, [[silk]], and menga cloth.

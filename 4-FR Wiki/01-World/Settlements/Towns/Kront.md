@@ -1,0 +1,41 @@
+---
+title: "Kront"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Kront"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Kront
+
+> [!infobox|right]+
+> # Kront
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Settlement |
+> | **Size** | Hamlet |
+> | **Population** | 267 |
+> | **Exports** | Food and drink |
+
+- Kront** was a small crossroads settlement and trade outpost situated where the [[Great Road]] intersected with the [[Cold Road]] on the plains of [[Ashanath]] in the [[Unapproachable East]]. It was repudiated by the nearby nations of [[Thesk]], [[Rashemen]], and the tribes of [[Narfell]], and was thus considered a part of the [[Great Dale]].
+
+1. Description
+Because of the terrible storms that came off [[Lake Ashane]] numerous times a year, all of the structures in Kront were built with cellars in which to to take shelter.
+
+1. Geography
+Kront was situated on the eastern end of the  long [[Great Road]], on the western shore of Lake Ashane.
+
+It was located about  south of the ruins of [[Shandaular]].
+
+1. Trade
+Considering the crossroads town was a neutral locale at a site nestled between several different nations and powers, it made an ideal location for traders to stop along their journeys. Kront's residents traded their wares and provided services for these road-weary merchants. They traded goods such as hake, [[trout]], and [[salmon]] from Lake Ashane along with smoked meats.
+
+1. Defenses
+The independent settlement remained strong even after enduring numerous raids from the [[Nar (ethnicity)|Nars]] horsemen of nearby [[Narfell]].
+
+1. Notable Inhabitants
+- Lord Chinilvur, the wealthiest man in town that claimed descendance from [[Impiltur]]an nobility.
+- Durtentan Palander, head of the local [[Ranger]] group.
+- Xander Capstal, captain of the local militia.

@@ -1,0 +1,25 @@
+---
+title: "The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis"
+category: Roads & Paths
+source_url: "https://forgottenrealms.fandom.com/wiki/The_Mortal_View:_Eyewitness_Accounts_of_the_Bhaalspawn_Crisis"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - roads-and-paths
+---
+# The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis
+
+- The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis*** was a text written after the [[Bhaalspawn crisis]] *circa* [[1369 DR]].
+
+1. Description
+- The Mortal View: Eyewitness Accounts of the Bhaalspawn Crisis* was a mass-produced tome of accounts. These books were cheaply made, which was apparent due to the poor-quality symbol of [[Bhaal]] printed on their fronts. The inside of the books were stamped with a guild seal from [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]].
+
+The accounts in this compiled text covered the main chapters of the crisis, with accounts from (or with regards to) [[Candlekeep]], [[Nashkel]], [[Amn]], [[Athkatla]], [[Saradush]], and Baldur's Gate.
+
+Such accounts differed in their takes on the crisis. There were hundreds of these accounts, for example:
+
+- A particular contributor noted that [[Imoen]] would often cause trouble, and was accompanied by [[Abdel Adrian]]. The contributor was not surprised that [[Bhaal]]'s blood coursed through them.
+- An Amnian mercenary stated that the crisis reminded him of [[Sarevok Anchev|Sarevok]], who was in league with the party that caused the [[Iron crisis]]. He claimed that he never thought that Sarevok could be a [[Bhaalspawn]].
+- A [[vampire]] loyal to [[Bodhi]] gave a distressed account, cursing both Bhaal and [[Jon Irenicus|Irenicus]] in the process.
+- A merchant of Saradush described how [[Bhaalspawn|The Five]] wreaked havoc through [[Tethyr]] and made it clear that they hoped the Bhaalspawn were all dead.
+- A [[Flaming Fist]] soldier gave his opinion on Bhaalspawn and would not comment further.

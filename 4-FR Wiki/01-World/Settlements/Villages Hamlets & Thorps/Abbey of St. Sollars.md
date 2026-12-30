@@ -1,0 +1,27 @@
+---
+title: "Abbey of St. Sollars"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Abbey_of_St._Sollars"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Abbey of St. Sollars
+
+> [!infobox|right]+
+> # Abbey of St. Sollars
+> ###### Details
+> | | |
+> |---|---|
+> | **Region** | [[Bloodstone Village]], [[Bloodstone (barony)|Bloodstone]], [[Damara]] |
+> | **Races** | Human |
+> | **Alignment** | LG, LN, NG |
+
+The **Abbey of Saint Sollars** was the temple of [[Ilmater]] in [[Bloodstone Village]], [[Damara]].
+
+1. Description
+The Abbey was a medium-sized building made up of an entrance hall, central sanctuary, a bell tower, and a parish house. The entrance hall opened to the outside by way of two large wooden doors. The sanctuary was the largest room of the structure. It was the central place of worship and contained several rows of wooden pews, a high arched buttressed ceiling, and a large altar on a raised dais. The Book of Saint Sollars laid open on the altar. Behind the altar, stained glass windows let light shine down upon the altar. The bell tower contained four floors with two large bells at the top. The parish house was attached to the side of the abbey and was where the resident abbot dwelt. It contained a small library of theological works, a copying room for scribing manuscripts, and four cells for the abbot and his assistants.
+
+1. Inhabitants
+[[Aldric|Abbot Aldric]] was the senior priest at the Abbey of Saint Sollars in the mid 14 century [[Marking the years|DR]].

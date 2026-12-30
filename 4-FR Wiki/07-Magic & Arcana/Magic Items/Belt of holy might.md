@@ -1,0 +1,21 @@
+---
+title: "Belt of holy might"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Belt_of_holy_might"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Belt of holy might
+
+A ***belt of holy might*** was a magical defensive item created by servants of [[Deity|deities]] in [[Faerûn]]. 
+
+1. Abilities
+These belts granted the same boons as a *[[belt of priestly might and warding]]*, except the duration of *[[magic circle against evil]]* or *[[Magic circle against good|against good]]* lasted for 110 minutes and the wearer was given the ability to cast *[[word of recall]]* once per day, limited to the wearer and a temple devoted to the deity of which the belt was associated.
+
+1. History
+Like its cousin items the *belt of priestly might* and *belt of priestly might and warding*, this belt first appeared in use after the [[Time of Troubles]].
+
+1. Creation
+To create a *belt of holy might*, the spells *[[barkskin]]*, *[[bull's strength]]*, *magic circle against evil* or *against good*, and *word of recall* were cast.

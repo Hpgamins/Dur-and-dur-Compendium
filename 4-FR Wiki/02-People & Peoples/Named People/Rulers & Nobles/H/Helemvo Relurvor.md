@@ -1,0 +1,24 @@
+---
+title: "Helemvo Relurvor"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Helemvo_Relurvor"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Helemvo Relurvor
+
+- Helemvo Relurvor**, also known as **Helemvo the Peerless** or **the Dread King**, was the king of the [[realm of the Mount]] in the late 14 century [[Marking the years|DR]].
+
+1. Description
+Helemvo was a small, balding man with glittering black eyes.
+
+1. Personality
+Tutored by the most vicious [[Ravens Bluff|Ravenaar]]s his father could find, Helemvo developed a cold, sour and twisted personality. With [[Tholander Relurvor|Tholander]] on his deathbed, Helemvo [[poison]]ed most of his siblings to cement his control over the realm. He was no stranger to intrigue and murder, targeting wealthy individuals to increase his own power.
+
+Helemvo was overly cautious, bordering on paranoia. He regularly spied on the inhabitants of his realm using magic, both watching them and invading their mind. He was particularly wary of [[Mind flayer]]s and other [[wizard]]s, eliminating them using poison, patrol attacks, or well-timed "accidents".
+
+The Dread King disliked combat and would rather flee when challenged, using magic to vanish or transform innocent folks into false duplicates of himself to be killed in his stead. He also used magic to hide his true shape when flirting with ladies, or when he wanted to visit his realm incognito.
+1. Activities
+Helemvo spent most of his time trying to increase his wealth and power without attracting too much attention on his secretive realm. He kept a jealous eye over the [[Way of Screaming Swords]], deploying various magical means to tightly control who used the [[portal]].

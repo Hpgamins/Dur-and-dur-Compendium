@@ -1,0 +1,15 @@
+---
+title: "Elminius Daresulk"
+category: Bards
+source_url: "https://forgottenrealms.fandom.com/wiki/Elminius_Daresulk"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - bards
+---
+# Elminius Daresulk
+
+- Elminius Daresulk**, [[Bard]] of [[Chondath]], was a well-known individual in the [[Vilhon Reach]] in the late 14 century [[Marking the years|DR]].
+
+1. History
+As of the , Elminius Daresulk was a vocal advocate for redrawing maps of the Vilhon Reach according to the political boundaries that often varied greatly from published maps of the region. Cultural and politically inaccurate maps led to trouble for adventurers who visited the region from afar, unaware of fragile political relations between the Free Cities and nations of the Reach.

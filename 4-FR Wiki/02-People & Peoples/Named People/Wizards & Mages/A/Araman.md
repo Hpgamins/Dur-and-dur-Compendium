@@ -1,0 +1,25 @@
+---
+title: "Araman"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Araman"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Araman
+
+- Araman** (also known as **Eveshi** and **Ahrraman**) was a priest of the former god of the dead, [[Myrkul]], and later a [[Red Wizards of Thay|Red Wizard]] who lived in [[Mulsantir]] in [[Thay]] in the late 14 century [[Marking the years|DR]].
+
+1. History
+He, along with his brother [[Akachi]], was offered as a "sacrifice" and he was given the name "Eveshi". He became a priest of Myrkul like his brother but unlike him Eveshi was shy and seldom spoke, often remaining in the shadow of his brother, though he would sometimes laugh or giggle. Akachi named him "Ahrraman".
+
+Ahrraman remained a cleric of Myrkul while his brother rose through the ranks, becoming high priest and a [[Chosen]] of his god.
+
+When, in the wake of the death of the [[Founder]], Akachi turned against his faith and god and started a crusade against Myrkul, Araman loyally joined him. After Akachi's defeat, Myrkul himself approached Araman and gave him a choice: to join his brother as a spirit eater or to correct these mistakes by killing the 'Red Woman'. Araman chose the latter, and was made immortal and placed under a *[[Geas-Quest|geas]]*. Araman came to believe he finally made a choice for himself, and tried to correct Akachi's acts by pursuing the Founder and returning her to the [[Wall of the Faithless]]. His previous reputation as the shy younger brother allowed him to join the [[Academy of Shapers and Binders]] unnoticed.
+
+In the , he led a coup against the headmistress [[Nefris]], one of the Founder's aspects, and sent the Red Wizard [[Khai Khmun]] to kill Lienna and [[Safiya]], but the latter, with the help of the [[Kalach-Cha]], killed Khmun. Araman was confronted by the Kalach-Cha in the Founder's Sanctum and was ultimately slain in the ensuing battle.
+
+His soul, however, had been bound to the [[Fugue Plane]], remaining there until he killed the Red Woman or died trying. He remained devoted to Myrkul, and continued to serve under the new god of the dead, [[Kelemvor]].
+
+If the Kalach-Cha chose to undertake the Third Crusade, then Araman would eventually confront the Kalach-Cha at Eternity's End, intent on stopping the crusade. He would be angered by the Kalach-Cha's choice, seeing them as stubborn and deluded as Akachi, and wished Myrkul had just left Akachi in the Wall and never started this mess. On the other hand, if the Kalach-Cha betrayed the crusade, then Araman would join the Kalach-Cha's party temporarily to help them stop the crusade and retrieve a soul from the Wall. In this case, a vengeful [[Kaelyn|Kaelyn the Dove]] would attack the Kalach-Cha instead of Araman at Eternity's End.

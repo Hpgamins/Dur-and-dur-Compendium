@@ -1,0 +1,31 @@
+﻿---
+title: "Water mephit"
+category: Elementals
+source_url: "https://forgottenrealms.fandom.com/wiki/Water_mephit"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Water mephit
+
+A **water mephit** was a [[mephit]] from the [[Elemental Plane of Water]].
+
+1. Description
+These mephits were composed of small scales, and had a light-blue tone. Their eyes were large and bulbous, and they had fin-like wings. Unlike other mephits, water mephits were proficient in several means of travel: running, flying, and swimming (which they were very skilled at).
+
+They smelled like brine and dripped with salt water. These creatures could also breathe in water and could consume any liquid, even dangerous substances.
+
+1. Personality
+Water mephits always seemed to be in a good mood, and were so cheerful that others found it annoying. They liked to play with other creatures, splashing them with water and creating currents. However, this sometimes got them in trouble.
+
+1. Combat
+Such mephits were immune to [[acid]], and could even breathe it over their foes. They could also blast enemies with water, which pushed them back. As with other mephits, they could attack with their claws and regenerate quickly. They were surprisingly strong.
+
+These semi-liquid mephits were immune to impaling or cutting from ordinary [[Category-Weapons|weapon]]s, as well as [[fire]]. However, they took far more damage from frost-based attacks. Water mephits could *[[gate]]* in other water mephits or [[ice mephit]]s.
+
+1. Society
+Such creatures made their home anywhere near abundant sources of water, to a large ocean, to winding rivers. They preferred to live around other creatures, in a diverse ecosystem.
+
+Usually unasked, they sometimes attached themselves to adventuring parties. Otherwise, other humanoids might have used them to maintain aquaria or kitchens, where they could quickly extinguish fires.
+

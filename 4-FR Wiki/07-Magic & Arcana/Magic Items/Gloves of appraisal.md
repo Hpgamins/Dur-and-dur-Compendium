@@ -1,0 +1,21 @@
+---
+title: "Gloves of appraisal"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Gloves_of_appraisal"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Gloves of appraisal
+
+- Gloves of appraisal*** were enchanted gloves blessed by [[Waukeen]] that at one time were commonly owned by wealthy merchants of [[Waterdeep]].
+
+1. Description
+These expensive-looking enchanted gloves were sewn out of finest [[silk]]s and embroidered with the image of Waukeen or her symbols.
+
+1. Powers
+The *gloves of appraisal* and their more powerful versions, *greater gloves of appraisal* were weaved with intricate magic that allowed the wearer to better gauge the weight and quality of gemstones and other smaller trade goods, increasing the effectiveness of the appraisal skill of the wearer.
+
+1. History
+- Gloves of appraisal* were commonly owned by the most prosperous merchants of Waterdeep before the [[Time of Troubles]]. Following the goddess' mysterious disappearance, most of the *gloves of appraisal* were sold by their owners who were disillusioned with the subject of their goddess not answering their prayers following the end of the Godswar. This made the *gloves of appraisal* a common item on the markets of the [[Sword Coast]], following the Merchant's Friend freedom and return to power in [[1370 DR]]. By [[1372 DR]], these gloves could be found in many cities along the coast, such as [[Neverwinter]], [[Daggerford]], and even in the ports of the [[Nelanther Isles]].

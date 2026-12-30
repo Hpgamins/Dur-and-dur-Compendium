@@ -1,0 +1,18 @@
+---
+title: "Myrddin Viligoth"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Myrddin_Viligoth"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Myrddin Viligoth
+
+- Myrddin Viligoth** was a former [[Red Wizards of Thay|Red Wizard of Thay]], who later fought for the good of [[Damara]] at the behest of god [[Ilmater]]
+
+1. History
+Myrddin born in [[Thay]] with attitude to magic; like all similar gifted children of that land he was enrolled in the tower of a [[Red Wizards of Thay|Red Wizard]] to learn all about magic. He was a good student and become a powerful wizard in time; but his heart was not filled with evil like all his fellow red wizards. So Myrddin, having finally understanding the evil of the red wizards ways, gave the courage to escape Thay. He arrived in Damara just after the demise of [[Zhengyi]], hoping to teach the [[Damaran]] about evilness of Thay. First he was welcomed with suspects and doubts but finally the wizard [[Emelyn|Emelyn the Gray]] took Myrddin under his wings. The two founded the [[Twilight Riders]], a group of wandering heroes that travel the south of Damara solving problems and fighting evil.
+
+1. Personality
+Myrddin was a very private person; only recently he converted to the Ilmater faith and was very enthusiast about his new god. He tolerate different religions path, unless conduct to evil.

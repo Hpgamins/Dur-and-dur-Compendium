@@ -1,0 +1,46 @@
+---
+title: "Broken Crown Inn"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Broken_Crown_Inn"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Broken Crown Inn
+
+> [!infobox|right]+
+> # Broken Crown Inn
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Inn |
+
+The **Broken Crown Inn** was an inn found on the [[High Road]] north of [[Neverwinter]] on the [[Sword Coast North]] in the late 15 century [[Marking the years|DR]].
+
+1. Location
+The inn was situated just off the High Road and not far inland from [[Raven Cliff Beach]] and the ruins of [[Cragmire Keep]] and [[Angelhead Mine]].
+
+1. Structure
+The Broken Crown Inn was rather modest in size: it was two stories tall and did not boast many rooms, though parts of it were incomplete and under construction. The building was timber framed, with stone-brick walls on the ground floor and plastered walls on the upper floor, while the roof had wooden shingles. The ground floor was given over to a taproom, while the upper floor had a few rooms for guests.
+
+In front of the inn was a well and behind it was a water wheel that emptied into a nearby pond, though the source of the water and its purpose and function are unknown.
+
+1. Services
+In addition to room and board, the inn was a decent enough place to find work. Bounty officers could be found staying at the inn, offering recompense for those who helped rid the area of [[Category-Bandits|bandit]]s and other criminals.
+
+1. History
+Its first owner was a sympathizer of [[Luskan]] who believed the rulers of [[Neverwinter|Neverwintan]] should be overthrown, hence the name "Broken Crown".
+
+Some time in the 1470s [[Marking the years|DR]], the inn was purchased and re-opened by Gorun Pricebreaker, a [[dwarf]] merchant who sought to profit from the re-emerging trade traffic that had sprung up along the High Road.
+
+- Circa* the , the inn became a hub of activity for [[Adventurer]]s, [[Harpers]], and others who were taking actions against the [[Blackdagger Bandits]] that had taken over the ruins of [[Cragmire Keep]] and preyed on caravans on the High Road.
+
+1. Notable Inhabitants
+- [[Gorun Pricebreaker]], innkeeper and merchant.
+- [[Cecil Proudfoot]], a [[halfling]] who sought to improve the lives of his kin.
+- [[Melkhor Goldseeker]], a dwarven merchant.
+- [[Taggot Ironshroud]], a dwarven adventurer and relic hunter.
+- [[Seven Toes]] and [[Lanric]], Harper agents acting to ruin the Blackdaggers.
+- Spycatcher [[Westband]], a [[Neverwinter Guard]]sman sent to apprehend Blackdagger spies.
+- An [[unnamed drow operative]] working against the Blackdaggers

@@ -1,0 +1,28 @@
+---
+title: "Randal Morn"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Randal_Morn"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Randal Morn
+
+- Randal Morn** was the rightful heir of [[Daggerdale]] and had ruled as its Lord since [[1369 DR]] when he reclaimed it from [[Zhentarim]] control. As the last surviving member of the [[Morn]] family, he lived in exile as a vigilante for over thirty years before his return.
+
+1. Description
+Randal was of medium build, and was considered handsome with long brown hair.
+
+1. Skills
+He was, among his skills as a warrior and leader, an accomplished musician and singer.
+
+The Morn family had ruled over the [[Dalelands]] for centuries prior to the arrival of the Zhentarim. However, a flood of easily manipulated refugees from the destruction of [[Teshendale]] arrived, bringing along Zhentarim agents hidden in their midst. Sowing dissent and dissatisfaction with the Morn family, the Zhentarim was able to instigate a rebellion against the ruling Lordship.
+
+The first major victory occurred nearly two decades later with the death of the puppet ruler [[Malyk]] in the . The Zhentarim responded aggressively, leading to a series of events that culminated in all-out civil war by [[1369 DR]]. Morn finally reclaimed Dagger Falls and thus the region.
+
+Randal Morn finally died in the , after catching [[Winterchill fever|pneumonia]] on one of his celebrated hunting trips.
+
+1. Relations
+Randal was the last male heir to the Morn family. His sister, Silver Cormaeril, lived to the south, having married into the [[Cormaeril]] family of [[Cormyr]]. Unless Morn produced an heir, control of Daggerdale would pass to the Cormaeril family upon his death.
+- Talath Hawksund, a [[Harpers|Harper]] ranger trained by [[Storm Silverhand]] and a one-time love interest of Morn's sister.

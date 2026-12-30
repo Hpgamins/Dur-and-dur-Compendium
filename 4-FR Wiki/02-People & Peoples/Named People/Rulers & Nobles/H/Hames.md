@@ -1,0 +1,17 @@
+---
+title: "Hames"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Hames"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Hames
+
+- Hames** was an [[3-Mechanics/CLI/bestiary/undead/undead]] pirate in service to [[Garrundar]] in the Pirate Skyhold north of [[Neverwinter]].
+
+1. History
+Hames was a commander of the very powerful band of sky pirates led by [[Bartholomew Blackdagger]]. At one time, the sky pirates tried to capture Garrundar but they failed spectacularly and the [[black dragon]] pursued them back to their hideout. Garrundar took control of the [[lizardfolk]] that lived there and he weaved a powerful spell that cursed the pirates into undeath and bound them to him.
+
+In [[1484 DR]], [[Company Yargo]], needing a base and more sky ships, sent an adventurer to clear the area. The adventurer fought and killed Hames before they arrived at the dragon.

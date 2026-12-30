@@ -1,0 +1,15 @@
+---
+title: "Ezeddeen"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Ezeddeen"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Ezeddeen
+
+- Ezeddeen** was a corrupt [[Netherese]] [[fighter]] who served as an Underchief at [[Constabulary Branch Two]] in [[Eileanar]] before its destruction in .
+
+1. Activities
+Ezeddeen served Chief Constable [[Michallon]] and helped manage the other constables, alongside Underchiefs [[Bias]], [[Bengel]], and [[Hacklander]]. Motivated by fear of Michallon and greed for coin, they used the constables of the branch to covertly support certain criminal elements in the enclave, earning great amounts of money while appearing to be upstanding officers. They cultivated a culture of awe among the constables, who believed that Ezeddeen and the others were all upstanding figures.

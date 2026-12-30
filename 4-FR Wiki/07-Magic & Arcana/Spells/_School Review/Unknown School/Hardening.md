@@ -1,0 +1,18 @@
+---
+title: "Hardening"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Hardening"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Hardening
+
+- Hardening*** was a [[spell]] used by [[sorcerer]]s and [[wizard]]s.
+
+1. Effects
+When cast, the spell altered the molecular structure of an object, increasing its density, making it harder. The spell was able to alter up to  of material at a time. The hardiness and the amount of material affected was determined by the caster's skill level. The spell did not affect an objects physical state nor it's ability to alter states. For example, if cast onto a sheet of ice, the ice would still melt normally when exposed to heat.
+
+1. Components
+This spell required only [[Verbal component|verbal]] and [[somatic component|somatic]] components.

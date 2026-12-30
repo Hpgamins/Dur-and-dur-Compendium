@@ -1,0 +1,25 @@
+---
+title: "Greenspawn leaper"
+category: Dragons
+source_url: "https://forgottenrealms.fandom.com/wiki/Greenspawn_leaper"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - dragons
+---
+# Greenspawn leaper
+
+- Greenspawn leapers** were vicious, territorial [[dragonspawn]] of [[Tiamat]].
+
+1. Description
+Greenspawn leapers were green-scaled, dragon-like creatures that primarily lived in trees. They had flaps of skin that stretched between the front and hind legs to allow for gliding. At about  long and  in weight, they were big enough to be ridden.
+
+1. Ecology
+Greenspawn leapers were territorial carnivores and ambush predators. Adapted as they were to life in the trees, typically of warm or temperate forests, they were loath to live the canopy for long.
+
+Greenspawn leapers were both solitary and highly territorial, with fights for territory frequently breaking out between individuals. In these fights, a pair of rivals raced through the treetops until one fell. Although only beasts, greenspawn leapers were possessed of an animal cunning and some simplistic cheating would occur.
+
+Every three years, male leapers would invade the territory of females in order to mate. The male who won the ensuing races remained with the female for several days before she chased him off. The victor would then suffer a rough homecoming, as interlopers would seize a winner's territory during his absence. The female would weave a nest out of branches and then lay a clutch of eggs. The hatchling leapers would be barely cared for by the mother as they learned to fend for themselves, and eventually they would be driven away to find their own territory.
+
+Greenspawn leapers were vicious, but were known to be tamed by [[greenspawn sneak]]s as mounts. A leaper could easily carry about , less easily up to , and with difficulty as much as .
+

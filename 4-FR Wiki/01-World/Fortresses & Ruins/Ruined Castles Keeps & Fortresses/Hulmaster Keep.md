@@ -1,0 +1,33 @@
+---
+title: "Hulmaster Keep"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Hulmaster_Keep"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Hulmaster Keep
+
+> [!infobox|right]+
+> # Hulmaster Keep
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Keep |
+> | **Also known as** | Daggergard, Daggergard Tower |
+
+- Hulmaster Keep**, also known as **Daggergard**, was a small keep located in [[Hulburg]] on the [[Moonsea]]. Prior to the construction of [[Griffonwatch Keep]] in the late 14 century [[Marking the years|DR]], it served as the ancestral home of the [[Hulmaster]] family
+
+1. Structure
+The keep was small and dismal-looking with a prominent watchtower. and was battered and run-down.
+
+1. Interior
+The inside of the keep was drafty, dusty, and generally depressing. In the mid-to-late 14 century DR, only a dozen soldiers manned the keep.
+
+1. History
+As the ancestral home of the Hulmaster family, the keep had seen and survived many sieges of Hulburg over the centuries. Following the near complete destruction of the city in the , by the forces of [[Zhentil Keep]], it was the only building that showed any real signs of life in the ruins. It continued to be the home of the Hulmasters over the next few decades despite their flagging fortunes. By the , the master of the keep was Argyl Hulmaster, who would begrudgingly provide hospitality to travelers, but often with the ulterior motive of trying to pressure the most attractive or wealthiest of his guests into marrying one of his children.
+
+By the , one of Argyl's sons, [[Angmar Hulmaster|Angar Hulmaster]], was lord of the keep. The family fortune had continued to wane and only a few servants remained in the keep. At this time, a contingent of the [[Red Plumes]] mercenaries from [[Hillsfar]], led by captains Hekman Odelmor and Kindon Marstel, took over Hulburg, and dozens of their troops occupied the barracks and consumed the keep's supplies.
+
+Angar would go on to build Griffonwatch, which would become the new home of the Hulmaster family. Hulmaster Keep came to be known exclusively by its alternative name, Daggergard, and was used only as a barracks and defensive structure as of the late 15 century DR.

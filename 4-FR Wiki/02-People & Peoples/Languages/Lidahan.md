@@ -1,0 +1,12 @@
+---
+title: "Lidahan"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Lidahan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Lidahan
+
+- Lidahan** was a language spoken by the inhabitants of the jungles and valleys of the [[Shao Mountains]] of southwestern [[Kara-Tur]]. The nine largest valleys each had their own dialect, the most sophisticated and developed of which was that of the Mahasiswa people of the Kesasar Valley.

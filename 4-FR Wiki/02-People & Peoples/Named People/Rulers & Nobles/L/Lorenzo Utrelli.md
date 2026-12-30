@@ -1,0 +1,57 @@
+---
+title: "Lorenzo Utrelli"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Lorenzo_Utrelli"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Lorenzo Utrelli
+
+- Lorenzo Utrelli** was a human inventor and artist from Lomatra in the [[Blade Kingdoms]] in the early 13 century [[Marking the years|DR]]. He became an important figure in the [[Blade Kingdoms]] in the .
+
+1. Description
+Lorenzo was young, tall, and slim. He had hair that was long and untidy. He wore a hat with a feather in it.
+
+1. Personality
+Lorenzo could be reserved, and was generally disinterested in social situations. However, he was very intelligent and enthusiastic about his inventions. and often argued against the class system. He believed that the society of the Blade Kingdoms should be reformed to be equal, with more power given to the lower classes. He believed that [[magic]] was unfairly accessible to wealthier people. It was his ambition to create inventions that anyone could use to help bring about a more equal society. As well as inventions, Lorenzo could also come up with ingenious military tactics on the fly. He was also a skilled painter.
+
+1. Possessions
+Lorenzo owned a leather-bound portfolio that was filled with charcoal sketches and designs for inventions. He carried a [[rapier]] which was powered by his system of bottled lightning. He outwardly displayed his exploding purse, but kept his actual purse hidden underneath his shirt.
+
+1. Activities
+Lorenzo spent much of his time absorbed in his passions, often leaving his workspace messy and causing great damage to things around him. 
+
+   1. Inventions
+Lorenzo often came up with inventions on the spot, and with little warning. Some of his notable inventions included:
+- The fall-breaker, a type of mechanical parachute.
+- The [[light lathe]], a dangerous device that used chemical reactions to produce a light beam that could make holes in steel. It was later repurposed into Ugo Svarézi's Sun Cannon.
+- The war-turtle, a defensive variant on the [[Stone juggernaut|war wagon]] made from [[ceramic]].
+- The Utrelli patent whirligig, a type of of propeller-powered flying machine that could carry passengers or [[net]]s in combat. The design was inspired by the shapes of [[sycamore]] seeds.
+- The periscope, which he used to spy on the palace baths.
+- An automatic door-opening machine to replace Alonzo, the grouchy gate-keeper of his family home.
+- [[Bottled lightning]], a system of storing electricity in bottles to be screwed into weapons and electrify them. and painted. Some of his named paintings were:
+- The Sea Goddess Rising From the Waves, a portrait of a sea goddess singing and riding a sea dragon. It was intended as a diplomatic gift from Lomatra to Sumbria.
+- The Sea Beast Rising from the Waves, a portrait never meant for display. It was an unflattering depiction of Ulia Mannicci in a swimmsuit.
+
+1. Relationships
+   1. Miliana
+At first, Lorenzo and Miliana Mannicci were chosen by their parents as eligible for an arranged marriage to solidify an alliance. But after meeting on their own terms Lorenzo instantly developed a fixation on the young princess. Lorenzo was unsure of what his feelings meant. He was very protective of her, The pair often argued, about class struggles and the superiority of technology over magic.
+
+   1. House Utrelli
+Lorenzo did not see eye-to-eye with his family, and arguments came easily to them. His father, Franco Utrelli didn't think much of his son and was disappointed that he wasn't a soldier like his younger son Alberto Utrelli. In comparing his two sons, Franco called Lorenzo a "damned paintbrush-swizzling, tinker-brained, [[gnome]]-headed, leveling little freak". Franco was sick of debating Lorenzo on political matters.
+
+1. History
+Lorenzo was from the Blade Kingdom of Lomatra, where he lived with his family in their family home. He was bannned from every library in Lomatra. As a diplomatic gift, he brought with him one of of his paintings, a large portrait named The Sea Goddess Rising From the Waves, to be presented to House Mannicci at the Festival of Blades. He used a makeshift periscope to spy on her bathing, He also interested Gilberto Ilégo in his [[light lathe]] invention, who paid him 500 gold ducats to continue to develop it further.  While he stayed in the Mannicci's palace, he continued to work hard on his paintings and inventions. The night before the Festival of Blades begun, Lorenzo snuck Miliana out of the palace and onto the streets of Sumbria.  He demonstrated his exploding false purse when a thief unwittingly stole it. When she ended up in a fight with a gang of noblemen, Lorenzo defended her with his electric rapier powered by his system of [[bottled lightning]].
+
+On the first day of the Festival of Blades, Lorenzo demonstrated a functional prototype of his light lathe to Gilberto Ilégo and his subordinate [[Kierkan Rufo|Rufo]]. Unaware of the men's plans of conquest, he gave them the plans to the light lathe. While he was distracted by this presentation, he missed his paintings being accidentally switched around. Minutes before The Sea Goddess Rising From the Waves was to be presented to Sumbria, in his private chambers, he accidentally showed Miliana The Sea Beast Rising from the Waves, an unflattering picture of her step-mother Ulia in a swimsuit, thinking that he was showing her his other work, Beauty, a nude painting of the young princess. They enlisted Luccio to help them switch the paintings back. In the chaos, Miliana admitted to stealing jewels from the palace, to take the fall for Tekoriikii's actual thefts. She was sent to the Velvet Gauntlet Finishing School for Wayward Young Ladies and Luccio accidentally revealed The Sea Beast Rising from the Waves instead of the correct painting, shocking those in attendance.
+
+By autumn, Lorenzo had escaped from the palace after the disaster with the painting. He was hiding from the furious Ulia, and staying above an [[Alchemist]]'s shop with Tekoriikii. When he heard of the death of Cappa Mannicci, he almost instantly devised a plan to save Miliana from the Finishing School. He used a breathing apparatus disguised as a tap to smuggle himself into the school, hidden in a large [[barrel]] of [[wine]]. Then, using a complex system of pulleys and a flying machine inspired by [[sycamore]] seeds, he and Miliana escaped over the wall of the school by using the heavyset headmistress as an unwilling counterweight. They landed in a nearby river, where they met with Lorenzo and Princess Krrrr-poka and used snorkels to escape Sumbria.
+
+As autumn passed, Lorenzo, Luccio, Miliana, Tekoriikii and Krrrr-poka made the difficult journey south to Lomatra. They stayed at Lorenzo's family home, despite Lorenzo's unwelcoming family. Lorenzo and Miliana shared a bath, hopes to defeat Ugo Svarézi, and a kiss. 
+
+When the manipulative snail [[Spirelli]] attempted to convince the other Lomatran Blade Captains to vote to ally with Ugo Svarézi, Lorenzo and Miliana bought votes for the cause of the common people by paying thousands of them individual [[peppercorn]]s each. This, according to the Articles of Association that governed the blade council, gave Lorenzo and Miliana eight thousand votes with which to support Prince Rosso and refuse to accede to Svarézi's demands of surrender.
+
+Early in the , Lorenzo was tasked with inventing a secret weapon to compensate for the Lomatran forces' lack of numbers and to counterract the deadly Sun Cannon. His plan of directing the [[nixie]]s of the [[Akanamere]] to throw stinging jellyfish at enemy soldiers was also very successful. At the heart of the battle, he used his lightning rapier to defend Milliana from Ugo Svarézi. In a final trick, he manipulated Svarézi into stealing his exploding purse. It exploded powerfully in Svarézi's face, winning the fight. It also damaged the Sun Cannon, which started to explode. With help of a [[feather fall]] spell, Miliana helped Lorenzo and Tekoriikii push the Sun Cannon down a hill. The resulting explosion killed most of the remaining enemy soldiers, and won the war. 
+Following the war, Lorenzo returned to Sumbria in its rebuilding with Miliana, Tekoriikii and Prince Rosso. He and Miliana resolved to make a new life together.

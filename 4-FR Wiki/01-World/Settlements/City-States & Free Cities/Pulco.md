@@ -1,0 +1,28 @@
+---
+title: "Pulco"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Pulco"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Pulco
+
+> [!infobox|right]+
+> # Pulco
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | City-state |
+> | **Region** | [[Huacli]], [[Maztica]],  [[Nexal]] |
+
+- Pulco** was the central city-state of the [[Huacli]], the nation immediately west of the aggressive [[Nexal]]a people.
+
+1. Description
+The city-state of Pulco was built in a green valley between two mountain chains that stood parallel to eachother to the east and west of the settlement. The closest Huacli neighboring towns were Azcat to the southwest and [[Ixtal]] to the southeast.
+
+1. History
+During the reign of [[Ipana III]] of Nexal, the bloodthirsty empire was not satisfied with feeding its vicious god of war [[Zaltec]] through Feathered Wars. After taking control of all city-states within the [[Valley of Nexal]], Ipana III set his sight on neighboring settlements. After swallowing [[Cordotl]] and [[Palul]], Nexala emissaries were sent to Pulco. The city-state was conquered through inducements, bribes, and threats, resulting in it willingly joining the Nexal empire. The rest of Huacli suffered for the next decade bloody raids of pillaging and eventual conquest.
+
+As Nexal fell under the swords of the invading [[Golden Legion]] of [[Amn]] in the , and Bloody Zaltec was defeated by returned deity [[Qotal]], the fate of Pulco remained unrecorded.

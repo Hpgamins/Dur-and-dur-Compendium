@@ -1,0 +1,38 @@
+---
+title: "Firepeaks"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Firepeaks"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Firepeaks
+
+> [!infobox|right]+
+> # Firepeaks
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Mountain range |
+> | **Region** | The [[Hordelands]], [[northeast Faerûn]] |
+> | **Races** | [[Dwarf|dwarves]], [[goblinoid]]s, [[3-Mechanics/CLI/bestiary/giant/giant]]s, [[orc]]s, [[ogre]]s |
+> | **Also known as** | ''Badara-Kharshi'' |
+
+The **Firepeaks** were a series of mountains located along the eastern edge of the [[Great Amber Steppes]] in the [[Hordelands]].
+
+1. Description
+The Firepeaks, which received their name from the reddish glow seen at night, were located several hundred miles east of [[Almorel]] and were considered one of the most famous landmarks in the Endless Wastes.
+
+An active geothermal basin surrounded by a circle of volcanic mountains, eruptions from at least one of the peaks occurred nearly weekly. The ash thrown into the air could be seen as far as the [[Spice Road]], which passed within 100 miles of the mountain range.
+
+The nomadic tribes of the area considered the mountains sacred, calling them *Badara-Kharshi*, or "Land of the Fire God." They could not be visited by the nomads until ritual preparations were made.
+
+Many outsiders came to the mountains to use their many hot springs, which were said to have healing and spiritual properties.
+
+1. Inhabitants
+The Firepeaks were known to be inhabited by an ancient [[Dwarf|Dwarven]] kingdom, numbering at about 5,000 dwarves, known as the [[Siremun]], (the "Iron Men"), to the nomads. The dwarves here mined [[skystone]], a completely clear crystal that could be shaped and chiseled like normal stone, which they used not only to build parts of their own fortress but also exported to wizards and princes to use as well, to be used in projects and buildings such as the Caliph of [[Semphar]]'s palace.
+
+The dwarves were not the only inhabitants of this mountain range, however; both a number of [[Goblinoid|goblin-]] and [[3-Mechanics/CLI/bestiary/giant/giant|giant-kind]] had been attracted to the area as well. Most noticeably, a large number of [[orc]]s, around 7,000, resided there, who were at war not only with the dwarves but also among themselves, as they had split into several tribal groups including the Shagtooth, Burnt Finger, Grayhair, Unngus, Rat-eater, Old Woman, Bent Knife, and Snakekiller tribes.
+
+A large number of [[ogre]]s were also present on the surface of the mountains, trying to create a spa for giant-kind around [[1359 DR]]. This created a gold-rush mentality for the ogres, which caused them to start fighting over the better hot springs. At least one group of ogres was trying to bring order to the area but had only limited success.

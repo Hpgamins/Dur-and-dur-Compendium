@@ -1,0 +1,21 @@
+---
+title: "Arrizz"
+category: Bards
+source_url: "https://forgottenrealms.fandom.com/wiki/Arrizz"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - bards
+---
+# Arrizz
+
+- Arrizz** was a [[drow]] [[elf]] in the [[Moonsea]] in the late 15 century [[Marking the years|DR]].
+
+In the , Arrizz was pursued by [[duergar]] bounty hunters and contracted the darkborne rot illness. So he hid near the Goodroot farm. Unfortunately, he infected the [[half-elf]] farmers, and they died. Soon after, the farmer's daughter, [[Constance Goodroot]], found him but a patrol of [[Red Plumes]] arrived to retrieve the red [[dye]] that the Goodroots produced from the beet juice harvested on the farm, as well as some adventurers and even two [[duergar]] bounty hunters.
+
+Later, in the , he agreed to work as smuggler to deliver goods from the surface to the refugees from [[Szith Morcane]]. Arrizz gained the help of a minstrel band led by a Joydancer of [[Lliira]] named [[Felratha]]. Together, they gained a shipment of supplies from the [[Zhentarim]] and planned to deliver them using the Waydown. For this they hired an adventuring party to escort them.
+
+However, during a subsequent journey in the Underdark, Arrizz was attacked by a group of [[githyanki]].
+
+1. Personality
+Despite being close-lipped, Arrizz never hesitated to criticize foolish or weak behavior. He truly wanted to abandoned the Moonsea area for all the bad things that had happened to him there. Arrizz never wanted to speak about Deriel again. He was still a drow inside, evil and intolerant of weakness.

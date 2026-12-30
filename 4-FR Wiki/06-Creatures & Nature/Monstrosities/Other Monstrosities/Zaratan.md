@@ -1,0 +1,38 @@
+﻿---
+title: "Zaratan"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Zaratan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Zaratan
+
+The **zaratan** (*pl* **zaratani**) was a huge turtle that lived in the [[Zakharan seas|seas]] surrounding [[Zakhara]].
+
+1. Description
+A zaratan's shell could easily measure hundreds of feet in diameter.
+
+1. Combat
+Under most circumstances a zaratan woken from its slumber would immediately withdraw into its giant shell just like a regular turtle. They would remain withdrawn for up to a decade.
+
+If wounded or pestered enough, a zaratan would attack with all of its awesome fury.
+
+1. Ecology
+Due to their slow metabolism, these creatures had incredibly long lives, often measured by millenia. They were often confused with small islands because of the vegetation and sediment that would settle on their shells.
+
+A zaratan spent nearly all of its time sleeping. They slept with their mouths open and reflexively swallowed any man-sized creatures (or smaller) that ventured too close. As they aged, zaratani would sleep for longer periods of time.
+
+Zaratani that happened to bump into each other while floating around in slumber would mate if they were of the opposite sex. A single mating session could last up to one year.
+   1. Languages
+Zaratani communicated by a method similar to that used by [[whale]]s. A single conversation between two zaratan could last decades. [[Telepathy]] was used on rare occasions.
+
+   1. Relationships
+Older zaratani were comfortable supporting small villages so long as the inhabitants did not disturb their slumber. A few corsairs even used them as hidden bases. The most famous of these was [[Jayani al-Jasir]].
+
+The inhabitants of zaratan islands were often incredibly superstitious, believing their island to be a [[deity]] whose wrath would be terrible if disturbed. This lead them to sacrifice large quantities of fish, and even visitors, to please their zaratan.
+
+1. Rumors & Legends
+Some claimed that the zaratani had been floating in the seas long before [[genie]]s came to Zakhara.
+

@@ -1,0 +1,34 @@
+---
+title: "Twin Crowns of Myrmoran"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Twin_Crowns_of_Myrmoran"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Twin Crowns of Myrmoran
+
+The ***Twin Crowns of Myrmoran*** were a pair of magical crowns that allowed an empathic link between their wearers. Individually they were known as the *Twinned Crown of Yarlith* and the *Twinned Crown of Uthtower*.
+
+1. History
+The *Twin Crowns of Myrmoran* were created in [[191 DR]] by the Mage Royal of [[Uthtower]], [[Iniarv]], after the sudden death of King [[Ornoth I]] and the subsequent splitting of the  kingdom between his twin sons.
+
+After the two kingdoms fell into ruin, both crowns were lost to antiquity for a time. Eventually, the *Twinned Crown of Yarlith* was recovered by the [[Cult of the Dragon]]. It was given to a [[3-Mechanics/CLI/bestiary/dragon/dragon]], [[Voaraghamanthar]], in exchange for his assistance in finding the lost Uthtower and the temple therein that was rumored to contain the remains of the [[dracolich]] [[Chardansearavitriol]].
+
+Voaraghamanthar and his twin [[Waervaerendor]] believed the *Twinned Crown of Uthtower* also resided with the bones of Chardansearavitriol somewhere in the [[Mere of Dead Men]].
+
+1. Powers
+   1. Known Powers
+Each crown granted its wearer certain protections, including some armor protection as well as protection from many forms of mind-affecting magics and [[3-Mechanics/Homebrew/psionics/psionics]].
+
+When both crowns were worn by separate wearers, an empathic link was formed between them. This link allowed each wearer to sense the emotional state of the other and communicate [[telepathy|telepathically]].
+
+When the crowns were worn by identical twins, as in the case of its original bearers, the wearers formed an even stronger bond. Each wearer could reach into the mind of the other and cast spells the other had memorized or have spells that they cast upon themselves affect their twin instead. It even allowed one to activate magical items held by the other at any distance.
+
+   1. Hidden Powers
+Hidden even from the original bearers and the Council of Lords of Uthtower, who commissioned the creation of the crowns, Iniarv built other secret powers into the crowns.
+
+Eventually, the bond between identical twins would become so strong that it would become nearly impossible for either to remove their crown. Over time, neither bearer would be able to live for long without the empathic bond the crowns created.
+
+The most devious hidden power of the crowns was with Iniarv himself. He was able to magically dominate both wearers with his own will. It is not known if or how this power could be exercised by others.

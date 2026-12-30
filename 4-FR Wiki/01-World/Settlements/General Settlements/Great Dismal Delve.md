@@ -1,0 +1,31 @@
+---
+title: "Great Dismal Delve"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Great_Dismal_Delve"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Great Dismal Delve
+
+> [!infobox|right]+
+> # Great Dismal Delve
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Labyrinth |
+
+The **Great Dismal Delve **was the home of all [[dao]] living on the [[Elemental Plane of Earth]].
+
+1. Description
+The Great Dismal Delve was actually a massive labyrinth located deep underground. The area it covered was larger than most continents on the [[Prime Material plane]].
+
+1. Location
+Located deep within the Elemental Plane of Earth, the Great Dismal Delve was pocketed with links to a wide array of elemental materials, allowing the [[Kabril Ali al-Sara al-Zalazil|Great Khan]] of the dao to summon allies and resources at will.
+
+1. Geography
+All tunnels within the Great Dismal Delve ultimately led to the [[Sevenfold Mazework]], the heart of dao power.
+
+1. Inhabitants
+In addition to the dao, the Great Dismal Delve housed many kinds of slaves who spent much of their time clearing debris caused by planequakes. The exact number of dao and their slaves inhabiting the Great Dismal Delve was unknown.

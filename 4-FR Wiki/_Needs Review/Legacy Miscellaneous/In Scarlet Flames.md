@@ -1,0 +1,54 @@
+---
+title: "In Scarlet Flames"
+category: Miscellaneous
+source_url: "https://forgottenrealms.fandom.com/wiki/In_Scarlet_Flames"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - miscellaneous
+---
+# In Scarlet Flames
+
+- In Scarlet Flames** is an adventure using the 5 edition *[[Dungeons & Dragons]]* ruleset made to tie in to the *Magic: The Gathering* crossover set *[[Adventures in the Forgotten Realms]]*. It is primarily set in the [[High Moor]], and is designed for a party of four to six 8-level characters.
+
+1. Index
+**Characters**
+> •  •  •  •  • 
+> :
+> : •  • 
+
+**Creatures**
+> ( • ) •  • 
+> :
+> :
+
+**Locations**
+> ;Regions
+> :
+> ;Rivers
+> :
+> ;Settlements
+> :
+> ;Sites
+> :
+> :
+> : •  •  •  • 
+
+**Magic**
+> ;Items
+> :
+> ;Spells
+> : •  •  •  • 
+> :
+> :
+
+**Organizations**
+> **Miscellaneous**
+> ;Gemstones
+> : • 
+> ;Jewelry
+> :
+> ;Tools
+> : •  •  •  •  • 
+> ;Other
+> : •  •  •  •  •  •  •  •  •  •

@@ -1,0 +1,19 @@
+---
+title: "Machukara"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Machukara"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Machukara
+
+> [!infobox|right]+
+> # Machukara
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Island |
+
+- Machukara** was the northernmost island of [[Wa]]. Thanks to its dense jungles, it remained largely unsettled. Many expeditions were sent inside but nobody came back. In [[1357 DR]], it was home only to a sparse number of hermits and exiles.

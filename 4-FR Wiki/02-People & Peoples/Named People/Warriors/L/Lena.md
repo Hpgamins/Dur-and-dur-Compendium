@@ -1,0 +1,18 @@
+---
+title: "Lena"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Lena"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Lena
+
+- Lena** was a woman who lived on the [[Sword Coast]] during the mid–14 century [[Marking the years|DR]].
+
+1. Relationships
+She was friends with [[Samuel]], a soldier of the [[Flaming Fist]].
+
+1. History
+In the , Lena convinced Samuel to desert the Flaming Fist and travel south to [[Amn]]. While on the run from some Fist soldiers, Samuel became gravely injured and Lena did all she could to find help for her dear friend. She wanted to have him transported to [[Gellana Mirrorshade]] at the [[Temple of Wisdom]] in [[Friendly Arm|Friendly Arm Inn]].

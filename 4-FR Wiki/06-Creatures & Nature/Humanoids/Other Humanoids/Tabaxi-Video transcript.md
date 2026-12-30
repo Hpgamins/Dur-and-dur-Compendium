@@ -1,0 +1,36 @@
+---
+title: "Tabaxi/Video transcript"
+category: Humanoids
+source_url: "https://forgottenrealms.fandom.com/wiki/Tabaxi/Video_transcript"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - humans
+---
+# Tabaxi/Video transcript
+
+Who were the [[tabaxi]]?
+
+Who were the tabaxi? [/tÉ‘ËËˆbÃ¦ksi/ ta-BÃ†K-see]
+
+The tabaxi were an elusive race of feline humanoids originally from the continent of Maztica [/mÉ‘ËzËˆtikÉ‘Ë/ mahz-TEE-ka], far to the west of FaerÃ»n [/feÉªËˆruËn/ fay-ROON]. They also had a notable population in the deep jungles of Chult.
+
+Most tabaxi were taller than humans, with slender and lithe bodies. They were skilled at both climbing and swimming, with a keen sense of balance. Some called the tabaxi "jaguar people" or "leopard men" because of the spots or stripes found in their yellow-to-red-colored fur. Others called them "cat-men". Like most cats, tabaxi had slit-pupilled eyes; long, flexible tails; and retractable claws, which they sometimes used in combat.
+
+However, tabaxi were just as likely to use weapons in battle, such as bolas, slings, macas, javelins, or atlatls. They were exceptional hunters with a keen sense of smell. Combined with their speed, agility, stealth, and natural camouflage, they made for challenging foes. Nevertheless, they had few enemies and would not attack unless they had strong reason to do so.
+
+The tabaxi were a reclusive people who often avoided other intelligent races, so meeting one was uncommon. They lived in small clans led by elders, who were aided by shamans. Some clans were nomadic; others lived in small villages of ramadas made from wooden poles with grass roofs.
+
+The tabaxi of Maztica spoke an ancient form of the Payit [/ËˆpajÉªt/ PIE-yit] language, and most clans worshiped Tezca, Nula, or Azul.
+
+To learn more about the tabaxi people and their role in FaerÃ»n, visit the Forgotten Realms Wiki on Fandom.
+
+[Please select images from the following:
+http://forgottenrealms.wikia.com/wiki/File:Tabaxi-5e.jpg
+http://forgottenrealms.wikia.com/wiki/File:Tabaxi_2e_mc.jpg
+http://forgottenrealms.wikia.com/wiki/File:Bag_of_Nails.jpg
+http://forgottenrealms.wikia.com/wiki/File:Birdsong - Tales from Candlekeep.png
+http://forgottenrealms.wikia.com/wiki/File:Flask_of_Wine_%28tabaxi%29.jpg
+http://forgottenrealms.wikia.com/wiki/File:River_Mist.jpg
+http://forgottenrealms.wikia.com/wiki/File:Tabaxi_minstrel.jpg]
+

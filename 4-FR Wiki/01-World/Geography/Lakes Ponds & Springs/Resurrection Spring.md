@@ -1,0 +1,23 @@
+---
+title: "Resurrection Spring"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Resurrection_Spring"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Resurrection Spring
+
+> [!infobox|right]+
+> # Resurrection Spring
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Mountain spring |
+> | **Region** | Dustwall, [[Southeast Faerûn]] |
+
+- Resurrection Spring** was a spring in [[Northknife Pass]] across the [[Dustwall Mountains]].
+
+1. Description
+A small spring lay close to the highest point in the pass, surrounded by a flowerbed: it had tiny purple and white flowers, with occassional large crimson blossoms and pure white lillies. The water was so cold it numbed the mouth, and animals would not willingly drink it. It was also the last source of water in the pass, and thus known as Resurrection Spring.

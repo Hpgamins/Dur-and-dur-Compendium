@@ -1,0 +1,24 @@
+---
+title: "Rugan"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Rugan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Rugan
+
+- Rugan** was a transporter for a branch of the [[Zhentarim]] that operated on the [[Sword Coast]] during the late 15 century [[Marking the years|DR]].
+
+1. Personality
+He was an unscrupulous individual who was more than willing to steal from his fellow Zhentarim.
+
+1. Activities
+Rugan operated out of the hidden Zhentarim outpost located in a cavern beneath the [[Waukeen's Rest]] inn.
+
+1. Relationships
+He recruited the younger [[Zarys]] and taught her the rules of the organization before she emerged as the leader of their group.
+
+1. History
+In the , Rugan and his companions were tasked with transporting a strongbox containing some [[iron flask|unknown item]] to [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]] and delivering it to an unknown wealthy individual in the city. When traveling along the [[Risen Road]] near [[Moonhaven]], Rugan and his men were attacked by a band of savage [[gnoll]]s and forced to take refuge within a nearby cave and fight for their lives.

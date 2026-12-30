@@ -1,0 +1,18 @@
+---
+title: "Little Davey"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Little_Davey"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Little Davey
+
+- Little Davey** was the man who ran the [[Black Eye]] tavern and [[festhall]] in the city of [[Westgate]] in the late 14 century [[Marking the years|DR]].
+
+1. Description
+Little Davey's name was a misnomer, as the man stood  tall and had a very muscular build. While behind the bar, he was covered in sweat, grime, and [[ale]]. Davey did not like spreading rumors or chatting up guests, however, he was willing to share information in exchange for some [[Currency|coin]].
+
+1. History
+In the , Little Davey was in charge of the Black Eye and co-owned it with two huge bouncer brothers [[Gregory]] and [[Marv]]. Despite the establishment being a tavern without any rental rooms, Little Davey allowed customers to just plunk themselves in the corner of the taproom along with other drunkards sleeping the revelry off. At that time, Davey also employed a dancer named [[Dimples]]. One day she stopped showing up for work. Being a popular entertainer, many customers had been asking for Dimples. Marv was worried for the woman and asked a band of adventurers to look into the dancer's disappearance. It turned out Dimples was a member of the city guard and twisted her ankle on the line of duty, rendering her unable to dance until the wound was healed.

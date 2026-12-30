@@ -1,0 +1,22 @@
+---
+title: "Champagne"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Champagne"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Champagne
+
+- Champagne** was a variety of sparkling [[wine]] found throughout the [[Forgotten Realms|Realms]]. Traditionally, poured into tall delicate crystal champagne flutes in [[Cormyr]] and served in crystal tallglasses and [[silver]] champagne [[bucket]]s.
+
+1. Varieties
+- [[Champagne du le Stomp]], a sparkling wine made by The Wizard of Wines, in the [[Domains of Dread]].
+- Pink Champagne, was a rare variety of champagne of an unusual color, found in the coolers of the nobility of [[Ravens Bluff]].
+
+1. Availability
+Champagne and all the fanciful accouterments that went with it, as well as a well-dressed server, could be summoned with the *cane of the upper class*, an [[Item enchantment|enchanted]] walking cane. Another magic item that could create champagne was *crystal alchemy jug* that could generate half a gallon per use.
+
+1. Significance
+Bottles of champagne were used to anoint new ships by smashing them against the hull in an official ceremony in Ravens Bluff. One such ceremony was performed by Lady Mayor [[Myrkyssa Jelan|Amber Lynn Thoden]] during the unveiling *RBNS Victorious* in the late 14 century [[Marking the years|DR]].

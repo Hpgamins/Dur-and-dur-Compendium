@@ -1,0 +1,29 @@
+{
+  "pluginList": [
+    "Jareika/zoom-map",
+    "TheDMsCodex/automated-dnd-character-sheet-releases"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "Jareika/zoom-map",
+      "version": "latest"
+    },
+    {
+      "repo": "TheDMsCodex/automated-dnd-character-sheet-releases",
+      "version": "latest"
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "globalTokenName": "",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false
+}

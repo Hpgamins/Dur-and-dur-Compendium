@@ -1,0 +1,15 @@
+---
+title: "Thimmer"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Thimmer"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Thimmer
+
+- Thimmer** was a food item found in [[Khôltar]], [[south Faerûn]], *circa* the .
+
+1. Description
+This hearty dish was made from [[boar]] and other animal meats cut into thin strips and fried in a [[pan]] along with diced [[sausage]]. After the meat was cooked and removed from the pan, the drippings were used to make the [[gravy]]. A hardrusk bun was then filled with the pan-fry and topped with gravy. The bun was a [[bowl]]-shaped loaf of bread with a large cavity and a flat bottom, over-baked until the crust was hard. Thimmer could be found at [[Munsrum's Ready Ladle]] on the [[North Way]] near Handrornlar, the north gate into Khôltar, the Iron City. It sold for 3 [[Currency|silver piece]]s per serving. This dish was Munsrum's version of what many locals fixed at home.

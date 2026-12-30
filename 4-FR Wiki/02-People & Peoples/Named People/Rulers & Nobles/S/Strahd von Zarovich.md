@@ -1,0 +1,29 @@
+---
+title: "Strahd von Zarovich"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Strahd_von_Zarovich"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Strahd von Zarovich
+
+Count **Strahd von Zarovich** was a [[vampire]] and the dark lord of the valley of [[Barovia]], one of the [[Domains of Dread]] located in a remote corner of the [[Shadowfell]].
+
+1. History
+In his youth, Strahd was a prince and a conqueror. After settling down in the recently conquered valley of Barovia, beginning to feel the weight of middle age, sometime before the 11 century [[Marking the years|DR]] Strahd forged a pact with the [[Dark Powers]] of the Shadowfell in order to achieve immortality. The pact involved the murder of his brother Sergei von Zarovich so that Strahd could take Sergei's wife [[Tatyana]], with whom he had fallen madly in love. The pact sealed, Strahd chased Tatyana through his gardens in an effort to force her to love him, eventually driving her to fling herself off a cliff to avoid him and causing her death. Strahd tried to end it all but remained alive, undead and a vampire. The entire valley was swept into the Shadowfell and turned into a prison from which he could never escape.
+
+In the , Jander encountered Anna, a fragment of Tatyana's soul who had been trapped in an asylum in [[Waterdeep]] for almost a century. After years looking after her and failing to turn her into a vampire to prevent her death, in the , Jander was transported to Barovia by the Dark Powers, vowing to take revenge upon whoever had been responsible for her fate. There, he befriended Strahd, then still an inexperienced vampire, and, over more than 25 years, taught him much of his vampiric skills, including the ability to communicate with and control animals. After discovering the true nature of Strahd, Jander attempted to destroy him, but ended up only severely injuring him. He threw himself into the sun to end his misery afterwards, but, instead of dying, was transported to the adjacent domain of Forlorn.
+
+During the mid-to-late 14 century DR, a pair of [[Hellriders]] of [[Elturel]] were transported to Barovia by the Mists while hunting down an individual who attempted to assassinate the city's ruler, Lord [[Dhelt]]. Strahd, curious about the newcomers and interested in using them to potentially escape from Barovia, invited the Hellriders to dinner at Castle Ravenloft and charged them with searching a monster-filled cavern where a portal out of the Domain was believed to be hidden. Strahd disguised himself as "Vladislav," a [[Half-elf|half-elven]] [[warrior]], and assisted the adventurers in searching the caverns. When it became apparent that the portal was fraudulent, Strahd quickly abandoned the adventurers. The Count later confronted the Hellriders and their allies when they invaded Castle Ravenloft to obtain Lord Dhelt's *[[holy symbol]]* of [[Helm]], which was in Strahd's possession all along.  Strahd was defeated in the ensuing battle, albeit only temporarily.
+
+In the late 15 century [[Marking the years|DR]], Strahd confronted [[Minsc]], [[Boo]], [[Delina]], [[Krydle]], [[Shandie Freefoot|Shandie]], and [[Nerys Kathon|Nerys]] in an attempt to recover a locket that once belonged to [[Tatyana]], the love of Strahd's life. The locket had the power to free the companions from Barovia, narrowly escaping the vampire's wrath.
+
+Also around that time, Strahd encountered [[Volothamp Geddarm]] within his domain at the gates of [[Vallaki]], appearing before the traveler in his mist form. He invited Volothamp for dinner at Castle Ravenloft later that evening, wishing to discuss where he came from and the strange magic he could sense on him. Strahd then flew away back to the castle in his bat form, before the panicked Volothamp called on [[Elminster]] to return him back to [[Toril]].
+
+1. Possessions
+Strahd's known possessions included a *+4 [[bastard sword]]*, a *+2 mighty [[bow|composite bow]]*, an *[[amulet of proof against detection and location]]*, *[[bracers of armor]] +6*, a *[[cloak of resistance]] +3*, a *[[Crystal ball]]*, *[[gloves of dexterity]] +2*, a *ring of minor elemental resistance (fire)*, a *[[ring of protection]] +4*, and a *[[rod of absorption]]*.
+
+1. Relationships
+During his many centuries of imprisonment in Barovia, Strahd became acquainted with several visitors from [[Toril]], including the [[sun elf]] vampire [[Jander Sunstar]], with whom Strahd formed a long-lasting relationship, and Volothamp Geddarm, who briefly visited Barovia at the behest of Elminster Aumar.

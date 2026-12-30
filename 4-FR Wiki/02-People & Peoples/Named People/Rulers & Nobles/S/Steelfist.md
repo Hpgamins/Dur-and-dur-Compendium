@@ -1,0 +1,25 @@
+---
+title: "Steelfist"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Steelfist"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Steelfist
+
+- Steelfist** was a [[dwarf]] member of the [[Council of Sparkling Stones]] in [[Mirabar]].
+
+1. Description
+The regal dwarf wore a gold and crimson [[robe]], and held a jeweled walking stick. He also wore a ring, two pendants, and a purple beret. Steelfist had a large nose and a grey beard.
+
+1. Possessions
+Steelfist owned a small fort on the north bank of the [[River Mirar]]. Several torches lit the inside of the fort, and the walls were adorned with rich tapestries. He also possessed a great golden throne.
+
+1. History
+- Circa* [[1358 DR]], Steelfist was the dwarven representative of Mirabar. Despite not leading the mining city, he seemed to have gained the respect of a lot of dwarves, who referred to him as "King Steelfist". The main power of the city, however, lay with [[Marchion]] [[Elastul Raurym]], who did not refer to Steelfist with his royal title.
+
+After the [[Heroes of Ascore]] dissolved the second [[Zhentarim]]–[[Luskan]]–[[Kraken]] plan to cause havoc around the [[Sword Coast]], they addressed the council of Mirabar. After revealing the plot to the council members, King Steelfist thanked them profusely, but informed them that another threat was still present. Rumors had been spreading about the sighting of a [[magic]]al gem that had apparently slain a mighty [[3-Mechanics/CLI/bestiary/dragon/dragon]], [[Thlaaklauthimir|Freezefire]], many years back. The evil groups, having failed to sow discord amongst the [[Lords' Alliance]], desperately searched for the gem around the [[Ice Peak]].
+
+Before starting their search for the ancient gem, Steelfist encouraged the heroes to take his son, [[Gauhok]], as a member of the party. Steelfist's dwarves set out, with the heroes in tow.

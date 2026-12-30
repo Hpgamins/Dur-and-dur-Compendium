@@ -1,0 +1,41 @@
+---
+title: "Ravens Bluff/Skymbles"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Ravens_Bluff/Skymbles"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Ravens Bluff/Skymbles
+
+> [!infobox|right]+
+> # Ravens Bluff/Skymbles
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Neighborhood |
+> | **Region** | Uptown District |
+> | **Size** | 29 city blocks |
+
+- The Skymbles** was the forgotten neighborhood of [[Ravens Bluff]], hidden away in the eastern part of the city's [[Ravens Bluff-Uptown District|Uptown District]]. It was home to the many Ravenian laborers, those citizens who were too reputable to live in poverty but who were nonetheless expected to toil their lives away at work. The streets of The Skymbles were lined with tiny homes, row-houses, and clusters of apartments with laundry lines seemingly hanging from nearly each building.
+
+1. Notable Locations
+**Businesses:**
+- Traagor's Tours and Souvenir Shop: From within this establishment, Rooth Traagor sold small household items that featured the logos and slogans of local businesses along with city maps that highlighted their locations. He also employed a number of city orphans that led guided tours, which, as with their goods, focused on drumming up business for the Bluff's merchants and vendors.
+
+**Civic buildings:**
+- Skymble courthouse: The officials within the neighborhood's only government building were mildly corrupt, and seldom checked in on by their superiors.
+
+**Landmarks:**
+- Shrine of Honest Toil: Locally referred to as "the Grind", the grim workhouse of Ravens Bluff allowed the city's poorer citizens to work off their debt, and any accumulated interest, provided they could avoid accruing any fees set for poor behavior.
+
+**Residences:**
+- Alambaler House: This manse-turned-apartment featured a fading mosaic of a [[dolphin]] and an anchor. 
+- Marlgates: This grand mansion was converted into multi-family apartment housing, and rented out by the [[Ampner]] noble family.
+
+**Restaurants:**
+- Nimber's Skewer Shop: Not quite a sit-down eatery, this stand offered a variety of [[skewer]]ed meats like the battered-and-fried [[songbird]]s and [[Swordfish]] served with [[mango]].
+
+**Roads:**
+> Alan Street ● Boundergrinder Way ● [[Quevver Street]] ● [[Stonekeep Concourse]] ● Thavverdasz Way

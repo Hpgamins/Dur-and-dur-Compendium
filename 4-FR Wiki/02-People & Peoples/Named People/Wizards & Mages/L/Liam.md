@@ -1,0 +1,23 @@
+---
+title: "Liam"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Liam"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Liam
+
+- Liam** was a adventurer who journeyed on the [[Sword Coast]] during the late 15 century [[Marking the years|DR]].
+
+1. Description
+He was a fit man, who had shaggy, short-cropped ginger hair.
+
+1. Relationships
+Liam was part of an adventuring party led by a man named [[Aradin Beno|Aradin]]. Their group also included [[Remira]], [[Barth]], and a man named [[Brian (dwarf)|Brian]].
+
+1. History
+As of the , Liam was and his fellow adventurers were hired by the [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate|Baldurian]] [[wizard]] [[Lorroakan]] to recover an artifact known as the *[[Aylin|Nightsong]]*. To accomplish their mission, they served as guides to the [[Archdruid]], Master [[Halsin]] of the [[Emerald Grove]], and made their way out to the [[Shattered Sanctum]] temple. The powerful druid had a different goal: investigating strange goings-on related to [[Mind flayer]] tadpole infections in the region.
+
+The group was caught by the [[cult of the Absolute]] during their excursion; a few made it out, but Halsin, Liam and Brain were taken prisoner within. Liam was forced to endure torture at the hands of the [[goblin]] [[Spike (goblin)|Spike]], as [[True Soul]] [[Minthara Baenre]] attempted to uncover the secret location of the Emerald Grove enclave.

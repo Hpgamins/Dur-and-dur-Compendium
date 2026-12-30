@@ -1,0 +1,27 @@
+---
+title: "Panjuis"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Panjuis"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Panjuis
+
+> [!infobox|right]+
+> # Panjuis
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Fortress |
+
+- Panjuis**, the **Pixie Fortress**, was a located deep within the [[Ama Basin]] in [[Kara-Tur]]. Most believed the location to simply be a myth.
+
+1. Structure
+The fortress of Panjuis was actually a living castle formed by three giant trees. The diameter of the base of each tree measured 40 ft. (12 m) across. The trees rose 200 ft. (61 m) into the sky.
+
+The branches of the three trees twisted and coiled together to form the stairs and chambers of the fortress.
+
+1. Inhabitants
+[[Pixie]]s inhabited Panjuis up until the early 14th century [[Marking the years|DR]] when their king, [[Teremon]], died. Upon his death the fortress began to fall into a state of over-growth. The pixies began to disperse into the Ama Basin. Groups of [[bakemono]] attacked Panjuis, eventually defeating the remaining pixies and taking control of the structure.

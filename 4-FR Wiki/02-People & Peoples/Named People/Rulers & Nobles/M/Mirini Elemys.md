@@ -1,0 +1,25 @@
+---
+title: "Mirini Elemys"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Mirini_Elemys"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Mirini Elemys
+
+- Mirini Elemys** was an [[elf|elven]] former [[World Lore/Laws/Slavery|slave]] of [[Sschindylryn]] during the mid-1480s [[Marking the years|DR]] who escaped to [[Cormyr]].
+
+1. Description
+Mirini had long brown hair, gray eyes, and pale skin. In her escape, she was dressed in ragged bits of clothing with no shoes.
+
+1. Personality
+Mirini was resourceful, driven, and dedicated, and devoted her efforts towards destroying her tormentors.
+
+1. History
+Mirini was taken from her woodland home in a [[drow]] slave raid, and spent years as a prisoner of [[House Avithoul]], a drow House famed for its slavery. She was handled by Solul the Slavebreaker, a particularly vicious drow man, and brutalized into submission with physical and magical tortures. Finally, she was controlled with a *[[drow slave collar]]*, which kept a slave's body obedient to the commands of the nearest slavemaster even as their mind rebelled.
+
+During her time there, Mirini earned the (relative) good graces of the House Matron, [[Balbaste Avithoul]], and was given special treatment—that is, kept close to more easily torment on a whim. This allowed Mirini to closely observe Avithoul's compound and their *[[portal]]s* which led elsewhere in the [[Underdark]]. Around the time of the [[Sschindylryn invasion of Eveningstar]], Mirini finally managed to disable her own *slave collar* through luck and diligence (normally a lethal trick to attempt), and having won control of her own body, she stole a *[[invisibility|wand of invisibility]]*, leapt through one of the Matron's *portals*, and fled through the Underdark to freedom.
+
+Mirini eventually made her way to [[Eveningstar]] and was interviewed by the [[War Wizards|Wizard of War]] [[Aptem Mews]] about her escape. The details she provided gave great insights into the inner structure of the drow invasion—particularly the alliance between Houses Avithoul, [[House Szind|Szind]], and [[House Dun'Robar|Dun'Robar]], and the finer details of Avithoul's own operations. With the support of Cormyr's military, Mirini organized the downfall of House Avithoul by smuggling in agents disguised as slaves. The raid was a great success, and a full-fledged slave revolt broke out, killing many members of House Avithoul and depriving them of their valuable merchandise. This also helped weaken the alliance between the three houses and greatly affected their war against Cormyr.

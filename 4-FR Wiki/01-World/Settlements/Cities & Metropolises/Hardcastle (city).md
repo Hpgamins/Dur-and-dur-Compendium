@@ -1,0 +1,29 @@
+---
+title: "Hardcastle (city)"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Hardcastle_(city)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Hardcastle (city)
+
+> [!infobox|right]+
+> # Hardcastle (city)
+> ###### Details
+> | | |
+> |---|---|
+> | **Size** | Small town |
+> | **Population** | 1316 |
+
+- Hardcastle** was a small city strategically built at the crossroads of three major caravan routes.
+
+1. Geography
+Little more then a fortified trading camp, Hardcastle sat on the roads between the [[Great Rift]], [[Unther]], and the [[Vilhon Reach]].
+
+1. Government
+Founded in the days of the [[Peleveria|Kingdom of Peleveria]], Hardcastle had no reigning lord until Frego Cordwell arrived. Frego was a caravan master from [[Chondath]] who decided taking over the town would be more lucrative and involve less road time. After taking over he managed to convince several businesses to set up in Hardcastle to cater to the caravan traffic along the roads. He hired a number of former business associates, in an attempt to ensure some measure of loyalty, to provide all the usual town services, including law enforcement. Frego borrowed the idea from the [[Durpari]] people, who he had dealt with on his travels in the past. This allowed Frego to administer the usage fees without having to worry about any of the logistics involved in actually providing the services.
+
+1. Trade
+Sitting on one of the only roads linking the Great Rift, Unther, and the Vilhon Reach, Hardcastle quickly became a hub for trade. After Unther was invaded by [[Mulhorand]], the people living in Hardcastle expected trade from that region to dry up, but quite the opposite occurred. Traffic from Unther instead increased as their need for goods, mostly weapons, food, and healing magic, sky-rocketed.

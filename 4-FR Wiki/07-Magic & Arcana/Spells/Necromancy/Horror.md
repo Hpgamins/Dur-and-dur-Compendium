@@ -1,0 +1,15 @@
+---
+title: "Horror"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Horror"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Horror
+
+- Horror*** was a [[necromancy]] [[spell]] that caused all opponents that could not resist to flee in extreme fear. It was similar to the *[[fear]]* spell, but did not operate in a cone shape, and could be cast by less-experienced [[wizard]]s.
+
+1. Effects
+The [[Wizard|mage]] could cast the spell up to 40 feet (12 meters) away. All enemies within a 30-foot (9.1 meter) radius would attempt to run away from the caster in fear. However, some were able to resist the effect on the spell, and [[3-Mechanics/CLI/bestiary/undead/undead]] were not affected at all.

@@ -1,0 +1,18 @@
+---
+title: "Gariena"
+category: Rangers & Druids
+source_url: "https://forgottenrealms.fandom.com/wiki/Gariena"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rangers-and-druids
+---
+# Gariena
+
+- Gariena** was a [[druid]] at the Scarlet Moon Hall during the [[Elemental Evil]] crisis in [[1491 DR]].
+
+1. History
+Gariena was one of the many druids deceived by the Cult of the Elemental Flame in order to unwittingly help the Rite of the Wicker Giant.
+
+1. Personality
+Gariena sensed that the rite at the Scarlet Moon Hall would be a great event but wondered why it needed such a long preparation time and why she had never heard before about this rite.

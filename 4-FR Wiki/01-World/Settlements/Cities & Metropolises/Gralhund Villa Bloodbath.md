@@ -1,0 +1,45 @@
+---
+title: "Gralhund Villa Bloodbath"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Gralhund_Villa_Bloodbath"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Gralhund Villa Bloodbath
+
+Conflict
+| image       = Urstul-5e.jpg
+| caption     = Urstul Floxin next to a killed Gralhund guard during the attack.
+| name        = Gralhund Villa Bloodbath
+| partof      = 
+| othernames  = 
+| type        = Skirmish
+| place       = [[Gralhund Villa]], [[Waterdeep-North Ward|North Ward]], [[Waterdeep]]
+| date        = [[1492 DR]]
+| duration    = 
+| basicrefs   = 
+| cause       = 
+| responsible = [[Urstul Floxin]]
+| battles     = 
+| result      = 
+| histrefs    = 
+
+1. History
+   1. Causes
+House [[Gralhund]] and the Zhentarim maintained a tenuous alliance to achieve their common goal of accessing a treasure of [[Dragon (coin)|dragon]]s, which was accumulated by [[Dagult Neverember]] and left behind in the [[Vault of Dragons]] after he was ousted as the city's [[Lords of Waterdeep|Open Lord]]. The Gralhunds provided a group of Zhents led by [[Urstul Floxin]] with shelter and money in exchange for a share of the treasure.
+
+The attack was a result of rising tensions between Urstul and [[Yalah Gralhund]] over which course of action to pursue regarding the *[[Stone of Golorr]]*, the key to the vault's location. While Urstul, who was in possession of the stone at the time, wished to confer with [[Manshoon]] before handing it over to the Gralhunds, Yalah grew tired of having him as a middle man, and decided to take the stone by force and lock Urstul in his quarters. Her goal was to use the stone directly to pursue her objectives.
+
+   1. Battle
+Urstul, still injured by a *[[fireball]]* detonated by the rogue [[nimblewright]] under Yalah's control, rallied his allies in the estate to kill the guards and capture either Yalah or [[Orond Gralhund]] in exchange for the stone. During the confrontation, the nimblewright left the premises, carrying the stone with it.
+
+   1. Aftermath
+Within minutes of the beginning of hostilities, a [[City Watch (Waterdeep)|City Watch]] patrol arrived at the scene, led by [[Generic City Watch sergeant (Waterdeep)|sergeant]] [[Saeth Cromley]] and [[Barnibus Blastwind]] of the [[Watchful Order of Magists and Protectors]], and accompanied by a detachment of [[Griffon Cavalry]] riders for air support. The patrol thoroughly investigated the site and took witness accounts of all neighbors and bystanders, while also making arrests.
+
+The attack on Gralhund Villa had several unfavorable repercussions for the Zhentarim. Following the event, there was a crackdown on the organization by the City Watch, who arrested and interrogated any known members, regardless of whether or not they had been involved with the incident. This forced many members, such as [[Istrid Horn]], to hide and lay low for several days. In addition, the unflattering way in which local broadsheets portrayed the event damaged even more the group's already problematic reputation.
+
+1. Combatants
+   1. Casualties
+Both the Zhentarim forces and the Gralhund household suffered heavy casualties, including three servants who had not been directly involved with the battle.

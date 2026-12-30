@@ -1,0 +1,12 @@
+---
+title: "Illyth Fleetwood"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Illyth_Fleetwood"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Illyth Fleetwood
+
+- Illyth Fleetwood** was a noblewoman of the city of [[Ravens Bluff]] in [[the Vast]] in the late 14 century [[Marking the years|DR]]. She lived outside the city at Woodenhall manor, the home of the [[Fleetwood]] family. Despite her noble status, Illyth was an accomplished scholar and had an extensive personal library. She was married and delighted in activities such as the Game of Masks. She was also fast friends with [[Jack Ravenwild]].

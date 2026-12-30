@@ -1,0 +1,15 @@
+---
+title: "Baerusin"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Baerusin"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Baerusin
+
+- Baerusin** was someone who sold [[Godsfrown Shield]]s in .
+
+1. History
+On [[Ches 16]] of , [[Andemel Graeven]] was telling some friends about the [[Godsfrown Shield]] he purchased from Baerusin, who had recently taken to selling those.

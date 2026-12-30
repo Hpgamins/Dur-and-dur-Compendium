@@ -1,0 +1,18 @@
+---
+title: "Transfix"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Transfix"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Transfix
+
+- Transfix*** was a [[spell]] used by [[sorcerer]]s, [[wizard]]s and [[Wu jen]] in [[Kara-Tur]]. The spell was very rare outside Kara-Tur.
+
+1. Effects
+This spell was a much more powerful version of *[[hold person]]*. When cast, the targeted creature was instantly transfixed in place. The creature was then unable to take any action. The spell was able to affect multiple creatures at once, and if a creature entered this area, they fell under the spell's effect. The caster had to set a condition while casting the spell. As such, this spell had no duration, the spell was in effect until this condition was met by the targeted creature(s). If a creature was physically removed from the area of effect, they were free of the spell.
+
+1. Components
+In addition to [[Verbal component|verbal]] and [[somatic component|somatic]] components, the spell required a [[material component]]. During casting, the caster crushed a barnacle with their foot. A drop of resin from a pine tree was also acceptable.

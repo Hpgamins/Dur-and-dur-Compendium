@@ -1,0 +1,20 @@
+---
+title: "Rhespen Ash"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Rhespen_Ash"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Rhespen Ash
+
+- Rhespen Ash** was an [[4-FR Wiki/02-People & Peoples/Languages/Elven language|elven]] [[wizard]], deputy to the [[Gold dragon]] king [[Orchtrien]] of [[Dawnfire]] during the [[Dawn Age|Time of Dragons]].
+
+1. Personality
+Rhespen Ash was honorable, loyal, and cheerful to a fault, concerned mainly with working within the laws of the kingdom to improve the lot of its elves. However, he had no patience for fiends or for those who chained the minds of others. During a later duel, one of his wards [[protection from energy|was effective against lightning]], and he employed spells akin to *[[manyjaws]]* and *[[shatterfloor]]*. Another of his charms [[bear's endurance|bolstered vitality]], and he possessed a spell that [[levitate|lifted him in the air]]. He also showed a number of other spells in combat with a dragon, including *[[sending]]*, *[[silent image]]*, some variant of *[[summon monster]]*, *[[web]]*, *[[fleshshiver]]*, another spell akin to *[[Horizikaul's boom]]* though predating it by millenia, and an especially aggressive form of *[[major creation]]* capable of creating a stone inside someone's throat; that spell's [[material component]] was a chip of granite, and another spell that summoned whirlwinds. Another spell created an icicle, otherwise behaving similarly to *[[ice dagger]]*. Other spells he cast were virtually identical to *[[Dimension door]]*, *[[mirror image]]*, *[[blink]]*, *[[Ice storm]]*, *[[Melf's acid arrow]]*, *[[Magic missile]]*. *[[lightning bolt]]*, *[[shrink item]]*, some manner of spell that broke existing enchantments, akin to *banish*, a spell that altered magical auras, akin to *[[Nystul's magic aura]]*, and some sort of mass summoning spell that brought literate air spirits to transcribe enchantments. Other spells he had gained were almost certainly *[[Blade of disaster|black blade of disaster]]*, *[[Acid storm|acid rain]]*, *[[fly]]*, and likely*[[greater dispel magic]]*. Rhespen Ash was faced with an attack come from a [[Green dragon]] personally, and attempted a *sending* to request King Orchtrien's help. The summons went unanswered, but clever use of spells allowed his men to defeat the dragon, earning Rhespen the title of dragonslayer. After studying them, he managed a great charm of unbinding, which appeared to be sufficient to break the magic on Winterflower; however, he was caught mingling with her by Maldur, who believed he'd been seeing her behind the King's back. To Maldur's surprise, Rhespen admitted to having transcribed Orchtrien's magical texts, denying he had been seeing Winterflower. Winterflower took the texts, Rhespen's staff, and escaped. Afterwards, still trapped and injured, Rhespen managed to call on his staff to come to him, despite being gagged, and escaped, sneaking into the king's forces with a disguise to try and get ahead of them, recover the book copies, and perhaps regain the king's favor. One of his bird informants showed him the way to the rebel hideout, but Orchtrien arrived soon after, trapped the rebel stronghold under a dome of magic, and Rhespen's plan fell apart that way; he quickly decided to join the rebels instead, and fight perhaps for a Faerun with elves wielding some of that dragon magic.
+
+When Orchtrien finally came with his army, Rhespen held him off, giving the rebels time to scatter with the copies of Orchtrien's spellbooks. However, he was ultimately slain.
+
+1. Legacy
+After his death, Winterflower Duskmere was the only runner who managed to elude the forces of Orchtrien. However, rather than powerful spells, the copy of his tomes only contained a treatise on the relationship between dragons and the fundamental forces. She almost gave up, but her work afterwards formed the basis of the *[[Dracorage mythal]]*.

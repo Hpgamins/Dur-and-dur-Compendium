@@ -1,0 +1,22 @@
+---
+title: "Shard (coin)"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Shard_(coin)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Shard (coin)
+
+A **shard** was the [[Waterdeep|Waterdhavian]] term for a [[Currency|silver piece]].
+
+1. Description
+The coin was slightly smaller than a [[nib]].
+
+1. History
+In the late 15 century [[Marking the years|DR]], [[Lords of Waterdeep|Open Lord]] [[Dagult Neverember]] instituted a tax of 1 shard per month to be collected from each resident over 10 years of age who lived in any of the wards of Waterdeep. The charge could be paid in advance for the entire year, in which case it took the discounted value of 1 [[Dragon (coin)|dragon]], but receipts had to be produced monthly nonetheless.
+
+In the same period, a customary fee of 1 shard was charged after a conviction by a [[magister]], on top of any other fines.
+
+During wartime, a lance tax that consisted of 1 shard per household per [[tenday]] was imposed temporarily upon the city, until repealed by the [[Lords of Waterdeep]].

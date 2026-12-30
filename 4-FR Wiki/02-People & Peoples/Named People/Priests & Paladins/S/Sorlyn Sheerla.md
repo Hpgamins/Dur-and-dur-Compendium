@@ -1,0 +1,15 @@
+---
+title: "Sorlyn Sheerla"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Sorlyn_Sheerla"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Sorlyn Sheerla
+
+- Sorlyn Sheerla** was a [[cleric]] of [[Milil]] and a teacher at a [[Bardic college]] in [[Amn]], active sometime before [[1374 DR]].
+
+1. History
+Sorlyn Sheerla was gifted a powerful magical [[flute]] named *[[Sorlyn's Ditty]]* as a [[Midsummer]] gift sometime before the . She fell in love with the instrument and decided to order several dozen copies of the flute created to be given out to the best students as a gift of recognition. She quickly realized that creating an exact copy would be far too expensive, and the resulting copies were of significantly lesser power. Sorlyn did not think that was much of an issue as she believed that any prize student of hers would keep out of trouble anyway.

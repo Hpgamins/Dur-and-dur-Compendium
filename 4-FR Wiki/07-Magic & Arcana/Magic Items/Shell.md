@@ -1,0 +1,38 @@
+---
+title: "Shell"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Shell"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Shell
+
+- Shells** were the hard exoskeletons of creatures that found use in artwork or more practical applications.
+
+1. Artistic Shells
+The shells of certain saltwater and freshwater [[category-mollusks|molluscs]], as well as some amphibian carapaces were highly valued. This was for their ability to be carved into artistic items such as cameos and [[jewelry]], but rarely used for [[currency]] because prices varied wildly with scarcity, fashion, and geography. Large, unblemished specimens could demand high prices from collectors and craftsmen but flawed pieces were generally worthless. Collectors might have paid more for unusual specimens, but any flaws quickly reduced the price.
+
+Particularly valuable shells included:
+- Abalone
+- [[Black helmet]]
+- [[Conch]]
+- [[Flame helmet]]
+- [[Green abalone]]
+- [[Horned helmet]]
+- [[Mother of pearl]]
+- [[Nacre]]
+- [[Nautilus]]
+- [[Opal cowrie]]
+- [[Pearl cowrie]]
+- [[Purple star cowrie]]
+- [[Red abalone]]
+- [[Red helmet]]
+- [[Sardonyx helmet]]
+- [[Shambos]] (turtle shell)
+- [[Tiger cowrie]]
+- Tortoise shell
+- [[Trochus]]
+- [[Turbo]]
+- [[Unio]]

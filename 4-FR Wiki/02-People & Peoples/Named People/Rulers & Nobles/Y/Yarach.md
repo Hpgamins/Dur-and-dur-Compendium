@@ -1,0 +1,20 @@
+---
+title: "Yarach"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Yarach"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Yarach
+
+- Yarach** was a white-furred [[gnoll]] belonging to the [[Frosthunger Horde]] as of the late 15 century [[Marking the years|DR]].
+
+1. Description
+Yarach appeared to be extremely confident and well-fed.
+
+1. History
+In the late 15 century DR, after many [[goblinoid]] members of the Frosthunger Horde fled [[Dragonscar Gorge]] for [[Shimmersky Valley]] in order to escape the hard labor imposed upon them by [[Shattercrown]], Yarach was charged with leading a group of gnolls to guard the entrance from the Valley to the Gorge.
+
+A group of [[Adventurer]]s tasked to drive the Horde from the Valley and sever their connection to the Gorge ended up attacking and defeating the overconfident Yarach. However, they were not able to prevent the gnoll from crying out with a series of yelps that echoed into Dragonscar Gorge and alerted the other gnolls of the Horde.

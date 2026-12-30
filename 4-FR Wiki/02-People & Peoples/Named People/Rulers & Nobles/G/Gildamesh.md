@@ -1,0 +1,18 @@
+---
+title: "Gildamesh"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Gildamesh"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Gildamesh
+
+- Gildamesh** was an innkeeper and the owner of the [[Black Stone Inn]] in [[Daggerford]] around [[1370 DR]].
+
+1. Personality
+Gildamesh considered his inn to be his one true love.
+
+1. Activities
+Gildamesh bought a former ballroom where [[Zhentarim]] agents had once committed a mass murder and turned it into an inn. Many people believed him to be a [[Zhentarim|Zhent]]. He himself, although, insinuated dislike of the [[Zhentarim|Black Network]] and in [[1372 DR]] would warn his well-paying customers of the recent increase of Zhentarim activity in Daggerford and claimed that only good Zhent was a dead one.

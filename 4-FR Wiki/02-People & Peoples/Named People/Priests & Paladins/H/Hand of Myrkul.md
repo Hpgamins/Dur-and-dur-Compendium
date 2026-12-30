@@ -1,0 +1,17 @@
+---
+title: "Hand of Myrkul"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Hand_of_Myrkul"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Hand of Myrkul
+
+The ***hand of Myrkul*** was a unique power granted by [[Myrkul]], the God of the Dead, to his [[specialty priest]]s called [[Gray One]]s.
+
+1. Powers
+Powerful gray ones could invoke the *hand of Myrkul* only once per tenday under dire circumstances. Flames surrounded the gray one's hands for several minutes, allowing them to instantly slay a single living touched target regardless of the target's size. The body of the slain target was instantly reduced to dust. There was a slim chance the target could resist the [[magic]], turning the life-ending power against the gray one who would either perish or resist as well.
+
+The *hand of Myrkul* was wasted if a target was not touched while the flames remained active. Furthermore, the gray one who summoned the power would never again be able to call upon it unless a *[[wish]]* was used to restore the ability.

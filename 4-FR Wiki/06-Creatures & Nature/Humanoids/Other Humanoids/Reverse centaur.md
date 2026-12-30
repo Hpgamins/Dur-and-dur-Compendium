@@ -1,0 +1,22 @@
+---
+title: "Reverse centaur"
+category: Humanoids
+source_url: "https://forgottenrealms.fandom.com/wiki/Reverse_centaur"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - humans
+---
+# Reverse centaur
+
+The **reverse centaur** was a creature that lived in [[Neverwinter Wood]] on the [[Sword Coast North]] in the late 15 century [[Marking the years|DR]].
+
+1. Description
+A reverse centaur had the upper body of a [[horse]] and the lower body of a [[human]]. This made it different from regular [[centaur]]s, which had the upper body of the latter.
+
+1. Combat
+The only observed reverse centaur used stealth before engaging in combat. It attacked by kicking and performing a flurry of hoof attacks.
+
+1. Ecology
+The only observed reverse centaur was found in a forest. It stalked Neverwinter Wood alone and attacked individuals that came too close. It was wearing clothing, including a buttoned shirt.
+

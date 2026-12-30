@@ -1,0 +1,34 @@
+---
+title: "Jhorganni"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Jhorganni"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Jhorganni
+
+- Jhorganni** was a female [[drider vampire]] and a [[cleric]] of [[Kiaransalee]] who resided in [[Maerimydra]].
+
+1. Description
+Her legs knotted in sticky strands of web, Jhorganni appeared as a [[drider]] with glowing red eyes.
+
+She was a skilled [[cleric]] who was made only stronger by her transformation into a drider and by her embrace of vampirism after her conversion to Kiaransalee. Jhorganni was adept at spellcasting even in the midst of combat, able to cast spells such as *[[control undead]]*, *[[destruction]]*, and  *[[repulsion]]*, if needed. Well-prepared, Jhorganni would surround herself with potent [[Glyph of warding|wards]] and empowered allies if she was confronted.
+
+Jhorganni had also developed a means of creating arachnoid creatures and could somehow twist beings into bizarre spider-like monsters over time.
+
+1. Possessions
+The only notable item that Jhorganni tended to carry was a *[[ring of protection]] +3* and besides that she tended to rely on the arachnoid creatures she surrounded herself with and her own natural abilities.
+
+Jhorganni also kept a number of gems and wealth in a chest hidden in her chambers. It also contained a *+2 lawful [[dwarven waraxe]]* and a fine silken mantle embroidered with [[moonstone]]s.
+
+1. Relationships
+Since she failed the Test of Lolth, Jhorganni spurned her former deity and readily embraced the service of [[Kiaransalee]]. Despite this, she took great joy in creating her own arachnoid creatures and surrounding herself with them. Most notably, she was ever attended by a six-armed [[gray render]].
+
+1. History
+   1. Early Life
+Jhorganni had been schooled in her youth as a [[drow]] [[cleric]] of [[Lolth]] and gradually climbed in status until she was judged ready to face the [[Test of Lolth]]. After she failed the Test, Jhorganni underwent the transformation into a [[drider]] and became bitter towards the deity who had judged her unworthy. This bitterness festered inside Jhorganni until she found a connection with the vengeful goddess of undeath, [[Kiaransalee]]. She embraced her new deity and actively sought out undeath to serve Kiaransalee better, eventually becoming a [[drider vampire]]. With her newfound powers, Jhorganni sought out other driders to spread her vampiric curse to and introduce them to the cult of Kiaransalee.
+
+   1. Silence of Lolth
+By [[1372 DR]] had become an influential member of the cult of Kiaransalee in [[Maerimydra]]. After the coup of [[House Chûmavh]] by [[Irae T'sarran]] on [[Eleint 28]], Jhorganni took up residence in [[Castle Maerimydra]] where she could create her arachnoid monstrosities to her heart's content.

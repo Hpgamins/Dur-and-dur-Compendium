@@ -1,0 +1,15 @@
+---
+title: "Lans Thuliaga"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Lans_Thuliaga"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Lans Thuliaga
+
+- Lans Thuliaga** was a [[goliath]] warrior in the service of the [[Order of the Gauntlet]] in the late 15 century [[Marking the years|DR]].
+
+1. History
+- Circa* [[1486 DR]], Lans, known as Friend of the Friendless, was sent to fight [[demon]]s inside the [[Labyrinth]]. At one point, he was battling a powerful [[balor]] when he met the [[Hero of Sleeping Dragon Bridge|Heroes of Sleeping Dragon Bridge]] and [[Linu La'neral]] and asked their help. Together they went down into the [[Neverwinter-Chasm|Chasm]] to fight the demon. However, after the defeat of the balor, Lans suddenly felt something taking control of his mind and, proclaiming his loyalty to [[Baphomet]], he went into a *[[portal]]*. Later, but previously in the Heroes' perception of time, Lans, known as Illithid Scourge, led the demon armies to take control of the [[Maze Engine]] for his [[demon lord]] but was defeated and retreated.

@@ -1,0 +1,66 @@
+---
+obsidianUIMode: preview
+cssclasses: json5e-spell
+tags:
+- ttrpg-cli/compendium/src/5e/phb
+- ttrpg-cli/spell/class/artificer
+- ttrpg-cli/spell/class/bard
+- ttrpg-cli/spell/class/druid
+- ttrpg-cli/spell/class/sorcerer
+- ttrpg-cli/spell/class/warlock
+- ttrpg-cli/spell/class/wizard
+- ttrpg-cli/spell/feat/aberrant-dragonmark
+- ttrpg-cli/spell/feat/artificer-initiate
+- ttrpg-cli/spell/feat/druidic-warrior
+- ttrpg-cli/spell/feat/initiate-of-high-sorcery
+- ttrpg-cli/spell/feat/magic-initiate
+- ttrpg-cli/spell/feat/wood-elf-magic
+- ttrpg-cli/spell/level/cantrip
+- ttrpg-cli/spell/optfeature/druidic-warrior
+- ttrpg-cli/spell/optfeature/pact-of-the-tome
+- ttrpg-cli/spell/race/elf
+- ttrpg-cli/spell/race/kobold
+- ttrpg-cli/spell/race/yuan-ti
+- ttrpg-cli/spell/race/yuan-ti-pureblood
+- ttrpg-cli/spell/reward/yuan-ti-pureblood-transformation
+- ttrpg-cli/spell/school/conjuration
+- ttrpg-cli/spell/subclass/arcana-domain
+- ttrpg-cli/spell/subclass/arcane-trickster
+- ttrpg-cli/spell/subclass/circle-of-the-land
+- ttrpg-cli/spell/subclass/college-of-lore
+- ttrpg-cli/spell/subclass/eldritch-knight
+- ttrpg-cli/spell/subclass/nature-domain
+- ttrpg-cli/spell/subrace/elf-high
+- ttrpg-cli/spell/subrace/half-elf-moon-elf-or-sun-elf-descent
+classes:
+- Artificer
+- Bard
+- Bard (College of Lore)
+- Cleric (Arcana Domain)
+- Cleric (Nature Domain)
+- Druid
+- Druid (Circle of the Land)
+- Fighter (Eldritch Knight)
+- Rogue (Arcane Trickster)
+- Sorcerer
+- Warlock
+- Wizard
+aliases:
+- Poison Spray
+---
+# Poison Spray
+*cantrip, Conjuration*  
+
+
+- **Casting time:** 1 Action
+- **Range:** 10 feet
+- **Components:** V, S
+- **Duration:** Instantaneous
+
+You extend your hand toward a creature you can see within range and project a puff of noxious gas from your palm. The creature must succeed on a Constitution saving throw or take `d12` poison damage.
+
+This spell's damage increases by `d12` when you reach 5th level (`2d12`), 11th level (`3d12`), and 17th level (`4d12`).
+
+**Classes**: [Fighter (Eldritch Knight)](/3-Mechanics/CLI/lists/list-spells-classes-eldritch-knight-xphb.md "subclass=XPHB;class=XPHB"); [Druid (Circle of the Land)](/3-Mechanics/CLI/lists/list-spells-classes-circle-of-the-land.md); [Druid (Circle of the Land)](/3-Mechanics/CLI/lists/list-spells-classes-circle-of-the-land.md "class=XPHB"); [Warlock](/3-Mechanics/CLI/lists/list-spells-classes-warlock.md); [Rogue (Arcane Trickster)](/3-Mechanics/CLI/lists/list-spells-classes-arcane-trickster.md); [Rogue (Arcane Trickster)](/3-Mechanics/CLI/lists/list-spells-classes-arcane-trickster-xphb.md "subclass=XPHB;class=XPHB"); [Fighter (Eldritch Knight)](/3-Mechanics/CLI/lists/list-spells-classes-eldritch-knight.md); [Cleric (Nature Domain)](/3-Mechanics/CLI/lists/list-spells-classes-nature-domain.md); [Cleric (Nature Domain)](/3-Mechanics/CLI/lists/list-spells-classes-nature-domain.md "class=XPHB"); [Artificer](/3-Mechanics/CLI/lists/list-spells-classes-artificer.md); [Wizard](/3-Mechanics/CLI/lists/list-spells-classes-wizard.md); [Cleric (Arcana Domain)](/3-Mechanics/CLI/lists/list-spells-classes-arcana-domain-scag.md "subclass=SCAG"); [Druid](/3-Mechanics/CLI/lists/list-spells-classes-druid.md); [Cleric (Arcana Domain)](/3-Mechanics/CLI/lists/list-spells-classes-arcana-domain-scag.md "subclass=SCAG;class=XPHB"); [Sorcerer](/3-Mechanics/CLI/lists/list-spells-classes-sorcerer.md); [Bard](/3-Mechanics/CLI/lists/list-spells-classes-bard.md); [Bard (College of Lore)](/3-Mechanics/CLI/lists/list-spells-classes-college-of-lore-xphb.md "subclass=XPHB;class=XPHB")
+
+*Source: Player's Handbook p. 266. Available in the <span title='Systems Reference Document (5.1)'>SRD</span> and the Basic Rules (2014)*

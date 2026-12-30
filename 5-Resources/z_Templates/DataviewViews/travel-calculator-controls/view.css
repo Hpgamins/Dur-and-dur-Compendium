@@ -1,0 +1,58 @@
+.codex-travel-calculator .codex-travel-active-method {
+  color: var(--text-muted);
+  font-size: .9em;
+  line-height: 1.5;
+  margin: 8px 0 18px;
+}
+.codex-travel-calculator .codex-travel-inactive { color: var(--text-muted); }
+.codex-travel-calculator .codex-travel-inactive :is(input,select,button) { opacity: .5; cursor: default; }
+.codex-travel-calculator .codex-travel-setting-hint { color: var(--text-muted); font-size: .8em; line-height: 1.4; margin: 5px 0 2px; }
+.codex-travel-calculator select { max-width: 100%; }
+.codex-travel-calculator .codex-travel-duration { font-weight: 700; }
+.codex-travel-calculator .codex-travel-arrival { font-size: .94em; line-height: 1.5; }
+
+.codex-travel-calculator table tr:has(.codex-travel-conversion-marker) { display: none; }
+
+.codex-travel-calculator .codex-travel-by select { width: min(100%, 440px); height: auto; min-height: 34px; font-family: inherit; }
+
+.codex-travel-calculator .codex-travel-budget { font-weight: 700; }
+.codex-travel-calculator .codex-travel-cost-breakdown { display: block; margin-top: 4px; color: var(--text-muted); font-size: .82em; line-height: 1.45; }
+.codex-travel-calculator .codex-travel-fare-rate input { width: 10ch; }
+.codex-travel-calculator .codex-travel-fare-unit { display: block; margin-top: 4px; color: var(--text-muted); font-size: .85em; }
+
+.codex-travel-calculator table tr[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-mount-count input { width: 7ch; }
+.codex-travel-calculator .codex-travel-mount-count button { margin-left: 8px; font-size: .85em; }
+
+.codex-travel-calculator .codex-travel-mount-count button[hidden] { display: none; }
+
+.codex-travel-calculator .codex-travel-fare-rate button { margin-left: 8px; font-size: .85em; }
+.codex-travel-calculator .codex-travel-fare-rate button[hidden] { display: none; }
+
+.codex-travel-calculator .codex-travel-mount-care { margin-top: 1.1em; }
+.codex-travel-calculator .codex-travel-mount-care[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-mount-care h4 { margin: .7em 0; }
+.codex-travel-calculator .codex-travel-mount-care input { width: 9ch; }
+.codex-travel-calculator .codex-travel-mount-care button { margin-left: 8px; font-size: .85em; }
+.codex-travel-calculator .codex-travel-mount-care button[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-care-summary { color: var(--text-muted); font-size: .85em; line-height: 1.5; }
+
+.codex-travel-calculator .codex-travel-mount-roster[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-roster-group { border-bottom: 1px solid var(--background-modifier-border); padding: 10px 0; }
+.codex-travel-calculator .codex-travel-roster-head, .codex-travel-calculator .codex-travel-roster-counts { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.codex-travel-calculator .codex-travel-roster-head select { flex: 1 1 180px; min-width: 0; }
+.codex-travel-calculator .codex-travel-roster-counts label { display: inline-flex; gap: 6px; align-items: center; }
+.codex-travel-calculator .codex-travel-roster-counts input[type="number"] { width: 6ch; }
+.codex-travel-calculator .codex-travel-roster-total { margin-left: auto; font-weight: 700; }
+.codex-travel-calculator .codex-travel-roster-group details { margin: 6px 0; }
+.codex-travel-calculator .codex-travel-roster-group summary { color: var(--text-muted); font-size: .85em; cursor: pointer; }
+.codex-travel-calculator .codex-travel-roster-breakdown, .codex-travel-calculator .codex-travel-roster-summary { font-size: .85em; line-height: 1.5; color: var(--text-muted); margin: 6px 0; }
+.codex-travel-calculator .codex-travel-roster-add { margin-top: 10px; }
+.codex-travel-calculator .codex-travel-roster-group button[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-roster-group td button { margin-left: 8px; font-size: .85em; }
+.codex-travel-calculator .codex-travel-roster-invalid { border-left: 3px solid var(--text-error); padding-left: 10px; }
+
+.codex-travel-calculator .callout[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-roster-movement[hidden] { display: none; }
+.codex-travel-calculator .codex-travel-roster-movement select { width: 10ch; }
+.codex-travel-calculator .codex-travel-slowest-mount, .codex-travel-calculator .codex-travel-fastest-mount { font-size: .92em; line-height: 1.5; }

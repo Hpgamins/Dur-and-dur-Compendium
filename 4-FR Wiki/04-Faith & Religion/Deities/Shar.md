@@ -1,0 +1,88 @@
+---
+title: "Shar"
+category: Deities & Religion
+source_url: "https://forgottenrealms.fandom.com/wiki/Shar"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - deities-and-religion
+---
+# Shar
+
+- Shar** (
+Although Shar purported to be a healer, soothing the grief-stricken by letting them forget their woes, she was in truth a sadist, and enjoyed inflicting the pain of loss on her worshipers. Her alleged help was not release from that pain, but numbness to it, the acceptance of it as normal and the removal of any expectation otherwise. The Lady of Loss did not truly believe in healing grief, not even her own, but in harnessing it, in nurturing spite, nursing indignity, and reinforcing regret until minor slights, at least in one's own mind, become transgressions worthy of bitter vengeance. She taught her faithful to be cynical, that they could not look for any good in the world, nor in themselves. or mysterious monsters of shadow.
+
+When she created the [[Shadowfell]], Shar created a new realm in the [[Astral Plane|Astral Sea]], larger than any of the others there. Among the dark scenery, with its black sand and shadowy natural features, lay the [[Towers of Night]]. Her new abode, a more palatial one than her old home, was built atop the tallest mountain of this realm. Access to the Shadowfell was easy from here and she shared the realm with [[Talona]], [[Sseth]], and [[Zehir]]. Her former home became the Foundation of Loss, which formed a passage to Towers of Night.
+
+1. Possessions
+In battle, Shar fought with twin *+5 [[keen]] [[Unholy (weapon quality)|unholy]] [[Wounding (weapon quality)|wounding]] [[short sword]]s*, dual-wielding them with great finesse. She also had her *[[Disk of Night|disks of the night]]*, which were *+5 [[returning]] [[speed]] [[chakram]]s* that she threw with ease.
+
+The first goddess of magic, [[Mystryl]], bore no hatred for her "mother" Shar, but did not trust her either. Shar had long tried to gain control over her. The creation of the Shadow Weave made Shar the eternal enemy of the later goddess of [[magic]], [[Mystra (Midnight)|Mystra]]. This resulted in the brewing of a terrible war between these two powerful deities.
+
+By her very nature, Shar was of course opposed to all the gods of light and fire, namely [[Lathander]], god of the morning (her crushing of creative spirit also put her counter to his emphasis on creativity Shar was in turn opposed by [[Helm]], god of guardians; [[Gargauth]], the ascended [[archdevil]]; and [[Hanali Celanil]] and [[Sehanine Moonbow]] of the [[Seldarine|elven pantheon]]. Shar also saw herself as an enemy of the [[Aebrynis|Cerilia]]n goddess Nesirie, who worked to heal grief, which was anathema to the Lady of Loss. Rumor had it that even some of Shar's [[Proxy|proxies]] sought refuge in Nesirie's realm, the Waves of Grief, further antagonizing the Dark Lady. and Mask would ally with her except that he feared losing what was left of his power to her.
+
+Shar counted as an ally [[Myrkul]], the god of the dead, and after Myrkul's death, she briefly considered an alliance with his successor Kelemvor, but this seemed unlikely given their moral differences. Their alliance was a recent one as of 1370 DR; Meanwhile, she had also been an ally of [[Talos|Kozah]], god of destruction, and [[Moander]], god of rot and decay; both were of similar mind to her. [[Garagos|Targus]], the god of war, was infatuated with Shar for her beauty and grace, believing her to be perfect and foolishly defending her honor against all evidence otherwise, so she could easily persuade him to do as she desired. Even after he became [[Garagos]], he wouldn't let his battle-hungry faithful attack those of Shar, though he wouldn't let them ally either.
+
+Shar enjoyed a working relationship with [[Vhaeraun]]. Vhaeraun was the [[drow]] patron of [[Shadow magic]] and Shar was the owner of the Shadow Weave. They worked together in projects that concerned this magic, like the [[School of the Shadow Weave]], which had followers of both Vhaeraun and Shar among them. When Vhaeraun died, Shar was also one of the prime choices to whom his followers might convert.
+
+Even the elven god of vengeance [[Shevarash]] had grown close to Shar, her with soothing touch giving him some small solace. This worried the other elven deities greatly.
+
+1. Symbol
+Her [[holy symbol]] was a black disc ringed with deep purple.
+| float  = 
+| width  = 
+| styles = 
+
+However, folk who only had to work at night or in the dark, such as miners, would offer prayers to Shar to keep dangers at bay. Even those who'd simply lost something might beg her help finding it.
+
+In the time of ancient [[Netheril]], Shar was among the deities venerated by the lower classes. Among her worshipers were the [[Shadovar]] of [[Thultanthar]], who fled into the Plane of Shadow before [[Karsus's Folly]] and devoted their whole society to her. Their fanaticism and tyranny, and their crimes for the glory of Shar, caused much loss and grief and led to widespread bans on her faith by the late 1400s.
+
+   1. Heresies
+Those who believed in the [[Dark Moon heresy]] believed that Shar and Selûne were two faces of the same goddess.
+
+The [[She-Spider Cult]] of [[Thay]] tried to combine the faiths of Shar and [[Lolth]], but both goddesses ultimately rejected them, leaving them no divine aid.
+
+1. History
+   1. Creation
+According to one of the most ancient myths of the creation of the world and the heavens, after [[Realmspace|the universe]] and its [[crystal sphere]] were created by Lord [[Ao]], there was naught but the primordial essence, the protoplasmic raw stuff of existence. Described as chaos and timeless nothingness, the sphere was filled with no more than dim misty shadows, neither light nor dark, for such things had not yet separated. (All that moved here were the [[Shadevar|shadevari]], the thirteen lords of shadow, whose origin, whether from elsewhere or from the shadow itself, is unknown. and brought order out of the chaos.
+
+This greatly enraged Shar; she renewed her assault on her injured sister and began to blot out all light and warmth in the universe, or the lights of Selûne, gravely weakening her. To protect the early life, Selûne tore out some of her own divine essence, though it nearly killed her, and hurled it at her sister. Selûne's essence tore through Shar, bonding with some of Shar's essence and pulling it loose. This magical energy combined to form the goddess [[Mystryl]], the original goddess of [[magic]]. Although Mystryl was composed of both light and dark magic, she initially sided with Selûne, her first mother, giving her the upper hand. Mystryl balanced the conflict and mediated an uneasy truce.
+
+   1. Tears of a Mother
+Much as Selûne experienced [[Tears of Selûne|heartbreak]], her sister was not spared from the cruelty of fate. In a time before time, tragedy struck the goddess—the death of her very own child. This blow shrouded in mystery became a pivotal moment in Shar's life, anchoring all of her actions to that dreadful day. 
+
+   1. Early History
+Once, Shar schemed to remake the whole world of Toril to suit her desires. She was aided in this by the shadevari, the Lords of Shadow, who themselves preferred darkness to the light they found blinding, and they roamed the Realms turning darkness and light back into the primeval shadow and chaos. They threatened to extinguish life on Toril. But their efforts were thwarted when the god of mages [[Azuth]], consort to Mystra, created an illusory realm of shadows and lured the shadevari in to investigate. Before they realized they'd been fooled, he'd trapped the shadevari in the [[Shadowstar]], a key of shadows forged by [[Gond]] containing a [[crystal sphere]] no larger than a pocket. This he threw outside [[Realmspace]] and into the farthest parts of the universe.
+
+Some time after the early 8 century DR, the goddess [[Sharess|Bast]] started to explore the darker pleasures, and so came to be swayed by Shar. In the teachings of the Sharrans, they were closely entwined, called the Maidens of the Forbidden Fruit. Bast became known as [[Sharess]], a goddess of lust who led the way to inevitable loss and despair. Over her time, her faith declined and her beauty and delight faded. By the mid–14 century DR, Sharess was commonly seen as merely an aspect of Shar and seemed set to be fully absorbed by her.
+
+   1. The Time of Troubles
+During the [[Time of Troubles]] of the [[1358 DR|Year of Shadows, 1358 DR]], magic went awry and the gods were forced to dwell in the mortal world. The avatar of Shar came to the city of [[Waterdeep]] in the guise of her sister Selûne. One evening, she called the faithful of Selûne to her. The next, she descended from the sky and onto the steps of the [[House of the Moon]] temple, greeted the faithful, promised her grace and protection, and encouraged them to proclaim her to be Selûne. Priests and common folk alike did so eagerly. When [[Luna]] (the true avatar of Selûne) and [[Vajra Valmeyjar]] approached, she called them unbelievers and roused the mob against Vajra while Luna confronted her. The false Selûne called her deluded, and used a *[[sink]]* spell to trap her, but Luna escaped with *[[blink]]* and flew. However, her *[[prismatic spray]]* failed and Shar used the *[[Wand of the Four Moons]]* (given to her by the temple priests) to knock Luna out. The temple guards took Luna prisoner, and Shar declared she would drive her mad before killing her.
+
+Now posing as Selûne, Shar became mistress of the temple and enjoyed its hospitality, residing in high priestess [[Naneatha Suaril]]'s own quarters. Meanwhile, her true identity unknown, Luna was also kept as a "special guest"—prisoner— for a dozen days. Shar had her completely under her control, using her stolen identity to confuse Luna and make her doubt herself. Shar broke her spirit and bent her to her will. Forgetting who she really was, Luna was reinvented as a faithful servant of "Selûne" and a member of the [[Swords of the Lady|Lunatics]], a fanatic Selûnite order.
+
+Later, a party was held at [[Castle Waterdeep]] in honor of the supposed avatar of the goddess Selûne. It was attended by Lord [[Piergeiron Paladinson|Piergeiron]], [[Khelben Arunsun]], Tertius Wands, [[Mirt]] and [[Asper]], and [[Fenn Estelmer]] and [[Kyriani Agrivar|Kyriani]], a friend of Luna who came to investigate the avatar. However, a trio of the [[Dark Army of the Night]]—ironically, a cult devoted to Shar—crashed the party and attempted to kidnap the avatar, believing she was Selûne. She freed herself and caught them with a *[[Animate rope|bind]]* spell before they were arrested by the [[City Guard (Waterdeep)|City Guard]]. Afterward, Shar retired to the kitchen to compose herself and be alone, but Kyriani confronted her, declaring she would expose her and save Luna. Shar attacked Kyriani with *[[Melf's minute meteors|minute meteors]]*, *[[lightning bolt]]*, and *[[Magic missile]]s*, while Kyriani fought back with her *[[ring of telekinesis]]*. Lord Piergeiron intervened and, though Kyriani was overcome, she'd revealed the avatar's reckless temper, sowing doubts among the nobility. Piergeiron ordered Kyriani arrested by the City Guard, but later escaped.
+
+One night, Luna's friends [[Timoth Eyesbright]] and [[Onyx the Invincible]] infiltrated the temple and eavesdropped on the false avatar speaking with Naneatha and assuaging her doubts and concerns, before they were surprised by the Lunatics. Vajra and Kyriani came to their rescue, caught Luna thinking she was Shar, and unmasked her, shocked to find Luna.
+
+However, Shar missed the opportunity to also kill Sharess, whom she had been slowly corrupting. Sharess had adopted as her avatar the favored concubine of Syl-Pasha [[Rashid el Djenispool]] in Calimport, and was enjoying a life of debauchery in his harem when Shar came to kill her and completely claim her. But the goddess of love [[Sune]] appeared and purified Sharess with the waters of [[Evergold]], giving her back her beauty and her confidence with which to defy the Dark Dancer.
+
+   1. Shadowstorm
+On [[Eleint 20]] in the , the *Leaves of One Night* was recovered by Shadovar agents. From the empty spaces in its text, they learned a ritual for summoning the Shadowstorm, catastrophic magic that could place Shar over all other deities. On [[Nightal 1]], the priestess [[Elyril Hraven]] completed it and opened a planar rift above the city of [[Ordulin]] in [[Sembia]]. Out of the Plane of Shadow, a piece of that plane called the Adumbral Calyx emerged, obliterating Ordulin. From it came a being known as Volumvax the Divine One—in fact, [[Kesson Rel]], the First Chosen of Mask—at the head of an army of undead [[shadow]]s and [[Eshowdow|shadow giant]]s, who raised the slain as yet more shadows.
+
+   1. Spellplague
+In the , with the support and assistance of Shar, Cyric infiltrated [[Dweomerheart]] and brutally murdered Mystra. This caused the collapse of the Weave, the reshaping of the [[Cosmology|plane]]s, and the cataclysmic event known as the [[Spellplague]]. But Shar, who had planned to seize control of the Weave for herself, found that it collapsed so completely that she lost not only the Weave but her own Shadow Weave, leaving her with neither. but not before he managed to secret a portion of this power to his Chosen, [[Erevis Cale]], using the Black Chalice. This portion was, however, absorbed not only by Erevis but also by [[Rivalen Tanthul]] and [[Drasek Riven]].
+
+   1. Second Sundering
+      1. Attack on Cormyr
+Around the , the Shadovar attempted to conquer the nearby kingdom of [[Cormyr]]. Shar's agents infiltrated even some noble ranks, such as the then-princess [[Raedra Obarskyr]]'s husband [[Lindon Huntcrown]], and her lady-in-waiting, [[Sulue Thundersword]]. The combined efforts of the [[War Wizards]], [[Harpers]], and [[Farideh]] lead to many an agent's capture or demise.
+
+A Shadovar army led by [[Yder Tanthul]] laid siege to [[Arabel]], and succeeded in relieving [[Wheloon]], a prison city that was once cordoned off due to its many Shar worshippers. The same army marched on [[Suzail]], rumored to be accompanied by the fabled [[black dragon]] [[Thauglorimorgorus]]. Murders and explosions rocked the city, enacted by the Shadovar looking to weaken the defenses and ruin morale. With the Shadovar at their doorstep, King [[Irvel Obarskyr]] mounted a charge, in which he perished. The subsequent charge led by Raedra and her allies was highly successful, routing the Shadovar and cementing her popularity as the new Monarch.
+
+      1. Draining of Mythals
+On the cusp of the [[Second Sundering]], in the , Shar acted through her servants in the [[Netherese]] empire of [[Thultanthar]] and its vassal state [[Sembia]]. She sought to usurp the Weave before the [[Tablets of Fate]] could be renewed, an act that would forever seal her as the new Goddess of Magic. She manifested herself before [[Telamont Tanthul]], whose Shadovar agents spread across the land, hunting [[Chosen]] of all other gods, and draining locations where the Weave held strong. 
+
+Meanwhile, the Shadovar assisted by mercenaries hired with Sembian coin were laying siege to [[Myth Drannor]]. The elves therein were powerful and, assisted by their *mythal*, their magical prowess was fearsome as well. But the deluge of mercenaries and Shadovar arcana slowly but surely wore them thin. Their defensive line was pushed back with each passing day. Another skilled agent of Telamont, [[Helgore Ulitarathulm]], infiltrated the crypts below the city. He destroyed several [[baelnorn]], draining the tombs of magic before being slain by the [[Srinshee]]. The concerted efforts of the Chosen of Mystra and elves of Myth Drannor inflicted significant casualties onto the mercenaries and Shadovar, even if it was at the cost of the city.
+
+Telamont brought the floating city of Thultanthar to Myth Drannor and, after a failed attempt on his life by a Thultanthan rebel, rallied several arcanists to collectively drain the *mythal* of its power. Soon after, Larloch crippled their minds, and set to work to draining the *mythal* himself. His attempt was foiled when Elminster accepted that, in order to preserve the Realm, this last remaining *mythal* had to be sacrificed. As the elves escaped via *[[portal]]s*, the floating city was dragged off course by Elminster and brought to crash upon the ruins of once-mighty Myth Drannor.
+In the late 1400s DR, Shar crafted a plan to shape a daughter of Selûnites to become her next Chosen. A begrudging Mother Superior [[Viconia DeVir]] and the goddess' other servants were commanded to abduct the [[half-elf]] girl Jenevelle from her parents [[Emmeline Hallowleaf|Emmeline]] and [[Arnell Hallowleaf]], both devoted servants of Selûne. As part of Shar's plot, Arnell and Emmeline were imprisoned within the Chamber of Loss in the [[Cloister of Sombre Embrace]] in [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]], where an avatar of the goddess herself would appear. Meanwhile, the girl now named [[Shadowheart]] was raised in the cloister as a Sharran, and her memories were stripped of her. In the , the cleric Shadowheart was sent on a perilous mission for Viconia, along with four other agents of the cloister. They were bidden to steal the *[[Astral Prism]]* and return the artifact to the House of Grief. During her adventures as part of the [[Absolute crisis]], Shadowheart was led to the [[Gauntlet of Shar]] by her goddess, in order for her to pass its trials and become the first member of a new order of [[Dark Justiciars]].

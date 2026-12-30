@@ -1,0 +1,17 @@
+---
+title: "Keefe"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Keefe"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Keefe
+
+- Keefe** was a priest of [[Kelemvor]] in [[Phlan]] during the [[Tyranny of Dragons]].
+
+1. History
+Keefe was a young priest of Kelemvor who with his fellows guarded the [[Valhingen Graveyard]] in the city. Secretly, he was also an agent of the [[Lords' Alliance]].
+
+He came to believe that one of the dead, [[Xandria Welltran]], was in truth a *[[polymorph]]ed* [[Green dragon]] and hired some adventurers to help him unveil the mystery. The result was that Xandria was indeed a dead dragon and someone had tried to resurrect her as a [[dracolich]].

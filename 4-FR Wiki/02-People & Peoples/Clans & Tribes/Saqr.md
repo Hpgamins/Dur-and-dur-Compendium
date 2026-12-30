@@ -1,0 +1,15 @@
+---
+title: "Saqr"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Saqr"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Saqr
+
+The **Saqr** was a small tribe of [[genasi]] who lived on an island in the [[Poison Sea]] of [[Relmaur]], [[Laerakond]].
+
+1. History
+The Saqr established their home on a crystal island in the center of the Poison Sea, near a crystal they believed was the heart of a dead [[Deity|god]], in hopes of using the dormant power of this item to elevate one of them to godhood. Something went wrong, however, and the energies from the crystal killed most of the Saqr and transformed the few survivors into aberrant crystal [[3-Mechanics/CLI/bestiary/undead/undead]].

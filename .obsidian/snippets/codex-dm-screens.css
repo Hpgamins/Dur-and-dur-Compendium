@@ -1,0 +1,8 @@
+/* The DM’s Codex rule reference: scoped to the four screen notes. */
+.markdown-preview-view.codex-dm-screen { --file-line-width: 1200px; }
+.markdown-preview-view.codex-side-screen { --file-line-width: 620px; }
+:is(.codex-dm-screen, .codex-side-screen) :is(.inline-title, .metadata-container) { display: none !important; }
+:is(.codex-dm-screen, .codex-side-screen) h1 { font-size: 1.65em; margin: 0 0 12px; line-height: 1.25; }
+:is(.codex-dm-screen, .codex-side-screen) .markdown-preview-sizer { padding-bottom: 36px; }
+
+.workspace-leaf-content[data-type="markdown"] .markdown-preview-view:is(.codex-dm-screen, .codex-side-screen) .metadata-container { display: none !important; }

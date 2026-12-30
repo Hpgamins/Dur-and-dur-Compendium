@@ -1,0 +1,23 @@
+---
+title: "Belleethe Kheldorna"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Belleethe_Kheldorna"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Belleethe Kheldorna
+
+- Belleethe Kheldorna** was the [[Yartar|Waterbaron]] of the city of [[Yartar]].
+
+1. Activities
+With justice and fairness, Belleethe oversaw the trade within her city. She also enforced the law of the land, dedicating herself to the protection of the worshipers of [[Tymora]] along with routing foreign agents from the city. These agents hailed from such groups as the [[Kraken Society]], the [[Zhentarim]], the [[Cult of the Dragon]], and those from [[Thay]]. 
+
+1. Personality
+With a stern personality and a quick mind, Belleethe was an astute judge of character. She even impressed the local [[Uthgardt]] [[barbarian]] tribes so much that they began to take a second look at civilization.
+
+1. History
+Belleethe was trained and schooled in [[Neverwinter]], even learning a little from [[Piergeiron Paladinson|Piergeiron]] of [[Waterdeep]].
+
+She was put forth as a candidate for the position of Waterbaron by the [[Lords' Alliance]], after the death of the [[Alahar Khaumfros|previous Waterbaron]].

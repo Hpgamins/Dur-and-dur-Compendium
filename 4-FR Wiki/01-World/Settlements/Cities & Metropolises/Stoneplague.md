@@ -1,0 +1,22 @@
+---
+title: "Stoneplague"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Stoneplague"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Stoneplague
+
+The **Stoneplague** was a disease that began afflicting [[Dwarf|dwarves]] in the [[East Rift]] region of [[Faerûn]] in the . 
+
+1. History
+At first, it was feared the disease was spread person-to-person. However, the plague was actually spread by handling cursed [[gold]]. The [[duergar]] of [[Drik Hargunen]] used powerful earth magic to inscribe a rune inside a giant [[geode]] near their city. The rune was connected to [[Moradin's Vein]], [[Moradin]]'s tangible link to [[Toril]]. The intent was to poison Moradin himself and cause the death of the god.
+
+Several unscrupulous dwarves stole a powerful rune from Drik Hargunen that would teleport the user to the River of Gold and mined cursed gold from the river. The tainted gold found its way into the economy of the East Rift region and soon many dwarves were infected. Dwarven clerics were powerless to stop the spread of the plague and the [[cleric]]s of the [[Temple of the Lady of Mercy]] in [[Hammergate]] may have even spread the plague further through their practice of accepting offerings of gold in their ritual cleansing pool. 
+
+The plague was ended when the dwarven ally [[Torrin Ironstar]] used a duergar rune to teleport to Drik Hargunen. With the help of a small group of elite dwarven troops, Torrin was able to destroy the rune magic, but at the cost of his life.
+
+1. Symptoms
+Dwarves infected by the Stoneplague developed hard, crusty skin that resembled dried mud or clay and the victim's eyes often calcified causing blindness. Victims often had the smell of wet clay about them. The disease had a 100% mortality rate.

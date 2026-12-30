@@ -1,0 +1,18 @@
+---
+title: "Whip of constricting"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Whip_of_constricting"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Whip of constricting
+
+A ***whip of constricting*** was a +2 magical [[whip]] that had the ability to entangle and constrict any creatures it struck. 
+
+1. Powers
+Whenever a blow was landed with this whip, they could forego its use and entangle their opponent, hampering their movement, actions and spellcasting abilities. Any entangled person or creature could attempt to break free. Also, once per day, the wielder of a *whip of constricting* could command the whip to constrict any person that had been entangled, damaging them as they struggled with the whip. 
+
+1. Creation
+These whips were created with the use of the *[[Animate rope]]* and *[[Bigby's crushing hand]]* spells.

@@ -1,0 +1,20 @@
+---
+title: "Vithal"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Vithal"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Vithal
+
+- Vithal** was a mage, who had been magically imprisoned in the Underdark.
+
+1. Description
+Vithal set out to the Underdark, searching for valuable magic. He noted that spells in a specific spot, may breach the walls between dimensions and reveal a hidden trove. Whilst on his mission, his spellbook was taken. Vithal noted that [[Deep gnome|svirfneblin]] onlookers may have taken it.
+
+The mage believed that he was forever going to be trapped under the surface. He was unsure why he was trapped, but suggested that this was due to his lack of custom in such an unfamiliar area.
+
+1. Rumors
+A duergar named [[Uder Mordin]] had heard that a surface-dwelling mage had became imprisoned north of their trading camp. It was rumored that he was freed by [[Abdel Adrian|Gorion's Ward]], and was very thankful. After this, he sent the ward and his party on a quest to find his spellbook from a local svirfneblin village. The mage then set off to defeat three guardians (greater elementals), which he had to lure from their plane of existence and kill. Vithal managed to make it to the "other side" of the portal gates, to the [[Elemental Plane of Earth|Plane of Earth]], [[Elemental Plane of Fire|Fire]] and [[Elemental Plane of Air|Air]]. He retrieved a powerful enchanted helmet, spells and a magical rod.

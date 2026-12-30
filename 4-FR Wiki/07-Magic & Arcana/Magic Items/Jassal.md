@@ -1,0 +1,21 @@
+---
+title: "Jassal"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Jassal"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Jassal
+
+- Jassal** was an expensive [[perfume]] with peculiar properties found in the [[Forgotten Realms|Realms]].
+
+1. Description
+Jassal appeared as a translucent blue-green alcohol. It exuded the smell of ripe [[Cherry|cherries]], and when applied briefly chilled the skin (from alcohol evaporation) before turning clear and imparting a subtle, wafting cherry scent to the wearer for about six hours.
+
+1. Usages
+In addition to its use as a pleasant perfume, jassal found an appreciation with the [[church of Loviatar]], who came to use it in many rituals. They discovered that if someone was drenched in jassal and then lashed with a [[whip]], it would create an intense burning sensation across the body and heal all minor wounds, scratches, and bruises on their person. It would also produce a loud cracking sound on impact, and exuded a strong burst of cherry scent even if the perfume had already faded to almost nothing.
+
+1. Preparation
+The recipe for jassal was believed to involve alcohol, cherries, and more secret ingredients, but it actually consisted of alcohol and the distilled roots of [[thistle]]s, [[nettle]]s, and three flowering weeds.

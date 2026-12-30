@@ -1,0 +1,17 @@
+---
+title: "Robillard"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Robillard"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Robillard
+
+- Robillard** was a [[wizard]] of the [[Sword Coast]] in the mid-to-late 14 century [[Marking the years|DR]]. He was a close ally of Captain [[Deudermont]] who served as the second-in-command on Deudermont's vessel, the *[[Sea Sprite]]*. He was a former member of the [[Arcane Brotherhood]].
+
+1. History
+He aided Deudermont after an assassination attempt in the , an act that helped save the life of [[Wulfgar]], the accused killer. Had Deudermont not woken, Wulfgar would have been falsely executed for the alleged assassination attempt, a crime that Deudermont confirmed he did not commit.
+
+In the , Robillard single-handedly defeated [[Arklem Greeth]], a [[lich]] and the former Archmage Arcane of the Arcane Brotherhood. This battle, however, pulled the wizard from his captain's side, allowing High Captain [[Kensidan]] of [[Luskan]] to bait and kill Captain Deudermont.

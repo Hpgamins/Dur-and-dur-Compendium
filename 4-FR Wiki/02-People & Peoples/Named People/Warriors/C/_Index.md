@@ -1,0 +1,86 @@
+﻿---
+obsidianUIMode: preview
+cssclasses:
+  - ttrpg-index
+  - fr-atlas-index
+atlas_section: true
+---
+
+# Warriors: C
+
+Back to [[Warriors|Warriors]]
+
+## Notes
+
+**69 entries**
+
+- [[Cailan]]
+- [[Cairos]]
+- [[Caladorn]]
+- [[Calcitro Burrow]]
+- [[Calihye]]
+- [[Call weaponry]]
+- [[Callatl]]
+- [[Calliope]]
+- [[Camelon]]
+- [[Candril]]
+- [[Carliela Benstyl]]
+- [[Carlig (Shadovar)]]
+- [[Carmen]]
+- [[Carreigh Macumail]]
+- [[Caulgrith Narueto]]
+- [[Celadaine]]
+- [[Cellayne]]
+- [[Cephas]]
+- [[Cerelias]]
+- [[Cerenna True-edge]]
+- [[Chad (trapper)]]
+- [[Chaks]]
+- [[Chalak]]
+- [[Chalco]]
+- [[Chalthos Immer]]
+- [[Chanelle Hallwinter]]
+- [[Changchub Zangpo]]
+- [[Chanteclaire]]
+- [[Chaotic evil]]
+- [[Chard]]
+- [[Charvon]]
+- [[Chergon Holvik]]
+- [[Cherissa Mintareil]]
+- [[Cheron]]
+- [[Chhe Phou]]
+- [[Chock]]
+- [[Chost]]
+- [[Chou Ling]]
+- [[Chou Yueng]]
+- [[Christine Dragonsbane]]
+- [[Chuhotl]]
+- [[Chuqali Shilai]]
+- [[Clack (goblin)]]
+- [[Clion]]
+- [[Clover (Flaming Fist)]]
+- [[Clymnas]]
+- [[Cohrvale]]
+- [[Conbert]]
+- [[Coneth]]
+- [[Connerad Brawnanvil]]
+- [[Constancia Crownsilver]]
+- [[Coral Princess]]
+- [[Coram the Warrior]]
+- [[Coran]]
+- [[Coril]]
+- [[Corinye]]
+- [[Cork (Daggerford)]]
+- [[Cork Renford]]
+- [[Corlos]]
+- [[Cree]]
+- [[Creed (human)]]
+- [[Crimmon]]
+- [[Crosse]]
+- [[Crughth]]
+- [[Cruven Gantara]]
+- [[Crymara al Rundeen]]
+- [[Cullen Salgoud]]
+- [[Cutter (adventurer)]]
+- [[Cyrag Hammerbone]]
+

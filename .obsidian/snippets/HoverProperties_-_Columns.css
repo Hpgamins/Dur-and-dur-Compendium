@@ -1,0 +1,19 @@
+/* Keep property values readable in a note pane with the sidebar open. */
+.metadata-container {
+  --metadata-label-width: clamp(6rem, 24%, 9rem);
+}
+
+.metadata-container .metadata-content {
+  column-count: auto;
+  display: block;
+}
+
+.metadata-container .metadata-property-key,
+.metadata-container .metadata-property-value,
+.metadata-container .multi-select-pill {
+  min-width: 0;
+}
+
+.metadata-container .multi-select-pill-content {
+  overflow-wrap: anywhere;
+}

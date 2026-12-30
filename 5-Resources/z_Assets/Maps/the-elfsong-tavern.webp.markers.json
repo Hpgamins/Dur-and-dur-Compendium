@@ -1,0 +1,33 @@
+{
+  "size": {
+    "w": 1080,
+    "h": 960
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    "5-Resources/z_Assets/Maps/the-elfsong-tavern.webp"
+  ],
+  "overlays": [],
+  "activeBase": "5-Resources/z_Assets/Maps/the-elfsong-tavern.webp",
+  "measurement": {
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {},
+  "textLayers": []
+}

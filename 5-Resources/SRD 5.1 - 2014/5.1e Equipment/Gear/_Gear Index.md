@@ -1,0 +1,84 @@
+# Gear - SRD 5.1 (2014)
+
+- [Abacus](Abacus.md)
+- [Acid (vial)](Acid%20%28vial%29.md)
+- [Alchemist's fire (flask)](Alchemist's%20fire%20%28flask%29.md)
+- [Amulet](Amulet.md)
+- [Antitoxin (vial)](Antitoxin%20%28vial%29.md)
+- [Arrows (20)](Arrows%20%2820%29.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Ball bearings (bag of 1,000)|Ball bearings (bag of 1,000)]]
+- [Bedroll](Bedroll.md)
+- [Bell](Bell.md)
+- [Blanket](Blanket.md)
+- [Block and tackle](Block%20and%20tackle.md)
+- [Blowgun needles (50)](Blowgun%20needles%20%2850%29.md)
+- [Book](Book.md)
+- [Caltrops (bag of 20)](Caltrops%20%28bag%20of%2020%29.md)
+- [Candle](Candle.md)
+- [Chain (10 feet)](Chain%20%2810%20feet%29.md)
+- [Chalk (1 piece)](Chalk%20%281%20piece%29.md)
+- [Climber's kit](Climber's%20kit.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Clothes, common|Clothes, common]]
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Clothes, costume|Clothes, costume]]
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Clothes, fine|Clothes, fine]]
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Clothes, traveler's|Clothes, traveler's]]
+- [Component pouch](Component%20pouch.md)
+- [Crossbow bolts (20)](Crossbow%20bolts%20%2820%29.md)
+- [Crowbar](Crowbar.md)
+- [Crystal](Crystal.md)
+- [Emblem](Emblem.md)
+- [Fishing tackle](Fishing%20tackle.md)
+- [Grappling hook](Grappling%20hook.md)
+- [Hammer](Hammer.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Hammer, sledge|Hammer, sledge]]
+- [Healer's kit](Healer's%20kit.md)
+- [Holy water (flask)](Holy%20water%20%28flask%29.md)
+- [Hourglass](Hourglass.md)
+- [Hunting trap](Hunting%20trap.md)
+- [Ink (1 ounce bottle)](Ink%20%281%20ounce%20bottle%29.md)
+- [Ink pen](Ink%20pen.md)
+- [Ladder (10-foot)](Ladder%20%2810-foot%29.md)
+- [Lamp](Lamp.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Lantern, bullseye|Lantern, bullseye]]
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Lantern, hooded|Lantern, hooded]]
+- [Lock](Lock.md)
+- [Magnifying glass](Magnifying%20glass.md)
+- [Manacles](Manacles.md)
+- [Mess kit](Mess%20kit.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Mirror, steel|Mirror, steel]]
+- [Oil (flask)](Oil%20%28flask%29.md)
+- [Orb](Orb.md)
+- [Paper (one sheet)](Paper%20%28one%20sheet%29.md)
+- [Parchment (one sheet)](Parchment%20%28one%20sheet%29.md)
+- [Perfume (vial)](Perfume%20%28vial%29.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Pick, miner's|Pick, miner's]]
+- [Piton](Piton.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Poison, basic (vial)|Poison, basic (vial)]]
+- [Pole (10-foot)](Pole%20%2810-foot%29.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Ram, portable|Ram, portable]]
+- [Rations (1 day)](Rations%20%281%20day%29.md)
+- [Reliquary](Reliquary.md)
+- [Robes](Robes.md)
+- [Rod](Rod.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Rope, hempen (50 feet)|Rope, hempen (50 feet)]]
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Rope, silk (50 feet)|Rope, silk (50 feet)]]
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Scale, merchant's|Scale, merchant's]]
+- [Sealing wax](Sealing%20wax.md)
+- [Shovel](Shovel.md)
+- [Signal whistle](Signal%20whistle.md)
+- [Signet ring](Signet%20ring.md)
+- [Sling bullets (20)](Sling%20bullets%20%2820%29.md)
+- [Soap](Soap.md)
+- [Spellbook](Spellbook.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Spikes, iron (10)|Spikes, iron (10)]]
+- [Sprig of mistletoe](Sprig%20of%20mistletoe.md)
+- [Spyglass](Spyglass.md)
+- [Staff](Staff.md)
+- [[SRD 5.1 - 2014/5.1e Equipment/Gear/Tent, two-person|Tent, two-person]]
+- [Tinderbox](Tinderbox.md)
+- [Torch](Torch.md)
+- [Totem](Totem.md)
+- [Wand](Wand.md)
+- [Whetstone](Whetstone.md)
+- [Wooden staff](Wooden%20staff.md)
+- [Yew wand](Yew%20wand.md)

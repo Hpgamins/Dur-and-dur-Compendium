@@ -1,0 +1,47 @@
+---
+title: "Myrinjar"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Myrinjar"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Myrinjar
+
+> [!infobox|right]+
+> # Myrinjar
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Small city |
+> | **Region** | [[Adaerglast]], [[Border Kingdoms]] |
+> | **Government** | Tyranny |
+> | **Ruler** | [[Iraun]] and [[Srivven]] |
+> | **Demonym** | Myrin |
+> | **Imports** | Cork |
+> | **Exports** | Glassware, wine and sherries, fruits, vegetables, poultry, sausages |
+> | **Also known as** | The Watched City |
+
+- Myrinjar**, also known as The Watched City, was a small city located in the heart of [[Adaerglast]]. It was the Capital and main seat of power of the small [[Border Kingdoms|Border Kingdom]]. Myrinjar was situated atop fine sand deposits, which required the Lord High Mages to use "forcebinding" spells to prevent cellar and whole buildings from collapsing due to shifting sands.
+
+1. Government
+Myrinjar, and the rest of Adaerglast, was ruled by the Lord High Mages [[Iraun]] and [[Srivven]], who were known as "the Two". They ruled from a keep located in the center of the city, called the Seat of Might, which locals called "The Castle of Dark Dreams". The keep was rumored to be full of seized spell books and enchanted items.
+
+Wizards and magical items were forbidden in Myrinjar. Even substances used in the casting of spells or spell [[ink]]s were prohibited. As a result, parchment and ink was hard to find in the city, and many citizens were illiterate.
+
+1. Trade
+Myrinjar was a very prosperous city. It had three large open markets: 
+
+- Manymelons was located in the north-east of the city and sold fruits and vegetables.
+- Sharngult was located in the south-east of the city and sold livestock and related goods such as candles and glue.
+- Eldynklarn was located in the south-west and was the largest of the open-markets, selling a wide variety of products and produce.
+
+The city was famous for its fine glassware and bottles. The location of Myrinjar had led to a thriving glass-blowing industry. The tall, slender wine bottles and drinking jars were used all over [[Faerûn]]. The Seal of Adaerglast was usually stamped onto all glassware made in Myrinjar.
+
+The local bottling industry supported a thriving cork and wax industry, both used in the sealing of bottles. Wax was made locally while cork was imported from the [[Tashalar]]. Two families, also known as the "Wax Houses", the Olamandar and Joloradim, were the largest producers of wax. The largest importer of cork was the firm Wheels of Teldarusk, owned by retired ship captain Mrith Teldarusk.
+
+There were many inns and rooming houses, which were located either immediately inside the city gates, or in the central district Keepshadow. Keepshadow was one of the few areas of Myrinjar which outsiders were permitted to roam freely.
+
+1. Defenses
+The city lacked fortification but instead was surrounded by hundreds of granaries, which formed a make-shift wall that surrounded the whole city. Four gates allowed access to the city. The north and south gates were along the main overland road that passed through Myrinjar and the west and east gates were used primarily by locals and farmers. Order and defense was maintained by the Mailed Hands of the Lords, called "the Hands" by locals. The Seat of Might was guarded by several [[Helmed horror|helmed horrors]].

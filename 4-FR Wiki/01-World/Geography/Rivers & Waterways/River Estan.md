@@ -1,0 +1,26 @@
+---
+title: "River Estan"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/River_Estan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# River Estan
+
+> [!infobox|right]+
+> # River Estan
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | River |
+> | **Region** | [[Semphar]], the [[Hordelands]] |
+
+The **River Estan** was a small waterway found [[Semphar]] in [[east Faerûn]] and the [[Hordelands]].
+
+1. Geography
+The River Estan originated deep within the northeast and eastern areas of the [[Shalhoond]] and the northern fringes of [[Teyla Shan]]. Many unnamed tributaries joined within the forest to form the main body of the river. The River Estan flowed southwest out of the forest to empty into [[Gbor Nor]]. The city of [[Estanil]] lay on its southern bank where it met Gbor Nor.
+
+1. Notable Locations
+- Estanil

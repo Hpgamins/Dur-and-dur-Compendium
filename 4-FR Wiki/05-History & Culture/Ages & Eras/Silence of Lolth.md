@@ -1,0 +1,21 @@
+---
+title: "Silence of Lolth"
+category: Planes
+source_url: "https://forgottenrealms.fandom.com/wiki/Silence_of_Lolth"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - planes
+---
+# Silence of Lolth
+
+The **Silence of Lolth** (also know as the **Wrath of Lolth**) was a period between 28 [[Calendar of Harptos|Eleasias]] [[1372 DR]] and 28 [[Calendar of Harptos|Ches]] [[1373 DR]] when [[Lolth]] stopped granting [[Magic|divine]] spells, would not respond to communions of any type, and stopped all physical planar travel to the [[Demonweb Pits]] in the [[Abyss]].
+
+1. Description
+In [[1372 DR]], the priestesses of Menzoberranzan discovered that the Spider Queen was no longer answering their calls. Some weeks after the Silence of Lolth began, [[Matron mother]] [[Triel Baenre]] of [[Menzoberranzan]] tasked a group led by [[Quenthel Baenre]] to actively go out and discover why the goddess was not answering their calls and whether others in different cities were suffering the same fate or whether it was just Menzoberranzan that was affected.
+
+The expedition found that all followers of Lolth were affected and that Lolth was alive but locked away in her domain. The souls of Lolth's worshipers were unable to meet her and waited for months aimlessly in the [[Astral Plane]].
+
+The expedition eventually discovered the full truth: Lolth had removed the Demonweb Pits to its own [[Cosmology|planar space]] and was seeking a *[[Chosen of Lolth|Yor'thae]]* (Chosen of Lolth) to complete her transformation. She called three priestesses to her -- Quenthel Baenre, [[Danifae Yauntyrr]], and [[Halisstra Melarn]] -- and had them compete against one another to reach her. She eventually selected Danifae Yauntyrr to be the *Yor'thae* and new face and voice (literally -- Danifae was consumed by the eighth spider avatar of Lolth and her torso became its torso) of Lolth.
+
+(Note: The literal Silence of Lolth actually ended prior to Danifae being selected as the *Yor'thae*, since priestesses felt their goddess returning and were able to cast spells at least a day or more before Danifae reached Lolth. Their influence also led to the destruction of [[Ched Nasad]] due to the [[stonefire]] of [[Clan Xornbane]], and prompted the [[Siege of Menzoberranzan]] by the [[duergar]] forces of [[Gracklstugh]] and the [[Scoured Legion]] of [[Kaanyr Vhok]].

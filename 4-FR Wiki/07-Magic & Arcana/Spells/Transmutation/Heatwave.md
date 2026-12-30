@@ -1,0 +1,22 @@
+---
+title: "Heatwave"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Heatwave"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Heatwave
+
+- Heatwave*** was a [[Flame (province)|flame]] spell that combined the schools of [[Transmutation|alteration]] and [[evocation]]. It was used by members of the [[Brotherhood of the True Flame]] in [[Zakhara]].
+
+1. Effects
+- Heatwave* created an intense blast of heat that radiated outward from the caster for 20 feet (6 m). Anything caught in the area of effect suffered painful burns until they were able to move away from the heat. The caster was immune to this heat.
+
+Additionally, the heat warped the air within the area of effect, granting everything caught within the area, including the caster, the effects of a *[[cloak of displacement]]*. This effect could be negated by those using a *[[True seeing]]* spell.
+
+A *heatwave* could melt ice or snow, or evaporate water, at a rate of 10 cubic feet per minute. This included ice or water created by other spells such as *[[wall of ice]]*. Casting *heatwave* before a *wall of ice* spell was cast halved the production of the *wall of ice*. If *heatwave* and *[[Ice storm]]* were cast they would cancel each other out.
+
+1. Components
+In addition to verbal and somatic components, *heatwave* required a small folding fan and a drop of mercury to cast. The mercury was consumed during the casting, but the folding fan was reusable.

@@ -1,3 +1,0 @@
-Middlesteel is the home city of the [[Dwarves]] found within the region of [[Khazad-dûm]], this is also where the Emperor [[Náin]] sits and leads his Empire, however the majority of Middlesteel as it is known upon ground is used by the [[Loyalist|Loyalists]] and other members of the [[Administration]], along with those taken by the [[Blackships]] for training within Middlesteel. The True seat of power in the [[Khazad Imperium]] sits under the city, deep within the ground, where the true home of the dwarves is, a place that no one other the dwarves has seen, and there is no public record of what Middlesteel's heart truly looks like. 
-
-#Keenan #History #Location #Dwarf 

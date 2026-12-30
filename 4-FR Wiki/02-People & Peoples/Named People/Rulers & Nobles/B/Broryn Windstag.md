@@ -1,0 +1,29 @@
+---
+title: "Broryn Windstag"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Broryn_Windstag"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Broryn Windstag
+
+- Broryn Windstag** was a noble in [[Cormyr]] and a heir of the [[Windstag]] noble house during the late 15 century [[Marking the years|DR]].
+
+1. Description
+Windstag was big and florid.
+
+Lord Windstag had a constant crony, the young [[Delasko Sornstern]].
+
+Broryn Windstag was a heir of House [[Windstag]]. They were later repelled by the arrival of the city watch of [[Suzail]],
+
+After the meeting, they fled towards Marlin Stormserpent's residence at [[High Oronel|Stormserpent Towers]], who involved them at that time in his intrigues involving *[[Blueflame ghost|blueflame item]]s*.
+
+Later, the young lords Dawntard, Sornstern and Windstag carried out a frantic search for the axe; so energetic and haphazard their search was, that they themselves expressly did not understand the intensity of their own actions. Among other actions during their search, they'd offered large amounts of coin in a number of taverns frequented by the nobility, including [[the Rose and Dragon]], [[the Servant Exalted]], and [[the Hrelto]]. They were unknowingly controlled by the [[vampire]] [[archmage]] [[Manshoon]], who had them target Lord [[Barandror Murandrake]]'s residence, where they finally found the axe.  Though they were pursued by the War Wizard [[Glathra Barcantle]] and Swordcaptain [[Dralkin]] along the way, and nearly ran out of breath, a spell whisked them away, teleporting them nearly all the way to Stormserpent Towers. After delivering the axe to Marlin Stormserpent, his companions fainted; Windstag delivered the axe with little explanation.
+
+However, the axe brought forth [[Mirt]], one of the [[Lords of Waterdeep]] of the previous century, rather than one of the ghosts they sought after. Marlin and Windstag fought him, having decided they could at least seize as many of his properties as possible, even if he could not be commanded. He defeated them soundly, and injured Windstag greatly.
+
+Broryn Windstag was not at the [[Council of the Dragon]]; he heard of the calamitous consequences at Court later, at his home in [[Staghaven House]], where he was hosting [[Irlin Stonestable]]. [[Mellast Ormblade]] and [[Sacrast Handragon]] arrived later, confirming what his servant, Aereld, first told him. While mooted there, they were subsequently joined by [[Traevyn Illance]], [[Osbur]], and Marlin Stormserpent; Traevyn recruited them into his faction. After the moot, Lord Delasko Sornstern had a brief talk with Broryn Windstag about his father [[Haedro Sornstern]]'s learnings about [[Blueflame ghost|blueflame item]]s and [[Imprisoners|the Imprisoners]], back at the [[Sornstern Family Gardens]]. Unknown to them, they were being spied on by the [[Highknights|highknight]] Sir [[Talonar Winter]].
+
+Broryn Windstag was found dead later at Staghaven House alongside all its inhabitants, his body cursed so that anyone who tried to pry information out of it was struck down with insanity.

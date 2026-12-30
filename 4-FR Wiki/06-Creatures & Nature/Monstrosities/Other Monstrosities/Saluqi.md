@@ -1,0 +1,34 @@
+﻿---
+title: "Saluqi"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Saluqi"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Saluqi
+
+- Saluqi greyhounds**, also spelled **saluki**, were unique canines found within the desert of [[Anauroch]] and the [[Haunted Lands]]. They were domesticated by both the [[Bedine]] people and the [[Janni|jann]] of Amir [[Heidar Qan]], used as hunting dogs by both groups.
+
+1. Description
+Saluqi had black hides that covered their sleek bodies. Grey marks could be found on their fur. Their heads were long and thin, making them more streamlined when sprinting.
+
+1. Combat
+Saluqi preferred to hunt and fight in packs during the night, where they could use their [[Darkvision|infravision]] and quick attack speed to their advantage.
+
+They attacked as one, swarming prey when they were able.
+
+1. Ecology
+   1. Relationships
+Skilled huntsmen usually carefully bred and cared for a saluqi from birth. They could be trained to respond to a decent range of calls.
+
+Because of their dark coats, saluqi did not perform well if they spent too much time under the fierce rays of the sun. During the day, they were kept in shaded areas until they were needed.
+
+Whether they were capturing small game or flushing larger animals out into the open, saluqi excelled at hunting. Because there were so few of them found in the Haunted Lands, the impact the saluqi had on local ecosystems was minimal. Wild packs of saluqi existed, but they were extremely rare since the jann neutered any stray saluqi they came across.
+
+1. Jungle Hounds
+These canines, bred by the [[jungle giant]]s of [[Kadar]] and [[Nog]], were similar to regular saluqi, but were better equipped to hunt via smell than sight. It was said they could track prey by following a week-old trail.
+
+These hounds were smaller than saluqi, and their dark fur was complimented with orange and yellow patches.
+

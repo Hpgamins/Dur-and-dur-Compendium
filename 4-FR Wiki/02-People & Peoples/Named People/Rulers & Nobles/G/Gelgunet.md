@@ -1,0 +1,15 @@
+---
+title: "Gelgunet"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Gelgunet"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Gelgunet
+
+- Gelgunet** was an active agent of the [[Church of Tiamat|Cult of Tiamat]], operating in the town of [[Starmantle]] on the [[Dragon Coast]] in the mid-to-late 14 century [[Marking the years|DR]].
+
+1. Activities
+At the time, Gelgunet was one of the most active and busy agents of the cult. During the imminent expansion of the cult into [[Westgate]] and infiltration of the [[Cult of the Dragon]] in [[Sembia]], [[Elminster|Elminster Aumar]] warned his fellow [[Harpers]] of the threat and recommended the agents of Those Who Harp to keep an eye on Gelgunet.

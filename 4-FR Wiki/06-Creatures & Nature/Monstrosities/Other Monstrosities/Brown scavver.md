@@ -1,0 +1,29 @@
+﻿---
+title: "Brown scavver"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Brown_scavver"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Brown scavver
+
+- Brown scavvers** were a large but timid species of [[scavver]].
+
+1. Description
+Brown scavvers had the same form as other scavvers: a one-eyed, fish-like creature with a large mouth. Brown scavvers could be distinguished from other species by their size, being around  long, and their coloring, which ranged from sun-dappled gold to a dark, rusty umber.
+
+1. Behavior
+Brown scavvers were dumb creatures with no interest in fighting. If challenged, even over food, they left the area (but would return later).
+
+1. Abilities
+Brown scavvers were considered more dangerous than gray scavvers for two reason: brown scavvers were big enough to swallow most normal humanoids whole, and their gullets were full of poison, which they were known to be able to belch out in a cloud when attacked.
+
+1. Ecology
+Brown scavvers, like other scavvers, were native to [[wildspace]] and the [[phlogiston]]. They were purely scavengers, known to trail after asteroids, larger creatures, and ships in search of food.
+
+The flesh of brown scavvers was laced with their gullet poison; as a result, other creatures in wildspace did not feed upon brown scavvers. Gray scavvers were known to eat it if offered it, but would die from the poison.
+
+However, at least one company of [[Shou]] [[dragonship]]s claimed that brown scavver flesh was palatable if prepared properly and one of the captains claimed to have served it to the Emperor himself (cynics, however, said that the Emperor was attended by priests with *[[detect poison|detect]]*, *[[Delay poison|slow]]*, and *remove poison* on hand, and the captain had been sent back out to space as a punishment).
+

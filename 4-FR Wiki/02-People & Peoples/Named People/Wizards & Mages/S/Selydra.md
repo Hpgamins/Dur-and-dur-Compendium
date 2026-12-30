@@ -1,0 +1,21 @@
+---
+title: "Selydra"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Selydra"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Selydra
+
+- Selydra**, or the **Pale Sybil**, was an [[3-Mechanics/CLI/bestiary/undead/undead]] wizard living in [[Lorosfyr]] in the 1370s [[Marking the years|DR]]. She was a kind of [[vampire]] that consumed souls and magic.
+
+1. History
+Selydra went to Lorosfyr in the hopes of learning the secrets of [[Imaskari]] magecraft.
+
+In [[1374 DR]], [[Araevin Teshurr]]'s party ventured into her realm in search of a shard of the *[[Gatekeeper's Crystal]]*.
+
+Selydra explained to Araevin that indeed she had the shard but she needed it to defeat the Maddening Dark. She proposed to exchange it for a [[Tomb tapper|thaluud]] scepter hidden in a vault under [[Anauroch]].
+
+Soon, however, a battle broke out between Selydra and her minions and Araevin's party, but at last the elves prevailed and Araevin recovered the shard while defeating the Pale Sybil.

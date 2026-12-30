@@ -1,0 +1,17 @@
+---
+title: "Drystan"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Drystan"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Drystan
+
+- Drystan** was an escaped slave in the [[Deep Wastes]] in the late 15 century [[Marking the years|DR]].
+
+1. History
+Drystan and his sister [[Tegan]] were two farmers in the [[Dalelands]] until, around [[1481 DR]], they were captured in an [[orc]] raid. They were sold to the [[yugoloth]] [[Maram il Vass]] as a slave in its lair in the Deep Wastes.
+
+- Circa* [[1486 DR]], they managed to escape but were in very poor condition until they met an adventuring party that saved Tegan. For Drystan, however, their escape had come too late and the torture had driven him mad. He shoved a stick in his ears, leaving him [[deaf]].

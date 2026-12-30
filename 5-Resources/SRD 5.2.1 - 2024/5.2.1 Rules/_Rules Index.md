@@ -1,0 +1,12 @@
+# Rules - SRD 5.2.1 (2024)
+
+- [Playing the Game](01%20Playing%20the%20Game.md)
+- [Character Creation](02%20Character%20Creation.md)
+- [Character Origins](03%20Character%20Origins.md)
+- [Feats](04%20Feats.md)
+- [Equipment](05%20Equipment.md)
+- [Spells](06%20Spells.md)
+- [Rules Glossary](07%20Rules%20Glossary.md)
+- [Gameplay Toolbox](08%20Gameplay%20Toolbox.md)
+- [Magic Items](09%20Magic%20Items.md)
+- [Monsters](10%20Monsters.md)

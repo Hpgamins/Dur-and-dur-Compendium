@@ -1,0 +1,21 @@
+---
+title: "Girdaur"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Girdaur"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Girdaur
+
+The **Girduar family** was a clan of disgraced [[dwarf|dwarven]] artisans and master craftsfolk as of the late 15 century [[Marking the years|DR]].
+
+1. History
+By the time of their downfall in the 15 century DR, the family had originally come into prominence within the past two dwarven generations. They were ruined both financially and reputationally when their enemies stole their masterworks and tools. The young [[Naomlen Girdaur]] devoted the next decades of her life training as a [[rogue]] and [[assassin]], and sought to reclaim the family's lost works and lost honor. She worked with groups as varied as the [[Zhentarim]] and the [[Lords of Waterdeep|Open Lord]] of [[Waterdeep]] to accomplish this singular goal.
+
+By the late 15 century DR, Naomlen had reclaimed enough pieces of her family's masterworks to use them to forge a pair of [[Item enchantment|enchanted]] [[kukri]]s known as the *[[kukris of cunning]]*, which she wielded in continued pursuit of her goal.
+
+1. Members
+- [[Naomlen Girdaur]], a rogue and Zhentarim assassin who sought to reclaim the family's lost works.
+- Naomlen's great-grandmother, who was said to have crafted the *[[elusive ring]]* prior to the family's initial fame.

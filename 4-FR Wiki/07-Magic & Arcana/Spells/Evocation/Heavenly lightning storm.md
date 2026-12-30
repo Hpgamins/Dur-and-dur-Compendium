@@ -1,0 +1,15 @@
+---
+title: "Heavenly lightning storm"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Heavenly_lightning_storm"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Heavenly lightning storm
+
+- Heavenly lightning storm*** was an [[evocation]] [[spell]] that shocked targets with divine lightning. It was a more powerful version of *[[heavenly lightning]]*.
+
+1. Effect
+Functioning like *heavenly lightning*, this created a storm of arcs of radiant lightning at a more distant range and over a greater area, and target twice as many creatures. They were shocked with a unique celestial electricity.

@@ -1,0 +1,15 @@
+---
+title: "Yeschant (Lord)"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Yeschant_(Lord)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Yeschant (Lord)
+
+- Lord Yeschant** was an inhabitant of [[Cormanthyr]] in the 3 century [[Marking the years|DR]].
+
+1. History
+Lord Yeschant participated a covert meeting with the people of other houses, conspiring against [[Coronal]] [[Eltargrim Irithyl|Eltargrim]], on  after the hunting of [[Elminster|Elminster Aumar]]. He named the death of his son, who had participated in the hunt for Elminster, as a reason for his participation.

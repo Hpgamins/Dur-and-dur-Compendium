@@ -1,0 +1,29 @@
+---
+title: "Dove Falconhand"
+category: Rangers & Druids
+source_url: "https://forgottenrealms.fandom.com/wiki/Dove_Falconhand"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rangers-and-druids
+---
+# Dove Falconhand
+
+- Dove Falconhand**, born **Ambara Dove Silverhand**, was a [[ranger]], [[Chosen of Mystra]], and one of the [[Seven Sisters]], known for her skill at arms. Most folk in the Realms knew her as a member of the [[Knights of Myth Drannor]] who was skilled with bow and sword, but who said little. Fellow [[Harpers]] knew her as an accomplished singer and harpist, and also knew she had been raising her son, [[Azalar Falconhand]], in [[Evermeet]]. Azalar's father (Dove's husband) was [[Florin Falconhand]] of the aforementioned Knights.
+
+She once pursued the renegade [[drow]] [[Drizzt Do'Urden]]. Following the dark elf for some time, Dove and her companions wished to determine his purpose and his role in the slaying of two [[Barghest]] whelps. However, Dove came to the conclusion that Drizzt meant no harm and allowed him to go on without pursuit. Later, she was glad to hear of Drizzt becoming the pupil of [[Montolio Debrouchee]] and sent a message praising the "deserving drow".
+
+Later, Dove was one of the reasons that Drizzt was denied entrance to [[Silverymoon]] on his way to [[Mithral Hall]]. Due to the two of them being [[ranger]]s, and also likely because of her pursuit of him years before, Dove wanted to meet with Drizzt. However, her sister [[Alustriel Silverhand]] would not permit it at that time, though she did convey to the drow that her sister looked up to him.
+
+As revealed in a letter between her sister Laeral and [[Danilo Thann]], during the period Laeral was affected by the *[[Crown of Horns]]*, Dove delivered the newborn [[Maura Silverhand|Maura]] to [[Evermeet]] for protection and fosterage by the forest elves of [[Eagle Hills]].
+
+Dove married [[Florin Falconhand]], a Knight of Myth Drannor, and bore a child, [[Azalar Falconhand]], in [[Espar]], [[Cormyr]]. She was pregnant in [[1357 DR]]. She was absent from [[Shadowdale]] for this reason.
+
+In the , Dove died from the wounds inflicted on her by [[Vattick Tanthul]], who also perished.
+
+After her death, Dove's soul became part of the [[Weave]], acting as Mystra's messenger alongside her sister [[Anastra Syluné Silverhand|Syluné]]. She still had her own sentience, memories, and individuality, and could manifest as a ghostly apparition. They would sometimes rise up in their spectral forms from altars dedicated to Mystra, to speak for her or impress wizards and clerics alike. Dove could speak and manifest herself through an enchanted pebble that was given by [[Storm Silverhand]] to [[Laeral Silverhand]]. The three sisters would often merrily chat together (Syluné had her own pebble too), and both Dove and Syluné helped Laeral acting as her eyes, with her new position as Open Lord of [[Waterdeep]].
+
+1. Possessions
+Dove was typically known to dress in masculine fashion, wearing such things as a jerkin and leather [[breeches]]. She commonly used a magical *+1 [[Plate mail|full plate armor]]*, a *+1 [[longsword]] [[luck blade]]*, *[[boots of elvenkind]]*, a *[[Cloak of elvenkind]]*, and an *[[amulet of proof against detection and location]]*, as well as several potions of healing. She was also rumored to wear an invisible [[dagger]] and sheath at the back of her neck.
+
+Dove also was in possession of an enchanted [[harp]] of [[elf|elven]] creation that later became known as one of the *[[Dove's harp]]s*.

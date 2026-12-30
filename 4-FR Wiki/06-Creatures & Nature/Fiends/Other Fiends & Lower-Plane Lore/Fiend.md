@@ -1,0 +1,60 @@
+---
+title: "Fiend"
+category: Fiends
+source_url: "https://forgottenrealms.fandom.com/wiki/Fiend"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - fiends
+---
+# Fiend
+
+A **fiend** was an [[evil]] [[outsider]] from one of the [[Fiendish planes]], also called the [[Lower planes]] in some [[Cosmology|cosmological models]]. They were not just evil, but *born* of evil; primal malevolence was one of the roots of their nature, and the evil essence of the fiendish planes permeated every part of their bodies.
+
+1. Personality
+Fiends lived long, and some had an inhuman view on time and life. They were capable of viewing a century passing by as inconsequential.
+
+1. Society
+   1. Relationships
+The demons and the devils held an eternal enmity for one another as they waged the [[Blood War]].
+
+   1. True Name
+Every creature had a [[True name]] that made it possible for other creatures who knew it to gain control over them. For fiends, the true name was a double-edged sword. Knowing their own true name made it possible for a fiend to rise up the fiendish ranks, something that was very difficult for fiends without that knowledge. On the other hand if knowledge of a fiend's true name somehow spilled out, it granted other creatures control over them. This control extended very far. For example, a mortal knowing the true name of a fiend could not only call it from the Lower planes to the [[Prime Material plane]] but also force it into servitude. Fiends could inconvenience or torment their rivals by helping mortals discover their rival's true names.
+
+Mortals and the worlds they inhabited were often seen as useful by fiends, though this did not mean that they viewed mortals as having any intrinsic value. The value of mortals laid in their potential to be turned into fiends after dying. To do this, mortals were exposed to temptation by certain types of fiends. Otherwise, mortals were of use only as slaves, playthings, food, and mercenaries as far as the fiends were concerned. The Prime Material plane was seen as a potential battlefield due to its lack of guardian outsiders, however, it was at its most useful when used as a generator of faith.
+
+1. History
+The most important event in the history of fiends was the [[Blood War]]. The Blood War was an interplanar battle between [[demon]]s and [[devil]]s, which cost many lives. Thus, both sides were forced to figure out how to rapidly refill their ranks. The answer both sides came up with was to utilize [[larva]]e, which souls of evil mortals would become upon death. As larvae would turn into fiends, these fiends could be used to bolster the ranks of either army. Because of this, both demons and devils started to work towards turning mortals evil.
+
+1. Ecology
+Not every creature from the Lower planes was a fiend. Only [[baatezu]], [[demodand|gehreleths]], [[hordling]]s, [[tanar'ri]], and [[yugoloth]]s were actual fiends in the narrow sense.
+
+The life expectancy of a fiend was not known. An observation about their aging process was that they did not mature. Those fiends that reproduced, gave birth to a smaller version of their species that grew bigger and stronger with time, but a fiend dying of natural causes or just growing old was never observed. Because of this, it was assumed that they were immortal. One unique feature was that they changed from time to time into a different form. However, this was transformation and not some form of biological metamorphosis.
+
+1. Subtypes
+   1. Demons
+Demons were the most widespread race of fiends. They were [[Chaotic evil]] and were native to the [[Abyss]]. [[Tanar'ri]], [[obyrith]]s, and [[loumara]] were the three main races of demons, but there were many other species as well.
+
+   1. Yugoloths
+Also known as daemons, yugoloths were manipulative, [[Neutral evil]] fiends native to the [[Blood Rift]]. They were secretive and mercenary by nature.
+
+   1. Devils
+Devils were [[Lawful evil]] fiends who hailed from the [[Nine Hells|Nine Hells of Baator]]. The baatezu were the dominant species. They dwelt in the [[Supreme Throne]].
+
+   1. Archfiends
+Archfiends were not actually a separate kind of fiend on their own, but rather a grouping of powerful, unique fiends of any of the above kinds. The most prominent groups were the [[archdevil]]s and [[demon lord]]s. Archfiends could be incredibly powerful, almost as powerful as true deities.
+
+   1. Half-fiends
+Due to their magical natures, fiends were capable of breeding with most other creatures. The resulting offspring was called a half-fiend. Some such hybrids could breed true. Notable varieties of half-fiends included [[cambion]]s, and [[draegloth]]s.
+
+   1. Other Fiends
+**[[Achaierai]] : Creatures that looked like large, flightless birds with four legs.**
+**[[Hell hound]]s : Fiends that looked like large, powerfully built dogs with rust-red fur, red eyes, and black teeth and markings.**
+**[[Barghest]]s : Shapechanging fiends native to [[Gehenna]], barghests naturally resembled large, goblin-wolf hybrids with orange eyes and blue fur.**
+**[[Larva]]e : Also called soul larvae, larva were the fiendish remnants of evil mortal souls.**
+**[[Night hag]]s : Merciless, horrible humanoid fiends with black skin, red eyes, skeletal bodies, clawed hands, and horns. Night hags also possessed powerful magical abilities.**
+**[[Nightmare (creature)|Nightmare]]s : Neutral evil fiends that appeared as large black horses with flame in place of a mane and tail, and flaming hooves.**
+**[[Maelephant]]s : Large, humanoid fiends with clawed hands and elephant-like heads. They were often employed by more powerful fiends as guardians of treasure.**
+**[[Rakshasa]]s : Powerful, [[sorcerer|sorcerous]] fiends from the lawful planes with animal-like heads and backwards hands.**
+**[[Vorr]] : Bloodhound-like fiends that hunted in packs.**
+

@@ -1,0 +1,36 @@
+---
+title: "Jabberwock"
+category: Dragons
+source_url: "https://forgottenrealms.fandom.com/wiki/Jabberwock"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - dragons
+---
+# Jabberwock
+
+- Jabberwock** were illusive [[4-FR Wiki/06-Creatures & Nature/Dragons/Other Dragons & Dragon Lore/Dragon]]-like creatures that could be found in the [[Feywild]].
+
+1. Description
+Since only a small percentage of people who came into contact with jabberwocks survived the experience, and even fewer were unaffected by the creature's confusing burbling, it was difficult to give accurate accounts of them. It was described as a sinewy, dragon-like monster that moved on all four legs as effortlessly as on its hind legs. A jabberwock could reach the length of  with its tail adding additional  to its size.
+
+One eyewitness accord managed to capture one of the more reliable descriptions of a jabberwock. It was reported to have a thick draconic torso, powerful hind legs, and sinuous front paws, each ending with four feathery taloned fingers. Some sages believed that these feathery growths were a type of parasitic [[moss]]. Each talon was about  long. Their bodies were covered in scales the color of tarnished [[gold]]s and browns. They had a long anguiform neck, a massive head, a pair of leathery wings, and a freakishly long tail. Their heads had two large menacing yellow eyes and red pupils, covered by semitransparent eyelids. Jabberwock's orbs glowed in the dark â€“ a blood-chilling sight in a dark forest. The eyes were also the most vulnerable part of the monster.
+
+1. Abilities
+Jabberwock was a fearsome foe. It was immune to to all [[poison]]s, *[[fear]]*, *[[charm]]*, and could only be harmed by arms [[Item enchantment|enchanted]] with *[[vorpal]]* magics. Non *vorpal* weapons were capable of damaging the creature but could not deal lethal damage. To make them even more dangerous, jabberwock possessed a powerful regenerative ability. However, it could be slowed by successfully slashing into the beast's flesh. The beast's eyes observed the world in *[[truesight]]* that reached  around them. Despite only appearing to be dragons in a loose superficial sense, jabberwock was surrounded by a powerful aura of fear. They also possessed a powerful resistance to most types of magic.
+
+Like many other predators, they had a powerful, if not supernatural, ability to track prey. If a creature was wounded by a jabberwock, it could track the victim with ease for 24 hours.
+
+1. Behavior
+Jabberwock was in a state of constant confusing burbling to itself. These insane murmurings affected any creature that was within earshot, usually within  but reach up to . Those who were unfortunate enough to hear a jabberwock were affected by [[hallucinations]], compelled to run in a random direction, stay stunned and dazed, or attack a random creature within sight, be they a friend or foe. The confusion was much more powerful than the effects of the spell of the same name and lasted as long as the creature remained within the jabberwock's territory. Additionally, those affected lost their ability to clearly communicate with each other as if affected by the *[[Tongues|babble]]* spell.
+
+Despite its predatory nature, jabberwock was a curious creature that lacked the instinct to hoard treasure, common among true dragons. Another similarity was their ability to fly, but they rarely did so as jabberwock preferred to lay in waiting, hidden by vegetation or among treetops.
+
+1. Combat
+When a jabberwock descended on a target, it focused all of its attacks on that individual until the target was either dead (and consumed), the jabberwock was eliminated, or the target managed to flee using teleportation magic or another method. Unlike other dragons and related beings, jabberwock emitted flaming rays of fire from their eyes or rays of *[[paralyzation]]* magic.
+
+1. Ecology
+A jabberwock was a lone, erratic predator that prowled wild woodlands and abandoned or ruined sites. The creature was fiercely territorial and did not hesitate to slay anyone brave or stupid enough to stray into the jabberwock's territory. Every time a jabberwock was killed, another specimen mysteriously materialized after a period of time between 2 and 24 years within  of the previous jabberwock's body. Their supernatural nature was discerned from the fact that no young jabberwock had ever been witnessed, nor living jabberwock were known to age. Some believed that just like a [[tarrasque]], there existed only one creature, the Jabberwock.
+
+Most living beings were nothing but food to a jabberwock. [[Druid]]s were the only exception as the beast left the servants of the forest alone. A certain wise sage proposed a theory that a jabberwock was created by the forests, as its defender, a manifestation of a sort of an anti-body. Only the biggest and most ancient untarnished forests were thought to be able to spawn a jabberwock.
+

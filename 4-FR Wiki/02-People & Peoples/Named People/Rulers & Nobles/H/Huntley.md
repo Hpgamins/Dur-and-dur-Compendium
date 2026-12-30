@@ -1,0 +1,15 @@
+---
+title: "Huntley"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Huntley"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Huntley
+
+- Huntley** was a monosyllabic servant and a bodyguard who worked for a nobleman philosopher from the town of [[Trademeet]] in the late 14 century [[Marking the years|DR]].
+
+1. History
+In the , Huntley's master got into a philosophical debate on the topic of the correct way to approach life with a beggar sage on the streets of Trademeet. When the nobleman was stupid and unable to prove his philosophy to the opponent, the simply ordered Huntley to cut down the beggar. However, it was unknown if anyone intervened to save the philosopher's life or challenged Huntley and his master to a battle.

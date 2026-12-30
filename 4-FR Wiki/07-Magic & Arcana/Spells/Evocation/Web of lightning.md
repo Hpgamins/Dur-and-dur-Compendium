@@ -1,0 +1,22 @@
+---
+title: "Web of lightning"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Web_of_lightning"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Web of lightning
+
+- Web of lightning*** was a very rare [[Arcane magic|arcane]] [[evocation]] and [[Transmutation|alteration]] spell that produced six bolts of electricity similar to the one produced by the *[[lightning bolt]]* spell.
+
+1. Effects
+This spell could be cast two different ways for two different kinds of targets. For a battlefield or other open areas with multiple targets, the *web of lightning* could be cast on a single point that became the center of six radiating *lightning bolts*. Four of them burst out in a cross (call them north, east, south, and west like the four major points of a compass). The remaining two bolts were directed in two of the minor compass directions (northeast, northwest, southeast, or southwest) as chosen by the caster.
+
+The other way to manifest this spell was inside a space no bigger than a sphere of 30 ft (9.1 m) radius. The space could be a room of lesser dimensions, or even an archway or door frame. The first bolt blasted at random from one side of the chosen space to another, triggering the next bolt to emit from the end of the last one, and so on for six nearly simultaneous *lightning bolts* crisscrossing in a "web".
+
+This spell could be cast at a point 600 ft (183 m) away (farther for more experienced casters) and the target did not have to be in the line of sight. Each of the six bolts were like a *lightning bolt* cast by a [[wizard]] of some experience beyond that required to cast the basic spell. Victims had to attempt to dodge or resist each bolt that came their way. For the starburst manifestation, this was few to none, but for an archway, it was likely all six.
+
+1. Components
+In addition to [[Verbal component|verbal]] and [[Somatic component|somatic]] components, this spell required either four [[Luspeel|lodestone]]s or some fur and a rod made of [[amber]], [[Rock crystal|crystal]], or glass.

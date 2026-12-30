@@ -1,0 +1,69 @@
+---
+obsidianUIMode: preview
+cssclasses: json5e-spell
+tags:
+- ttrpg-cli/compendium/src/5e/phb
+- ttrpg-cli/spell/background/dimir-operative
+- ttrpg-cli/spell/class/artificer
+- ttrpg-cli/spell/class/bard
+- ttrpg-cli/spell/class/sorcerer
+- ttrpg-cli/spell/class/warlock
+- ttrpg-cli/spell/class/wizard
+- ttrpg-cli/spell/feat/aberrant-dragonmark
+- ttrpg-cli/spell/feat/artificer-initiate
+- ttrpg-cli/spell/feat/initiate-of-high-sorcery
+- ttrpg-cli/spell/feat/magic-initiate
+- ttrpg-cli/spell/feat/strixhaven-initiate
+- ttrpg-cli/spell/feat/telekinetic
+- ttrpg-cli/spell/level/cantrip
+- ttrpg-cli/spell/optfeature/pact-of-the-tome
+- ttrpg-cli/spell/race/elf
+- ttrpg-cli/spell/race/githyanki
+- ttrpg-cli/spell/race/githzerai
+- ttrpg-cli/spell/race/kobold
+- ttrpg-cli/spell/reward/kruphixs-devotee
+- ttrpg-cli/spell/reward/kruphixs-disciple
+- ttrpg-cli/spell/school/conjuration
+- ttrpg-cli/spell/subclass/arcana-domain
+- ttrpg-cli/spell/subclass/arcane-trickster
+- ttrpg-cli/spell/subclass/college-of-lore
+- ttrpg-cli/spell/subclass/eldritch-knight
+- ttrpg-cli/spell/subclass/swarmkeeper
+- ttrpg-cli/spell/subrace/elf-high
+- ttrpg-cli/spell/subrace/gith-githyanki
+- ttrpg-cli/spell/subrace/gith-githzerai
+- ttrpg-cli/spell/subrace/half-elf-moon-elf-or-sun-elf-descent
+- ttrpg-cli/spell/subrace/tiefling-mammon
+- ttrpg-cli/spell/subrace/tiefling-mephistopheles
+classes:
+- Artificer
+- Bard
+- Bard (College of Lore)
+- Cleric (Arcana Domain)
+- Fighter (Eldritch Knight)
+- Ranger (Swarmkeeper)
+- Rogue (Arcane Trickster)
+- Sorcerer
+- Warlock
+- Wizard
+aliases:
+- Mage Hand
+---
+# Mage Hand
+*cantrip, Conjuration*  
+
+
+- **Casting time:** 1 Action
+- **Range:** 30 feet
+- **Components:** V, S
+- **Duration:** 1 minute
+
+A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration or until you dismiss it as an action. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.
+
+You can use your action to control the hand. You can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial. You can move the hand up to 30 feet each time you use it.
+
+The hand can't attack, activate magic items, or carry more than 10 pounds.
+
+**Classes**: [Fighter (Eldritch Knight)](/3-Mechanics/CLI/lists/list-spells-classes-eldritch-knight-xphb.md "subclass=XPHB;class=XPHB"); [Warlock](/3-Mechanics/CLI/lists/list-spells-classes-warlock.md); [Rogue (Arcane Trickster)](/3-Mechanics/CLI/lists/list-spells-classes-arcane-trickster.md); [Rogue (Arcane Trickster)](/3-Mechanics/CLI/lists/list-spells-classes-arcane-trickster-xphb.md "subclass=XPHB;class=XPHB"); [Fighter (Eldritch Knight)](/3-Mechanics/CLI/lists/list-spells-classes-eldritch-knight.md); [Artificer](/3-Mechanics/CLI/lists/list-spells-classes-artificer.md); [Wizard](/3-Mechanics/CLI/lists/list-spells-classes-wizard.md); [Cleric (Arcana Domain)](/3-Mechanics/CLI/lists/list-spells-classes-arcana-domain-scag.md "subclass=SCAG"); [Cleric (Arcana Domain)](/3-Mechanics/CLI/lists/list-spells-classes-arcana-domain-scag.md "subclass=SCAG;class=XPHB"); [Sorcerer](/3-Mechanics/CLI/lists/list-spells-classes-sorcerer.md); [Bard](/3-Mechanics/CLI/lists/list-spells-classes-bard.md); [Ranger (Swarmkeeper)](/3-Mechanics/CLI/lists/list-spells-classes-swarmkeeper-tce.md "subclass=TCE"); [Bard (College of Lore)](/3-Mechanics/CLI/lists/list-spells-classes-college-of-lore-xphb.md "subclass=XPHB;class=XPHB")
+
+*Source: Player's Handbook p. 256. Available in the <span title='Systems Reference Document (5.1)'>SRD</span> and the Basic Rules (2014)*

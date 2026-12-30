@@ -1,0 +1,37 @@
+---
+title: "Menzoberranzan/Braeryn"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Menzoberranzan/Braeryn"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Menzoberranzan/Braeryn
+
+> [!infobox|right]+
+> # Menzoberranzan/Braeryn
+> ###### Details
+> | | |
+> |---|---|
+> | **Races** | [[Drow]], [[orc]]s, [[goblin]]s, [[bugbear]]s, [[kobold]]s |
+> | **Also known as** | "Stenchstreets" |
+
+The **Braeryn**, nicknamed **Stenchstreets**, was the lowest, poorest, and most crowded district in the [[drow]] city of [[Menzoberranzan]]. These were often termed "undercreatures." Inhabitants often lived twenty to thirty per room, doing their business with no privacy whatsoever.
+
+1. Activities
+A common sport for nobles was a Hunt through the Braeryn, in which nobles killed any undercreatures they saw. During this time, anybody on the street was denied entry for fear of risking the occupants of a building. Trophies from the Hunt often included teeth, ears, and heads of the inhabitants, including drow.
+
+1. History
+Circa [[1363 DR]], there was an outbreak of the pox in Menzoberranzan that hit the poor inhabitants of the city, especially in the Braeryn, particularly hard.
+
+In [[1372 DR]], a number of male drow began disappearing. Assigned to investigate, [[Pharaun Mizzrym]] and [[Ryld Argith]] began skulking around the poorer districts of Menzoberranzan. They found various graffiti of orcish and other tribal natures in the Braeryn. They eventually sought the help of [[Smylla Nathos]], a human sorceress and information broker in the Braeryn, to discover where to find the missing males. It turned out that [[Syrzan]] the [[alhoon]] was uniting disillusioned drow males, [[drider]]s, and the undercreatures of Menzoberranzan (inciting their anger through the "Prophet") in order to provoke an uprising against the city's priestesses. Syrzan would then be able to come in and rule over the city himself. Pharaun and Ryld unraveled the plot, but not before the undercreatures started revolting then the "Call" was sounded, causing massive damage with their [[stonefire]] bombs.
+
+1. Notable Locations
+In [[1372 DR]], there was a [[sausage]] and roll stand in the Braeryn run by a goblin. Pharaun gave him pointers.
+
+The [[Oozing Myconid]] was a tavern frequented by [[Jarlaxle|Jarlaxle]] and [[Zaknafein Do'Urden|Zaknafein]].
+
+1. Notable Inhabitants
+- [[Ryld Argith]], a master of [[Melee-Magthere]] who was born here.
+- [[Smylla Nathos]], an ill [[human]] [[Sorcerer|sorceress]] and broker of information who lived in a crowded house of goblinoids until her death in 1372 DR.

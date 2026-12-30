@@ -1,0 +1,32 @@
+---
+title: "Starmeadow Tower"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Starmeadow_Tower"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Starmeadow Tower
+
+> [!infobox|right]+
+> # Starmeadow Tower
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Tower residence |
+> | **Also known as** | Treetop |
+
+- Starmeadow Tower**, also known as **Treetop**, was a tower in [[Evereska]] and the home of the Nihmedu family.
+
+1. Location
+It stood atop Goldmorn Knoll in the Starmeadow, amidst a large grove of rare [[sycamore]] trees that had migrated from [[Cormyr]] and took refuge in Evereska during the [[Time of Troubles]] in [[1358 DR]].
+
+1. Description
+The entry to the tower was a hole-shaped doorway  above ground. Visitors were meant to climb up—the [[magic]] of the *[[mythal]]* meant that the bare skin of hands and feet stuck easily to the stone. This doorway led into the foyer.
+
+Inside, the tower was airy and light, with softly glowing walls. The architecture was made up of smooth curves, and a swirling staircase connected each level. In the foyer, there were tables of translucent alabaster and white marble benches along the walls. Ethereal statuettes and vases with delicate embossments were displayed on these tables.
+
+Through an archway off the foyer was a circular great room. This was where the Nihmedu family dined together, but rarely were enough of them present to fill the room.
+
+Leading off the dining room through a broad archway was "the contemplation", at the back of the tower. It had a [[theurglass]] window giving a view over the trees. It held a library, a reading stand, and a [[Reverie]] couch.

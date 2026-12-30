@@ -1,0 +1,23 @@
+---
+title: "Liontongue (village)"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Liontongue_(village)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Liontongue (village)
+
+> [!infobox|right]+
+> # Liontongue (village)
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Ruined village |
+> | **Region** | [[Shining Lands]] |
+
+- Liontongue** was a hamlet founded by [[Nerren Prentiyuel]] during his tenure as the [[Magister]], in . It was depopulated in .
+
+1. History
+[[Nerren Prentiyuel]] founded Liontongue because he hated traveling but still intended to discharge the duties of the [[Magister]]; it was a hamlet of his students when he first created it. It eventually became a village; however, after his death in , his students became emboldened by the spells they had learned and slew each other in spell duels; the survivors split between those who fled and those who were slain by brigands. Little but founding stones remained thirty years later, in .

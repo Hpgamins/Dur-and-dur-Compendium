@@ -1,0 +1,21 @@
+---
+title: "Old Goatbeard"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Old_Goatbeard"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Old Goatbeard
+
+- Old Goatbeard** was the skilled [[Yak folk|yak-folk]] governor of the [[Red Goat]] province in the [[World Pillar Mountains]] in [[1367 DR]].
+
+1. Activities
+Old Goatbeard was a member of the [[Seven Sages]] and the appointed governor of the Red Goat province within the [[Yikarian Empire]]. He was well known for his collection of courtesans, all of whom lived within his small but splendid palace on the shores of the [[Lake of the Emerald Eye]].
+
+1. Skills
+In addition to being a powerful [[wizard]] and priest of the [[The Faceless God|Faceless God]], Old Goatbeard was a master shapeshifter who used this ability to develop rogue-like skills.
+
+1. Rumors & Legends
+Discrete circles of yikarians were aware that Old Goatbeard smuggled goods through the [[Blackwash Fens]] near [[Lipo]].

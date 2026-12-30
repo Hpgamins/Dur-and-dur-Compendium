@@ -1,0 +1,21 @@
+---
+title: "Ring of scholars"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Ring_of_scholars"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Ring of scholars
+
+- Rings of scholars*** were common minor magic items found across the [[Sword Coast]] in the late 14 century [[Marking the years|DR]].
+
+1. Powers
+- Rings of scholars* were improved versions of the *rings of insight*. Additionally to the [[enchantment]]s that improved the wearer's knowledge of lore, *rings of scholars* were ensorcelled to glow with white light, illuminating an area of  around them. They were especially beneficial in the dark libraries or dungeons, by lighting the way for curious scholars.
+
+1. History
+By [[1372 DR]], these common pieces of enchanted jewelry were found across many pockets, fingers, and merchant stalls across the Sword Coast, the [[Moonsea]], and in cites such as [[Neverwinter]] and [[Daggerford]]. Aptly named, these rings were popular among scholars and sages, similarly to the left powerful but similar *ring of insight*.
+
+1. Notable Owners
+- [[Vejoni H. Wyzz]], a planeswalking [[wizard]] who placed his extraplanar tent just outside the town of [[Liam's Hold]] in [[1372 DR]].

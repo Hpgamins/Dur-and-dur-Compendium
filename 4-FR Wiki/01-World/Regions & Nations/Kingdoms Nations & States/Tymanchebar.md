@@ -1,0 +1,38 @@
+---
+title: "Tymanchebar"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Tymanchebar"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Tymanchebar
+
+State
+| image      = 
+| caption    = 
+| name       = Tymanchebar
+| aliases    = 
+| capital    = [[Djerad Thymar]]
+| region     = [[Skelkor]], [[Laerakond]]
+| head of state = 
+| leader1       = 
+| government = 
+| population = 
+| demonym    = 
+| races      = [[Dragonborn]]
+
+The constant raiding of the [[dracolich]] [[Daelfyrthimachian]] helped to shape the customs and culture of the dragonborn of Tymanchebar in regards to their ancestor worship and their funerary rites.
+
+1. History
+Circa [[1279 DR]], in the world of Abeir, a coalition of Skelkoran rebellious clans of dragonborn slaves, started a [[Dragonborn rebellion|rebellion]] and managed to seize a province of the empire of Skelkor, and after the [[Battle of the Crippled Mountain]], freeing themselves from the rule of the Empress [[3-Mechanics/CLI/bestiary/dragon/dragon]] [[Gauwervyndhal]]. The dragonborn created many *djeradi* ("clanholds", in [[Draconic language|Draconic]]), settlements for each one of the clans. The most important of those was the one that eventually will be called [[Djerad Thymar]], that became the capital of Tymanchebar. Among the rebel dragonborn clans of Abeir, Tymanchebar dragonborn were the most successful as they were able to create a state that ruled itself.
+
+In the wake of the Spellplague, however, Skelkor, along with the rest of Laerakond, was transported to [[Toril]]. During the process, a portion of Tymanchebar, in whose lands was located Djerad Thymar, was separated from Skelkor and fell in the [[Faerûn]]ian land of [[Unther]]. With their capital city lost, the remaining dragonborn in Skelkor lost their fighting spirit and Gauwervyndhal was able to defeat them and reconquer what was left of the province.
+
+1. Legacy
+The dragonborn nation of [[Tymanther]] was created by the surviving inhabitants of Djerad Thymar in tribute to their lost brethren, and to the kingdom they inadvertently destroyed, Unther.
+
+1. Notable locations
+   1. Settlements
+- [[Djerad Thymar]]

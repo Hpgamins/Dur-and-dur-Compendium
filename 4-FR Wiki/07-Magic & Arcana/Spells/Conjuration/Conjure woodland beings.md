@@ -1,0 +1,20 @@
+---
+title: "Conjure woodland beings"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Conjure_woodland_beings"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Conjure woodland beings
+
+- Conjure woodland beings** was a [[conjuration]] [[spell]] that summoned [[3-Mechanics/CLI/bestiary/fey/fey]] creatures.
+
+1. Effect
+Casting this spell, the caster could choose to summon up to four fey creatures. The spell's power would be divided among the summoned creatures so the more fey creatures there were, the less powerful they would be. The summoned creatures were friendly to the caster and their allies and followed orders. They would last for a hour.
+
+If the creatures "died" or the hour was up, then the creature or creatures would simply disappear. If the spell was cast at specific higher spell level, then the number of summoned creatures could double or even triple but not decrease in strength with numbers.
+
+1. Components
+In addition to [[Verbal component|verbal]] and [[Somatic component|somatic]] components, a [[material component]] in the form of one holly berry per creature being conjured, were necessary for the casting of this spell.

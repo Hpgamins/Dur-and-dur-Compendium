@@ -1,0 +1,27 @@
+---
+title: "Wyler's Bell"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Wyler's_Bell"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Wyler's Bell
+
+> [!infobox|right]+
+> # Wyler's Bell
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Inn |
+
+- Wyler's Bell** was a small and nondescript inn found in [[Phlan]] in [[1367 DR]].
+
+1. Location
+The inn was located near the center of the city.
+
+1. Description
+The inn was in fact little more than a cheap dive with a large common room for guests to sleep in on the second floor. The bland food and cheap [[ale]] attracted customers with little coin to spend.
+
+Named for the former owner Nat Wyler, the inn's biggest attraction was the body of the deceased Old Nat himself that was displayed as a piece of mortuary art behind the bar gripping a [[bronze]] bell in his hands.

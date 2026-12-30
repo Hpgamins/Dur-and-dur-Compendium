@@ -1,0 +1,18 @@
+---
+title: "Blentra's cider and vinegar oyster sauce"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Blentra's_cider_and_vinegar_oyster_sauce"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Blentra's cider and vinegar oyster sauce
+
+- Blentra's cider and vinegar oyster sauce** was a seafood sauce made at the [[Platter of Plenty]] in [[Marsember]] in the mid-to-late 14 century [[Marking the years|DR]]. It was attributed to [[Blentra Whaelbuckler]].
+
+1. Description
+A serving of sauce was sufficient to smother a large meal of raw [[oyster]]s, enough to feed a very hungry patron. It started with a large, tart greenheart [[apple]] being peeled and diced, then mashed and mixed with a spoonful of crushed black pepper, a pinch of dried [[mustard]], and a half-cup of of red-[[wine]] [[vinegar]]. A handful of [[shallot]]s or scallions were then minced and mixed in, along with a half-cup of apple [[cider]] and finally a pour of [[zzar]] or [[Almond]] [[sherry]]. The mixture was then chilled for an hour and then stirred before being spooned onto the chilled, raw, half-shell oysters.
+
+1. Availability
+The sauce was made in large cauldrons by low-ranking kitchen staff at the Platter of Plenty, alongside a multitude of other sauces that doused the meals of the Platter.

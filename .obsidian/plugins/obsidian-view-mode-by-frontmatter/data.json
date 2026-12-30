@@ -1,0 +1,17 @@
+{
+  "debounceTimeout": 300,
+  "ignoreOpenFiles": false,
+  "ignoreForceViewAll": false,
+  "folders": [
+    {
+      "folder": "",
+      "viewMode": "obsidianUIMode: source"
+    }
+  ],
+  "files": [
+    {
+      "filePattern": "",
+      "viewMode": "obsidianUIMode: source"
+    }
+  ]
+}

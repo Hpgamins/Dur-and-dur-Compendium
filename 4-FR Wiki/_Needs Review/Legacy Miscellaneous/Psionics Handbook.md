@@ -1,0 +1,48 @@
+---
+title: "Psionics Handbook"
+category: Miscellaneous
+source_url: "https://forgottenrealms.fandom.com/wiki/Psionics_Handbook"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - miscellaneous
+---
+# Psionics Handbook
+
+The ***Psionics Handbook*** was a sourcebook for core 3-edition *[[Dungeons & Dragons]]* by [[Bruce R. Cordell]], detailing the system of [[3-Mechanics/Homebrew/psionics/psionics]].
+
+1. Contents
+- Introduction
+- Chapter 1: Psionic Classes
+- Chapter 2: Skills
+- Chapter 3: Feats
+- Chapter 4: Psionics
+- Chapter 5: Powers
+- Chapter 6: Characters
+- Chapter 7: Psionic Items
+- Chapter 8: Monsters
+
+1. Description
+The *Psionics Handbook* adapted the psionics concept for third edition, with a new emphasis on balance and playability. The book mixed elements from previous versions of the game (such as Power Points from second edition) along with a number of innovations like linking the system closer to the new system of D&D as well as balance changes such as removing the randomness that had characterized the original system. 
+
+One of the key innovations was integrating the psionics system into the feats and class system that third edition emphasized. In the earlier editions most characters had a small chance to receive psionic powers as an extra set of abilities; a lucky character could receive powers that were equivalents of magical spells that were not available until mid-to-high levels. In 3.0 characters must take psionic classes or feats to access the abilities forcing a player to forgo other abilities in exchange for psionic powers.
+
+The material in the *Psionics Handbook* was updated for the 3.5 edition in the *[[Expanded Psionics Handbook]]*.
+
+1. Index
+   1. Creatures
+> : •  •  •  •  •  •  •  •  •  •  •  •  •  •  •  • 
+
+1. Credits
+- **Psionic Handbook Design:** Bruce R. Cordell
+- **Advice, Admonition & Great Ideas:** Monte Cook, David Noonan, Jonathan Tweet, Kevin Kulp
+- **Additional Advice:** Jon Pickens, Ed Stark
+- **Editors:** Duane Maxwell, Jennifer Clarke Wilkes
+- **Creative Director:** Ed Stark
+- **Project Managers:** Justin Ziran
+- **Art Director:** Dawn Murin
+- **Cover Illustration:** Arnie Swekel
+- **Interior Illustrations:** Lars Grant-West, Heather Hudson, David Martin, Wayne Reynolds, Arniel Swekel, Sam Wood
+- **Graphic Designers:** Sherry Floyd, Sean Glenn
+- **Typesetting:** Angelika Lokotz
+- **Production Manager:** Chas Delong

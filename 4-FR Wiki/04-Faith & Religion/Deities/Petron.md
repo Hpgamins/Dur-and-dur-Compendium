@@ -1,0 +1,19 @@
+---
+title: "Petron"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Petron"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Petron
+
+Merciless **Petron** was a [[primordial]] who fought against the [[Deity|god]]s during the [[Dawn War]].
+
+1. History
+After the primordials were defeated in the Dawn War and [[Ao]] split [[Abeir-Toril]] into the twin worlds, [[Abeir]] and [[Toril]], Petron founded a great kingdom in the continent of [[Shyr]]. Her lands were so flat and trackless that there was nothing to stop a stone rolled across it to reach the sea. Petron was known for being prideful and a perfectionist, and she usually turned those that defied her into glass and stone.
+
+Petron was killed by the Abeiran [[3-Mechanics/CLI/bestiary/dragon/dragon]]s during the [[War of Fang and Talon]]. Her power was so vast that even in death she turned into glass those dragons who approached her remains carelessly. The dragons eventually throw giant boulders at her corpse to bury her in hopes to avoid her glass-turning aura, creating the [[Dead Stone Mountains]].
+
+A few dragons and [[Dragonborn]] dared to explore the mountains to scavenge Petron's remains in hopes to create powerful [[artifact]]s. One such artifact was the [[Breath of Petron]].

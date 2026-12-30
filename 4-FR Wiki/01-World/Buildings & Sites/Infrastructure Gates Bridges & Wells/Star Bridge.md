@@ -1,0 +1,31 @@
+---
+title: "Star Bridge"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Star_Bridge"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Star Bridge
+
+> [!infobox|right]+
+> # Star Bridge
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Bridge |
+> | **Also known as** | Karlyn Bridge |
+
+The **Star Bridge**, originally named the **Karlyn Bridge**, was an ancient [[dwarf|dwarven]] bridge that crossed the [[Vudlur]] river in eastern [[Amn]].
+
+1. Location
+The bridge carried the Eshpurta Road over the Vudlur, positioned halfway between [[Keczulla]] to the west and the [[Axe Bridge]] to the east.
+
+1. Structure
+The Star Bridge was a massive stone structure that spanned the widest possible floodheight of the Vudlur, of identical design to the nearby Axe Bridge. It was built of highly resilient stonework, such that by the 14 century [[Marking the years|DR]] it bore only the slightest traces of wear and tear, mostly from recent heavy cart traffic. It was decorated with the heavily faded runes for Karlyn Bridge on the railing stones, with the star symbol granting it the later name.
+
+1. History
+The bridge was built around  by the dwarves of the [[Shanatar|High Shanatar]]an realm of [[Korolnor]] as part of their great network of surface projects. It was inscribed with the name Karlyn Bridge, in honor of the warrior Karlyn.
+
+Long after the fall of Shanatar, [[human]]s from [[Calimshan]] settled the region and discovered the twin bridges. With little dwarf artifice to compare it to, the true origins of the Karlyn bridge went unknown despite being widely used by travelers. Only the careful examination by scholars and dwarves of the bridges' eroded runes eventually revealed the fact that the bridges had originated in the ancient dwarven age of [[Shanatar]].
