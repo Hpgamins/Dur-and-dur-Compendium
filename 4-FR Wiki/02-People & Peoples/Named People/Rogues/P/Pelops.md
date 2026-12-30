@@ -1,0 +1,19 @@
+---
+title: "Pelops"
+category: Rogues
+source_url: "https://forgottenrealms.fandom.com/wiki/Pelops"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rogues
+---
+# Pelops
+
+- Pelops**, nicknamed **Shadowstriker**, was a [[halfling]] [[Rogue|thief]] and [[Adventurer]] and a member of the [[Company of the Sundered Orc]] in the mid-to-late 14 century [[Marking the years|DR]].
+
+1. History
+Five [[Adventurer]]s—[[Lorar]], Pelops, [[Jared Rheloph]], [[Cassandra Rulmac]], and [[Wynara Rulmac]]—came together in [[Daggerford]] relatively recently as of 1368 DR and soon headed for [[Waterdeep]], not yet even having a name for their company. *En route*, they encountered a small [[orc]] raiding band and destroyed them, so they named themselves for this event.
+
+In Waterdeep, they went to the [[Yawning Portal]] inn and began exploring the dungeons of [[Undermountain]] as adventurers do. In the , they elected to locate a supposed treasure hoard on the second level, the [[Arcane Chambers]], which the Waterdhavian merchant-adventurer Essimuth Lanys claimed to have sighted. They ventured down the well just after sunset on [[Eleint 2]], and had not yet returned by the end of the month. The [[Church of Tymora|Tymoran]] priest [[Adama Miiralin]] stationed at the inn recorded this in his monthly report to High Priestess [[Seenroas Halvinhar]].
+
+In fact, all five of them had been captured by [[drow]] [[World Lore/Laws/Slavery|slavers]] in the Arcane Chambers and were soon to be transported to [[Skullport]].

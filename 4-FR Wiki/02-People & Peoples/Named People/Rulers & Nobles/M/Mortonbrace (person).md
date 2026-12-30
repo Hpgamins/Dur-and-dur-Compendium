@@ -1,0 +1,15 @@
+---
+title: "Mortonbrace (person)"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Mortonbrace_(person)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Mortonbrace (person)
+
+- Mortonbrace** was an [[Architecture|architect]] and builder in the city of [[Ravens Bluff]] in the early 14 century [[Marking the years|DR]].
+
+1. History
+Around [[1304 DR]], when Ravens Bluff was in its early days of expansion, Mortonbrace presided over much of the building work that went on. One of the neighborhoods of Ravens Bluff that came to be was given the name [[Ravens Bluff-Mortonbrace|Mortonbrace]] in his honor.

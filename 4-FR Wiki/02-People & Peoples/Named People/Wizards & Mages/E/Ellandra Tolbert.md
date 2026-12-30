@@ -1,0 +1,42 @@
+---
+title: "Ellandra Tolbert"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Ellandra_Tolbert"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Ellandra Tolbert
+
+Lady Doctor **Ellandra Tolbert** was a noblewoman and a famous [[Necromancer]]-[[Anatomist]] from the city of [[Waterdeep]] in the 14 century [[Marking the years|DR]].
+
+1. Description
+Ellandra was a paper-pale woman of short stature&mdash;only reaching  in height. Her thin hair was yellow, eyes hazel in color and framed by long yellow eyelashes. The necromancer's hands were thin and delicate, ending in queerly-long fingernails that she often clacked on surfaces when nervous or impatient.
+
+She was a beautiful yet insecure person. Ellandra wore long-sleeved [[Calishite]] [[wizard]]ly robes that covered most of her skin. Ellandra always carried a black [[leather]] shoulder bag in which she carried her medical tools.
+
+1. Personality
+As the only heir to the Tolbert family's wealth, Ellandra behaved as a true aristocrat: supercilious and demanding. Ellandra expected everyone to cater to her every wish because of her wealth. However, she was lonely and deeply saddened by the tragedies of her life. She brought memories of her husband and father up every opportunity and reveled in the misery. Ellandra also loved compliments and flattery.
+
+Despite all her personality traits, she was neither evil nor malicious. The many tragedies simply colored her life with sadness. She was generous with her allies and those she was attempting to befriend, and she was known to show interest in the patronage of adventurers and touring of novice mages, especially those who reminded Ellandra of her husband.
+
+1. Abilities
+Ellandra Tolbert was a highly skilled surgeon and doctor. She performed surgeries on the living to gain allies and respect, not because she cared for healing and medicine. Ellandra Tolbert was extremely knowledgeable in all forms of medicine, herbalism, and anatomy, trained in etiquette, heraldry, and knew [[4-FR Wiki/02-People & Peoples/Languages/Elven language|elvish]] and [[dwarvish]] languages. She was a talented spellcaster and  possessed knowledge of spirit lore and [[poison]]s.
+
+At all times, Ellandra had the *[[contingency]]* spell active that activated a *[[fire shield]]* is she suffered any type of physical attack. Her *[[spellbook]]* contained a wealth of spells, not exclusively of the [[necromancy]] school of magic. Some of the more exotic spells known to the woman were *living link*, *delay death*, *false face*, *iron mind*, *[[wizard sight]]*, *[[brainkill]]*, *empathic wound transfer*, *[[summon spirit]]*, *bone growth*, *[[graft flesh]]*, *[[throbbing bones]]*, and *transmute steel to bone*, some of which were of her own invention.
+
+1. Possessions
+The woman was an accomplished necromancer who wore *[[bracers of defense]]*, a *greater bone ring*, a *[[pearl of power]]* set in a [[platinum]] necklace, and an *[[amulet of life protection]]* to protect herself. Among offensive items, Ellandra carried a *[[wand of paralyzation]]*, and an [[Item enchantment|enchanted]] *+2* *[[hornblade]]* [[dagger]].
+
+Ellandra usually worse several types of expensive jewelry, including her [[diamond]] wedding [[ring]], [[gold]]en necklace, and for [[jade]] bracelets. Within her black shoulder bag, one could find a variety of expensive medicinal surgery tools like [[Knife|knives]], [[scalpel]]s, and bandages. Other items in the bag were four [[vial]]s of *soultravel*, three [[bottle]]s of *mindshadow*, a *[[potion of extra-healing]]*, three [[jar]]s of *Kheoghtom's ointment*, and two doses of *dust of sneezing and choking*.
+
+1. Relationships
+Ellandra's closest friend and confidant was Mistress Yola – Pain-Mistress [[Yolanda Shamat]], who influenced the necromancer enough to add a cruel streak to Ellandra's personality. Despite Yola's religious zealotry, Ellandra considered her to be an ally.
+
+1. History
+Ellandra Tolbert was born to a famous anatomist father from a noble House Tolbert of [[Neverwinter]], and from her early years, she assisted Lord Tolbert's work&mdash;anatomical dissections. The family suffered a great loss when Ellandra was just thirteen winters old. The family estate was torched and burned down, leaving Ellandra the only survivor. A disgruntled serf perpetrated the arson that left the young girl's face badly scarred. The loss of the family estate did not affect Ellandra's commitment to her father's work, and with time, she joined the [[Anatomical Academy]] on [[Sahu]], the Homeland of the Necromancer Kings, and later, to [[Waterdeep]]. Her initial focus was curing or hiding the facial disfigurements – this was the genesis of the *false face* spell. Further research led Ellandra to discover the *graft flesh* magic that allowed her to wear flesh from cadavers as her own.
+
+Well into her adulthood, Ellandra's appearance was hidden underneath *grafted flesh* that she masterfully blended with her own skin via the mastery in [[Magic|the Art]]. Ellandra weaved a series of spells that maintained her appearance daily, ensuring that a simple application of *[[dispel magic]]* would leave her magically *grafted face* unaffected.
+
+Some five years before the law 14 century DR, Ellandra Tolbert's husband – famed sea captain and privateer named Gerard Anterra, perished in a naval battle by the [[Nelanther Isles]]. With no body left to be returned to the widow, Ellandra fell into a deep depression and eventually fully committed her life to the Anatomical Academy. In her thirties, she obsessively was working for the academy, all while secretly sought for a way to return Gerard Anterra back to her.

@@ -1,0 +1,29 @@
+---
+title: "Waterclock Guild"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Waterclock_Guild"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Waterclock Guild
+
+The **Waterclock Guild** was an occult [[guild]] of artisans, [[Geomancer]]s, and [[3-Mechanics/Homebrew/classes/Artificer]]s in [[Neverwinter]] famed for producing [[water clock]]s&mdash;[[magic]]al and nonmagical&mdash;that were both accurate and beautiful. 
+
+1. Activities
+The guild members were masters of [[conjuration]], metallurgy, and of mechanical engineering, and so were capable of making immense timepieces powered by water.
+
+They took great pride in the accuracy of their clocks, especially in regard to consistency across multiple clocks. They were known to make use of obscure jargon and rituals.
+
+1. History
+The Waterclock Guild was founded in the 13 century [[Marking the years|DR]] by the [[wizard]] [[Lucan Greenharrow]] and the clockmaker [[Saborn Rendel]]. Using the former's [[magic]] and the latter's clockmaking skill, the guild made beautiful and precise water clocks
+
+Lucan's true purpose for founding the Guild was to pursue knowledge he had gained during his time at the [[Host Tower of the Arcane|Hosttower of the Arcane]] in [[Luskan]], having discovered tendrils of magic connecting the sea toward [[Gauntlgrym|somewhere southeast of that city]].
+
+At some point, certain high ranking members of the Waterclock Guild came to be affiliated with the [[Cult of the Dragon]].
+
+The Guild collapsed sometime following the [[Spellplague]], although some of its artisans survived and eventually escape Neverwinter as [[Ruining|refugees]]. By the late 15 century DR, some longer-lived surviving members (namely [[Dwarf|dwarves]] and [[gnome]]s) began returning to Neverwinter to seek old water clocks of the Guild in hopes of rediscovering lost construction techniques. They also hoped to once again make use of the Waterclock Guild's Crypts to bury master water clock makers who had been denied that honor.
+
+1. Members
+Notable members included the founders (Lucan Greenharrow and Saborn Rendel) as well as Romani Monini, a high-ranking member of the Cult of the Dragon, and Enki the Carver, author of *[[The Clockmaker's Lament]]*.

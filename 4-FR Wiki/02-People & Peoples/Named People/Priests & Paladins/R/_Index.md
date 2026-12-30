@@ -1,0 +1,88 @@
+﻿---
+obsidianUIMode: preview
+cssclasses:
+  - ttrpg-index
+  - fr-atlas-index
+atlas_section: true
+---
+
+# Priests & Paladins: R
+
+Back to [[Priests & Paladins|Priests & Paladins]]
+
+## Notes
+
+**71 entries**
+
+- [[Raanaghaun Cormrael]]
+- [[Rachel Arren]]
+- [[Raerele Aronthan]]
+- [[Ragrath Deathclaw]]
+- [[Rakaxalorth]]
+- [[Ralgorax]]
+- [[Ramadayah bint Kolos]]
+- [[Raman bin Alurah]]
+- [[Ramedar]]
+- [[Ramtharage Druin]]
+- [[Ranach]]
+- [[Randal Whytstone]]
+- [[Randers]]
+- [[Randolph dul Umast]]
+- [[Rangrim]]
+- [[Rarendon]]
+- [[Rashad]]
+- [[Rathal Evanara]]
+- [[Raulauvin Oregh]]
+- [[Raven Sommersrace]]
+- [[Ravu Jhuristhen]]
+- [[Rayphus Goodtree]]
+- [[Raztan]]
+- [[Read thoughts]]
+- [[Realms of War]]
+- [[Rebekkah Darklyte]]
+- [[Recken]]
+- [[Redinald Rascalin]]
+- [[Reindeer hooves]]
+- [[Relias Blackseed]]
+- [[Renault Abrecht]]
+- [[Renfod]]
+- [[Reshresma]]
+- [[Respen Moongleam]]
+- [[Rethnor]]
+- [[Revered mother]]
+- [[Rewel Thunderstorm]]
+- [[Rex]]
+- [[Reynald de Chatillon]]
+- [[Rezlus]]
+- [[Rhaymon]]
+- [[Rhetegast Hawkwinter]]
+- [[Rhodhan]]
+- [[Rhytella]]
+- [[Rian Liurandel]]
+- [[Ridimere Cordwin]]
+- [[Righteous brand]]
+- [[Rilaunyr]]
+- [[Rilimbraun]]
+- [[Rilrae Zolond]]
+- [[Rite of Pain and Purity]]
+- [[Rite of Respect]]
+- [[Rivalen Tanthul]]
+- [[Roanmara Neirdre]]
+- [[Rockbottom]]
+- [[Rolivar Brimbruir]]
+- [[Rontal Qirattar]]
+- [[Roond Asmyrk]]
+- [[Rorrina Stoneshaft]]
+- [[Rowaan Vrinn]]
+- [[Rowan Silvercrown]]
+- [[Ruben Armand St. James II]]
+- [[Ruckert]]
+- [[Rulisqer]]
+- [[Rumeltocey]]
+- [[Rurumil]]
+- [[Rusk]]
+- [[Ruthard Fourl]]
+- [[Ruvaen]]
+- [[Rydah]]
+- [[The Remembrance]]
+

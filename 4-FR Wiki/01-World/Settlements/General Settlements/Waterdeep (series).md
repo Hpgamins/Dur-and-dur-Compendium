@@ -1,0 +1,30 @@
+---
+title: "Waterdeep (series)"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Waterdeep_(series)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Waterdeep (series)
+
+- Waterdeep*** (or ***Ed Greenwood Presents Waterdeep***) is a series of six stand-alone novels, each written by a different author, that takes place in the city of [[Waterdeep]] in [[1479 DR]], the year in which the fourth edition of the [[Forgotten Realms]] takes place. Forgotten Realms creator [[Ed Greenwood]] oversaw the project.
+
+1. Books in the series
+{| class="wikitable"
+!Month and Year!!Title!!Author!!Pages!!ISBN
+|-
+|align="center"|September 2008||*[[Blackstaff Tower (novel)|Blackstaff Tower]]*||[[Steven E. Schend]]||305||align="center"|ISBN 978-0-7869-4913-7
+|-
+|align="center"|August 2008||*[[Mistshore (novel)|Mistshore]]*||[[Jaleigh Johnson]]||320||align="center"|ISBN 978-0-7869-4966-3
+|-
+|align="center"|April 2009||*[[Downshadow (novel)|Downshadow]]*||[[Erik Scott de Bie]]||309||align="center"|ISBN 978-0-7869-5128-4
+|-
+|align="center"|June 2009||*[[City of the Dead (novel)|City of the Dead]]*||[[Rosemary Jones]]||320||align="center"|ISBN 978-0-7869-5129-1
+|-
+|align="center"|February 2010||*[[The God Catcher]]*||[[Erin M. Evans]]||352 ||align="center"|ISBN 978-0-7869-5486-5
+|-
+|align="center"|June 2010||*[[Circle of Skulls (novel)|Circle of Skulls]]*||[[James P. Davis]]||352||align="center"|ISBN 978-0-7869-5485-8
+|-
+|}

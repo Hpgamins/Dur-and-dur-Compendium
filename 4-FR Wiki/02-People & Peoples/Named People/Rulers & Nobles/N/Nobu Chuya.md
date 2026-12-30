@@ -1,0 +1,15 @@
+---
+title: "Nobu Chuya"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Nobu_Chuya"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Nobu Chuya
+
+- Nobu Chuya** was a [[wakadoshiyori]] inspector in [[Wa]] around [[1357 DR]].
+
+1. History
+Chuya was an administrator of the Karo in [[Jasuga]] but his math skills so impressed the [[Category-Shoguns|shogun]] that he was promoted to the wakadoshiyori council despite his young age. In time, he became the chief inspector of public works. However, Chuya was a corrupt individual, always accepting bribes and he had a lucrative business as a loan shark. Usually he spent all his free time in [[Semmishi]] where no vice was too indecent for his enjoyment.

@@ -1,0 +1,40 @@
+---
+title: "Haxkhun"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Haxkhun"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Haxkhun
+
+> [!infobox|right]+
+> # Haxkhun
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | City |
+> | **Region** | Chukei Plains, [[Plain of Horses]] |
+> | **Government** | Dual tribal autocracy |
+> | **Population** | [[Yitriq Rukku]] |
+> | **Races** | [[Human]] ([[Fankiang]]) |
+> | **Languages** | [[Chuchian]] (Fankiang dialect) |
+
+- Haxkhun** was a small city in the [[Plain of Horses]] of northwestern [[Kara-Tur]] or the northeastern [[Hordelands]]. It was a home of the [[Fankiang]] tribe.
+
+1. Geography
+It stood just between the dry steppelands of the [[Plain of Horses|Chukei Plains]] and the eastern edge of the [[Chigidi Mountains]]. Roads led south into the mountains and the cities of [[Li-Raz]] and [[Jugicha]]. Given its position, it experienced extremes of weather, with summer temperatures rising past  and winter temperatures descending below , and rarely over  of rain. It was buffeted by strong winds throughout the year, which caused sandstorms that limited visibility to about  or more.
+
+1. Activities
+The city served primarily as a military outpost for Li-Raz, another Fankiang city deeper in the Chigidi Mountains. Haxkhun was the first line of defense against any attack on the Fankiang from the north or west. However, it depended entirely on Li-Raz for supplies and services.
+
+Yitriq Rukku held and competed in weekly horse-wrestling contests in the central district. In these, the aim was to wrestle one's horse to the ground before the other. However, these were blatantly fixed to eliminate opponents and dissidents, as well as fatten Rukku's ego. First, he selected his opponents, posting their names only the day before a match. If that person refused to compete, then his family was executed. If that person lost, then he was executed. And since Rukku had his horse made lame before each match, he never lost.
+
+1. Relations
+As a result of its division, Haxkhun had a highly fractious society, with feuding between the eastern and western sections and even civil wars. These varied from skirmishes that lasted no more than a day to vicious conflicts drawn out over a number of weeks. Typically, the Fankiang leaders at Li-Raz let the people of Haxkhun simply fight amongst themselves, but if it got out of hand they dispatched their own soldiers to quell them.
+
+Moreover, although they were both of the Fankiang tribe, the people of Li-Raz looked down on the people of Haxkhun, who were resentful of their subordinate, second-class status.
+
+1. Notable Inhabitants
+- [[Yitriq Rukku]], tyrannical *qaghan* of Haxkhun

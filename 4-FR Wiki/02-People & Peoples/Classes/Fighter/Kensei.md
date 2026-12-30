@@ -1,0 +1,17 @@
+---
+title: "Kensei"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Kensei"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Kensei
+
+- Kensei**, sometimes called **kensai**, were [[fighter]]s trained in an ancient school of martial fighting that refined the skills of an individual warrior in their weapon of choice. These fighters, as a result, often became unrivaled amongst all other warriors as the master of their chosen weapon, whatever it may be. In [[Shou Lung]], these fighters were called ***chujen*** ("master").
+
+1. Abilities
+Kensei were trained to refine their skills in a particular melee weapon of their choice and were often incredibly disciplined as a result, recovering from would-be failures easily. When wielding their weapon of choice kensei exhibited an uncanny amount of control and finesse, striking deadly accurate blows. However, in spite of this strength of focus kensei could, and sometimes did, choose an alternative weapon, though they lost the benefits of their training until re-accustoming themselves to the new weapon through meditation, rest, and training.
+
+The [[Category-Exploits|exploit]]s of a kensei were incredibly deadly, particularly when the kensei used their weapon of choice. *Masterstroke* allowed a kensei to strike with both improved accuracy and doubled lethality, while *weaponsoul dance* allowed the kensei to strike several targets, knocking each prone with deadly force. The kensei's control of their weapon even extended to defensive purposes, allowing them to deflect deadly attacks.

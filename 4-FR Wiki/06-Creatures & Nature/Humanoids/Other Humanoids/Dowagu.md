@@ -1,0 +1,31 @@
+---
+title: "Dowagu"
+category: Humanoids
+source_url: "https://forgottenrealms.fandom.com/wiki/Dowagu"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - humans
+---
+# Dowagu
+
+- Dowagu** were a race of wicked creatures that served Raja [[Ambuchar Devayam]] in the [[Hordelands]].
+
+1. Description
+A dowagu's lower body resembled that of a large [[snake]]. The hide covering their tails was exceptionaly thick. Their torso resembled that of a [[human]] with two pairs of arms and leathery wings sprouting from the back. Horns protruded from their gaunt faces. One pair rose from the dowagu's forehead, while another pair jutted from its upper jaw like tusks. All dowagu were completely black. Their beady eyes were blue and resembled stars in the night sky.
+
+These creatures were only visible under the light of a full moon or light from a magical light source. Otherwise they resembled dark shadows.
+
+1. Combat
+Since they were usually under strict orders from Ambuchar, dowage rarely engaged in combat unless forced to do so. However, they were fearsome killers when it was required. A dowagu wielded a melee weapon effectively in each of its four hands and usually attacked with all of them at the same time. They could also strike with their tail which would cause anyone struck to flee in *[[fear]]*.
+
+Anything touching a dowagu with bare skin, or struck by the dowagu's tail, suffered chilling physical harm that also sapped their strength permanently. A dowagu could wrap their tail around a victim to continue to drain their strength.
+
+A dowagu was constantly surrounded by a  sphere of *[[silence]]*. They could cause magical *[[darkness]]* over a  radius at will. Dowagu had access to a variety of [[wizard]] [[spell]]s from the school of [[illusion]] that they could cast on a daily basis. A dowagu could only be physically harmed while they were illuminated by a magical light source, otherwise any attack would simply pass straight through their body.
+
+1. Society
+Dowagu were usually found alone in remote locations. One of their tasks was to mark individuals with the [[Stamp of Tan Chin]] which caused a victim to march to [[Solon]] upon their death to join Ambuchar's army as a [[zombie]].
+
+1. History
+The six dowagu that existed were created by Ambuchar Devayam. If one was destroyed Ambuchar would create another to replace it using his dark [[magic]].
+

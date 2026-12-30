@@ -1,0 +1,34 @@
+---
+title: "Tyranthraxus"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Tyranthraxus"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Tyranthraxus
+
+- Tyranthraxus**, also called the *Possessing Spirit* and the *Flamed One*, was a malign entity who stole control over the bodies of others to further its wicked goals. He was said to have been one of the [[Seven Lost Gods]] forced long ago to bow before [[Bane]]. Some sages have identified him as a type of [[yugoloth]]
+
+1. Relationships
+Tyranthraxus's enemies included [[Shal Desanea|Shal Bal]], [[Ren o' the Blade]], and [[Tarl Desanea]].
+
+1. History
+Some sages have said that Tyranthraxus ruled over a large swathe of land consisting of the [[Moonsea]] region and northern [[Cormanthor]] in an unknown time before the [[Dalelands]] were settled by [[human]]s. He had 3 lairs during this time: One in the [[Dragonspine Mountains]], one in what is now [[Yûlash]] and one in what is now [[Phlan]]. He came into frequent conflict with the elves of Cormanthor and was also known by the [[ogre]]s of [[Thar]]. He was driven out of Yûlash by followers of [[Moander]] wielding the *Gauntlets of Moander* and his rule was ended by someone wearing the *Helm of the Dragon* (which showed his true form when he was in possession of someone) and the *Blade of Lathander*, a holy sword said to have been forged specifically to slay him. Over the years, many tales of possessing spirits have been told but it is impossible to determine which, if any, actually involved Tyranthraxus. 
+
+The oldest of these legends of Tyranthraxus were those of the [[ogre]]s (once known as the beast-men) of [[Thar]]. While temporarily bodiless, he was imprisoned by one Baron Schodt in a vial of shining water which sank beneath the depths of [[Lake Longreach]].
+
+At some point (possibly before the conquest of Barze), Bane (and likely his comrades [[Bhaal]] and [[Myrkul]]) apparently encountered Tyranthraxus during their quest for immortality and forced the Flamed One into servitude. For 50 years however, the barrier formed by the [[Moonsea]] and the forces of [[Zhentil Keep]] kept him from expanding any further. Then he was caught by surprise when Phlan began to be recolonized by humans. Tyranthraxus' rule over Phlan was challenged by the adventurers Shal Bal, Ren o' the Blade, and Tarl Desanea. When it looked like he would be destroyed, Tyranthraxus entered a different body and dove into the *pool*, using its magic to teleport away.
+
+Emerging from another *pool of radiance*, he found himself in the ruins of [[Myth Drannor]] 17 years later. Here he quickly established himself as a dominant force over the [[baatezu]] and other evil creatures inhabiting the city through a mixture of diplomacy, strategic possessions and playing the various factions against each other. He learned from his new subordinates how to better manipulate these *pools* and used the one he'd entered the city from to erect a magical barrier over the city, barring entry in or out.
+
+Later in the year, Tyranthraxus intercepted some members of the [[Fire Knives]] guild along with a small group of Moander-worshipers fleeing north from [[Westgate]] who told the tale of a woman named [[Alias]], branded by their masters and a few others with magical blue tattoos called [[Azure Bonds]] which forced her to do their will. Although Alias managed to break free, Tyranthraxus saw an opportunity to further his own goals by placing these brands on a group of adventurers similar to those that managed to defeat him in Phlan. He gathered the cultists, Fire Knives, a renegade [[Red Wizards of Thay|Red Wizard]] of [[Thay]] and a group of [[Zhentarim]] mages then captured a party of sellswords to inscribe the Azure Bonds onto. Each faction gave the party a compulsion but none realised that it was possible for the group to resist them.
+
+Unfortunately, the adventurers proved more resourceful at breaking the Azure Bonds than fulfilling their compulsions and with the help of [[Elminster]] to open a hole in the barrier surrounding Myth Drannor, used the *Gauntlets of Moander*, *Helm of the Dragon*, and *Blade of Lathander* to defeat Tyranthraxus in his lair.
+
+Though Tyranthraxus was thought to be dead, he had apparently survived defeat once more by retreating back through the *pool of radiance* that brought him to Myth Drannor but was not heard from again, kept in stasis by the *pool*, until [[1489 DR]]. A meteor strike in Kraunun's Crater in the Moonsea region created a new *pool of radiance* from which Tyranthraxus emerged, quickly possessing a [[stone giant]] shaman. Using the influence afforded to him by such a body, Tyranthraxus came to dominate the Burning Banner orc tribe and decided to offer his army's services to the dragon [[Vorgansharax]] when the wyrm's agents came to claim the power of the *pool*. His true plan however, was to possess Vorgansharax.
+
+Whether Tyranthraxus was ultimately defeated or not was unclear - but Vorgansharax was noted to have started asking questions about the Moonsea region that he should've already known the answers to, after the dragon's agents brought a sample of the *pool* at Kraunan's Crater to him.
+
+Around [[1492 DR]] Tyranthraxus had managed to subtly possess the [[Green dragon]], without Vorgansharax noticing to be enthralled by the evil spirit.

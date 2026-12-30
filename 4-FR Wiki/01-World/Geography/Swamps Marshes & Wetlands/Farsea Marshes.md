@@ -1,0 +1,46 @@
+---
+title: "Farsea Marshes"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Farsea_Marshes"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Farsea Marshes
+
+> [!infobox|right]+
+> # Farsea Marshes
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Marsh |
+> | **Races** | [[Human]]s ([[Marsh Drover]]s), [[bullywug]]s, [[troll]]s, [[lizardfolk]] |
+> | **Religion** | [[Selûne]] |
+> | **Also known as** | Farsea Marsh |
+
+The **Farsea Marshes**, also referred to as the **Farsea Marsh**,
+
+1. Description
+   1. Climate
+Both the summer and winter months were particularly harsh on the residents of the marshes. The land grew dry and even hardened over during the summer, and freezing temperatures in the winter caused the water to freeze over and become largely unnavigable. 
+
+Wolover's Keep was located about  west of the Farsea Marshes.
+
+   1. Geographical Features
+The [[Tun River]] originated in the marsh, flowed south towards the [[Dragonmere]]. Both the river and the marsh would flood during heavy rains,
+
+   1. Flora & Fauna
+A variety of wild animals could be found in the marshes, including: a variety of small mammals like [[weasel]]s, [[otter]]s, [[beaver]]s, and [[mountain lion]]s; [[Category-Birds|bird]]s including ducks, egrets, and [[heron]]s; and massive centipedes. After the rotational shift of [[Toril]] in the , the water level of Farsea Lake dropped, causing it's shores to become marshy. Insects bred uncontrolled among the remaining stagnant water, and as the weather became warmer and drier in the following decades, the entire lake became merely a wetland.
+
+This wetland eventually joined with the [[Tun Marshes|Marsh of Tun]] some time after the [[Spellplague]] in the late 14 century [[Marking the years|DR]], to form the [[Farsea Swamp]].
+
+1. Rumors & Legends
+According to 14 century [[Bard]]s, the ancient realm that predated the marshes were the realms of two city-states that were each governed by a pair of lovers, whose romance turned sour. It was said that they each poisoned the land of the other, under the advice of an old crone, who was in fact the goddess [[Talona]].
+
+1. Inhabitants
+Perhaps the most well-known of the marsh's inhabitants were the [[Marsh Drover]]s, an welcoming people whose ancestors hailed from ancient kingdom of [[Anauria]]. They dwelled in small villages and lived off the land, herding groups of domesticated [[catoblepas]].
+
+The marsh was home to a particularly devious [[black dragon]] that was referred to as Forgrimmorithal.
+
+A variety of monstrous and deadly creatures could be found in the Farsea Marshes, including [[troll]]s, [[bullywug]]s, [[giant frog]]s, [[lizardfolk]], and several types of [[hydra]]s. It was believed that no less than two [[gulguthydra]] made their lairs within the wetlands, as of the late 14 century [[Marking the years|DR]]. Reports stated that they were followed by a number of [[gazer]]s, a form of [[Beholder|beholderkin]].

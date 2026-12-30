@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiWebhook",
-      "LiShieldEllipsis",
-      "FasUser",
-      "LiBookmarkOff",
-      "LiBookOpenText"
+      "LiPen",
+      "LiPersonStanding",
+      "LiBox",
+      "LiBookText",
+      "LiWrench"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -35,58 +35,29 @@
     "useInternalPlugins": false
   },
   "Kompendium/test.md": "FasUser",
-  "World Lore/Races": {
-    "iconName": "RaMuscleFat",
-    "iconColor": "#971500"
-  },
-  "World Lore/History": {
-    "iconName": "LiScroll",
-    "iconColor": "#f18d00"
-  },
-  "World Lore/Cities": "RaCapitol",
   "Maps/World map/Current map.md": {
     "iconName": "LiMap",
     "iconColor": "#85ea6d"
   },
-  "Maps": {
-    "iconName": "LiMap",
-    "iconColor": "#85ea6d"
-  },
+  "Maps": "LiMap",
   "Maps/Cheshire/Cheshire.md": {
-    "iconName": "LiMountain",
-    "iconColor": "#bbdaa4"
-  },
-  "World Lore": "LiHistory",
-  "World Lore/Region": {
     "iconName": "LiMountain",
     "iconColor": "#bbdaa4"
   },
   "example-vault/Monsters": "RaMonsterSkull",
   "example-vault/Spells": "LiWand",
-  "World Lore/Resource": "LiPickaxe",
-  "World Lore/Towns": "LiBuilding2",
-  "World Lore/Weapons": {
-    "iconName": "LiSword",
-    "iconColor": "#4a80f5"
-  },
-  "World Lore/Setting": "LiSunset",
-  "World Lore/Society": "LiHatGlasses",
-  "World Lore/Politics": "LiNewspaper",
-  "World Lore/Planets": "LiCircle",
-  "World Lore/Locations": "LiLandPlot",
-  "World Lore/Laws": "LiBook",
-  "World Lore/Landmarks": "LiLandmark",
-  "World Lore/Culture": "LiMusic2",
-  "World Lore/Continents": "RaMineWagon",
-  "World Lore/Characters": "RaMuscleUp",
-  "Players": "RaPlayerKing",
-  "Characters": "RaPlayer",
-  "example-vault": "LiFileWarning",
-  "Homebrew": "LiPenBox",
   "Idea's for the world -Work in progress stuff-": "LiQuestionMarkGlyph",
   "Implemented Idea's": "LiLaptopMinimalCheck",
-  "Note Making Resources": "LiShovel",
-  "StoryLine": "LiBookOpenText",
   "Unfinished Lore": "LiBookmarkOff",
-  "D&D Character Sheet": "LiShieldEllipsis"
+  "1-Party/Players": "RaPlayerKing",
+  "0-Scratch Notes": "LiNotebook",
+  "0-The DMs Codex Starter Vault Tutorial": "LiHelpingHand",
+  "1-DM Toolkit": "LiToolbox",
+  "1-Party": "LiGroup",
+  "2-Session Journals": "RaBook",
+  "2-World": "LiGlobe",
+  "3-Mechanics": "LiWrench",
+  "4-FR Wiki": "LiBookText",
+  "5-Resources": "LiBox",
+  "Homebrew": "LiPen"
 }

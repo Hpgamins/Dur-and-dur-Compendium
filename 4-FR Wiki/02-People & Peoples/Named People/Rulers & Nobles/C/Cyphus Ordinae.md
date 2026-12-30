@@ -1,0 +1,20 @@
+---
+title: "Cyphus Ordinae"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Cyphus_Ordinae"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Cyphus Ordinae
+
+- Cyphus Ordinae** was a [[v2 test/NIA SHADOWDASH]] of the pacifist [[Guarded Mind Order]] in the late 14 century [[Marking the years|DR]].
+
+1. Description
+Cyphus Ordinae zealously followed the strict laws of his monastic order. He appeared to be fully [[human]] at first glance, but his [[Half-elf|half-elven]] nature became apparent upon close examination. Cyphus had a careworn face of a person who suffered hardships throughout his life. Despite it, he was a friendly man who smiled when meeting strangers and meditated when faced with hardships or danger.
+
+1. History
+In [[Calendar of Harptos|Kythorn]] of the , the City of Splendors became once again endangered by the [[drow]] menace from the [[Undermountain]]. The [[Masked Lord]]s determined that the danger was coming from [[Undermountain]], and [[Durnan]], the proprietor of the [[Yawning Portal]], put out a call for adventurers willing to traverse the mega-dungeon and route the evil within.
+
+Cyphus recorded the deaths of several prominent Waterdhavians at the hands of drow assassins and was sent to the Yawning Portal by his order as an observer to witness the descent into the drow den. The Guarded Mind Order was interested in documenting the drow, studying their tactics, and recording information about the dreaded [[Underdark]]. Being a pacifist order of scribes, Cyphus Ordinae refused to participate in the expedition nor participated in the battle that raged when the drow from Undermountain broke into Durnan's establishment and slaughtered some of the adventurers gathered there.

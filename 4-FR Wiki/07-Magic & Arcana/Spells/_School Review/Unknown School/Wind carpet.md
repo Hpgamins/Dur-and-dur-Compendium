@@ -1,0 +1,22 @@
+---
+title: "Wind carpet"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Wind_carpet"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Wind carpet
+
+- Wind carpet*** was a [[spell]] unique to [[Zakhara]], the Land of Fate.
+
+1. Effects
+This spell allowed the caster, or someone they touched, to command a flying carpet created from a glowing magical force. Casters who commanded more magical might could create larger carpets compared to weaker [[wizard]]s. Their carpets could also carry far more weight.
+
+The carpet flew through the air quickly and deftly but was susceptible to normal and magical damage. A *[[dispel magic]]* spell would instantly destroy it. The carpet flew smoothly, allowing delicate functions such as spellcasting to be performed by the primary controller during travel. The controller remained firmly planted to the carpet even if they were flying upside down. However, any inanimate objects, or other occupants that were not held or tied down could fall off.
+
+Only someone touched by the caster could command the carpet.
+
+1. Components
+This spell required a scrap of woven cloth to cast.

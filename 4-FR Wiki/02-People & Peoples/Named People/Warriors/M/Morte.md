@@ -1,0 +1,27 @@
+---
+title: "Morte"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Morte"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Morte
+
+- Mortimer "Morte" Rictusgrin** was a [[fighter]] who, after greatly betraying the [[Nameless One]] and being condemned to exist in the form of a floating skull, became a planar traveler and guide.
+
+1. Description
+Morte's entire body comprised a [[3-Mechanics/CLI/bestiary/humanoid/humanoid]] floating skull, with two, pale-blue eyes sending a piercing gaze from its sockets. He hovered approximately  above the ground. It was unclear what force allowed him to stay within the air and move around (something that he himself did not know). His skull and teeth were very tough, and he was able to propel himself through the air with enough force to make him a durable and a formidable foe.
+
+1. Relationships
+Morte had a long and painful relationship with the Nameless One. As he was responsible for the death of his first incarnation and potentially for the curse that plagued him, he felt extremely guilty and wanted to make it up to him in any way possible. Because of this, he would stick with the Nameless One for many years and assist him however he could no matter what, even if the current incarnation would treat him poorly. Likewise, whenever a new incarnation came to be, Morte was usually the first one to greet it once it gained it's consciousness. 
+
+1. History
+Not much was known about his life before transformation into a sentient skull. Morte himself knew very little about that period, as most of his memories were wiped following his death. It is certain, however, that he lied to the Nameless One in a heinous way that possibly led to his first death, and could even have been the one to direct him to [[Ravel Puzzlewell]], thus indirectly being responsible for the Nameless One's curse.
+
+Morte's transformation occurred after his death, when his soul was embedded within the [[Pillar of Skulls]] as a punishment for his sins. He was later found and pulled out of the Pillar by the Practical Incarnation of the Nameless One. Upon seeing him, Morte involuntarily felt an intense guilt, which led him to believe that he'd betrayed the Nameless One in the past, despite not being able to recall the details. Because of this, Morte ended up becoming his companion, as a means to pay him back for the wrongdoings he had committed.
+
+The Practical Incarnation eventually found out what Morte had done to him and had a [[Tattoo]] drawn on his back that said "Don't trust the skull" as a warning for his future selves. Morte omitted this detail when assisting future incarnations, in hopes that he could earn his trust and help the Nameless One regain his mortality before he found out about the tattoo.
+
+Eventually, the Nameless One succeeded in his quest, and Morte was freed from his self-imposed servitude. Afterwards, he decided to become a full-time planar traveler and guide within the city of [[Sigil]], happily lending his expertise and knowledge of the planes for a favor or some coin.

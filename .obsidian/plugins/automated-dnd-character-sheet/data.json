@@ -1,8 +1,8 @@
 {
   "dataFolder": "D&D Character Sheet/Character Data",
-  "characterFolder": "Characters",
+  "characterFolder": "1-Party/Character Sheets",
   "generatedContentRoots": [
-    "Homebrew"
+    "3-Mechanics"
   ],
   "showSrdCharacterChoices": true,
   "sheetTextSize": "default",

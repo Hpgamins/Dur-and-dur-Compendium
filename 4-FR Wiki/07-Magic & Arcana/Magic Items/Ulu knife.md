@@ -1,0 +1,18 @@
+---
+title: "Ulu knife"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Ulu_knife"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Ulu knife
+
+An **ulu knife**, or simply **ulu**, was a variety of [[knife]] and a versatile tool used in [[Icewind Dale]].
+
+1. Description
+An ulu was a small blade sized to be used with one hand. It had a handle in the center, sometimes made of [[scrimshaw]], with a blade affixed to it in a half-moon shape. The knife was used by rocking it back and forth, easily cutting through whatever it was used on.
+
+1. History
+As of the late 1480s [[Marking the years|DR]], ulu knives were commonly used across the [[Ten Towns]] of Icewind Dale, and were often considered to be useful trinkets.

@@ -1,0 +1,22 @@
+---
+title: "Unholy blight"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Unholy_blight"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Unholy blight
+
+- Unholy blight*** was a [[divine magic|divine]] [[evocation]] spell unique to the [[evil domain]] that damaged [[Good]]-aligned creatures.
+
+1. Effects
+Upon casting, a cloying miasma of cold and greasy darkness spread around a point determined by the caster in a radius of 20 feet (6.1 meters). The point of origin was determined by the caster and could be anywhere within 100 feet or more depending on the caster's skill.
+
+This darkness caused harm to any creature depending on its philosophical orientation: the full effect to those of good, no effect on evil creatures, and only partially effective on those in between.
+
+First, physical damage was suffered. This damage was about doubly more dangerous to good creatures than neutral ones and when it came down to good [[outsider]]s, the lethality was double that of normal good creatures. Furthermore, good creatures suffered a sickening effect for a time, that made follow-up attacks more dangerous to them. The damage could be softened and good creatures could also protect themselves against the debilitating effect when they showed a strong will.
+
+1. Components
+This spell required only verbal and somatic components.

@@ -1,0 +1,21 @@
+---
+title: "Valem"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Valem"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Valem
+
+- Valem** was a [[Church of Talona|Talonite]] troll active in the [[Trollbark Forest]] during the late 14 century [[Marking the years|DR]].
+
+1. History
+After losing his clan to tribal battles and sickness, and eating his own dead tribemates, Valem received a vision from [[Talona]]. She pretended that she was the one who gave trolls their strength, toughness and regenerative abilities, and announced that she had picked Valem as her speaker among the trolls&mdash;an unrefined lie, but good enough to fool a dumb troll anyway.
+
+After having part of his mind awakened by the goddess and being taught her dogma, Valem roamed the [[Troll Hills]] and the Trollbark Forest, trying to convert existing tribes to his newfound faith. This endeavor turned out to be fruitless as most trolls didn't care about religion, and the few tribes containing an [[adept]] were reluctant to changing their chosen deity. Talona didn't care, though: in her eyes Valem was a simple experiment, and a clever way to annoy [[Vaprak]].
+
+Valem tried to spread diseases among the tribes he visited, with the hope that curing them afterwards would help bring them to his side. Unfortunately the wake of diseases following him convinced most tribes that he was bad luck.
+
+During the , Valem crossed the path of a priest in possession of a copy of the "[[Treasure of the Golden Hills]]", a gnomish [[holy book]]. He killed and ate the priest, and despite being unable to read he choose to keep the book as he liked its pretty pictures.

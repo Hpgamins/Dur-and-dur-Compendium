@@ -1,0 +1,21 @@
+---
+title: "Esmerandanna"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Esmerandanna"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Esmerandanna
+
+- Esmerandanna**, known as the **Resplendent Queen** and the **Daul of Thard**, was a [[Dragon aging|great wyrm]] [[emerald dragon]] who laired in [[Emerald Crater]] among the [[Peaks of Flame]] in [[Chult]].
+
+1. History
+Esmerandanna made her lair within the Emerald Crater shortly after the eruption of the volcano in the . She lived there ever since.
+
+Esmerandanna was something of a sage and she took a keen interest in the traditions and history of the [[Wild dwarf|wild dwarves]], who wandered the surrounding jungles. Although at first she feared they would only desire to steal her hoard, with the customary emerald dragon paranoia, this gradually faded over the centuries and was replaced with a firm friendship with the various priests of their god, [[Thard Harr]], the Lord of the Jungle Deeps. Esmerandanna even accepted them storing their most sacred [[Runestone]]s within her lair and under her protection.
+
+Thus, the Emerald Crater, or Morndin Vertesplendarrorn to the wild dwarves, remained one of their most sacred sites, rather than abandoning it in a generation or so as was their habit. They returned often to worship Thard, make their carvings, and leave them in the care of their guardian dragon, whom they held in their mythology to be the daughter, or *[[Dwarvish dictionary|daul]]*, of Thard Harr.
+
+She was known to still be alive after the [[Rage of Dragons|Dracorage]] in the .

@@ -1,0 +1,15 @@
+---
+title: "Orlarrakh"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Orlarrakh"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Orlarrakh
+
+- Orlarrakh**, also known as **The Green Duchess**, was the ruler of the [[Dusk Ports]] in [[Laerakond]] as of [[1479 DR]]. She was a vassal of [[Melauthaur]], the ruler of [[Melabrauth]].
+
+1. Personality
+Orlarrakh was known for not forgetting any slight against her. After visiting the cities of the Dusk Ports, it was normal that its inhabitants had to elect a new ruler. She was also cruel and enjoyed eating the inhabitants of her lands.

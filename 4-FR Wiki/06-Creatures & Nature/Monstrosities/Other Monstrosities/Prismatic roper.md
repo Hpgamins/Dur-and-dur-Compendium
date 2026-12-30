@@ -1,0 +1,33 @@
+﻿---
+title: "Prismatic roper"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Prismatic_roper"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Prismatic roper
+
+- Prismatic ropers** were bizarre[[3-Mechanics/CLI/bestiary/aberration/aberration]]]s that loosely resembled true [[roper]]s.
+
+1. Description
+Prismatic ropers were said to resemble fleshy trees some  tall, with four primary tentacles extending from the top. The mouth was located between the tentacles' bases. These creatures could change their skin color at will, allowing them to either near-perfectly camouflage their form or produce a mesmerizing, multicolored display. An adult prismatic roper weighed about .
+
+1. Behavior
+These creatures were only semi-intelligent and were primarily focused on hunting food. They had no inherent malevolence despite their bizarre nature.
+
+1. Abilities
+Prismatic ropers possessed both [[darkvision]] and [[tremorsense]]. They were adept at hiding, but when visible could change colors rapidly in a hypnotic display that fascinated any creature that could see it (blind creatures, naturally, were unaffected). They had only a single innate spell-like ability, the capability to replicate *[[color spray]]* thrice each day. Lastly, prismatic ropers secreted a paralyzing [[Poison|venom]] along their four tentacles.
+
+1. Combat
+Prismatic ropers were patient hunters that relied on their hypnotic display to draw prey to them, before using their venom to disable said prey and then constricting it with their tentacles. It used *color spray* on groups once they were within reach (which was as much as ). However, if a prismatic roper was approached by a larger or much more numerous group, then it would remain hidden unless a creature came too close.
+
+1. Ecology
+Native to deep underground areas, prismatic ropers often nested near well-traveled paths through the caves, making them hazards to many Underdark communities. They primarily preyed on small subterranean animals, but were not unwilling to attack humanoids if the opportunity presented itself. Slow when walking but lightning-quick with their tentacles, prismatic ropers were recorded to live alone, in pairs, or in nests of up to twelve individuals. They communicated with each other by rapidly changing color; they did not understand nor speak any language.
+
+In [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Faerûn|Faerûn]], prismatic ropers were recorded to live in the [[Upperdark]] around the Deep Reach.
+
+1. History
+Some sages thought that prismatic ropers had first been created to guard the Vault of Conjured Madness and had spread from there.
+

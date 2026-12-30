@@ -1,0 +1,15 @@
+---
+title: "Sohang Gitse"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Sohang_Gitse"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Sohang Gitse
+
+- Sohang Gitse** was a gambler and a [[yakuza]] in [[Shou Lung]].
+
+1. History
+In [[1358 DR]], at the [[komite]] in Suijeng, Sohang Gitse took bets on any and all contests in the tournament. Although technically a criminal, he was scrupulously honest about the gambling he managed. Sohang had a vast network of informants to help him set odds for each fight. He had gathered a great deal information on specific fighters, judges, and the tournament in general, which he would share with anyone for a price.

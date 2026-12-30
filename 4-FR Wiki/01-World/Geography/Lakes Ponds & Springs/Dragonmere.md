@@ -1,0 +1,23 @@
+---
+title: "Dragonmere"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Dragonmere"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Dragonmere
+
+> [!infobox|right]+
+> # Dragonmere
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Lake |
+> | **Region** | [[Interior Faerûn]] |
+> | **Also known as** | Lake of Dragons |
+
+The **Dragonmere** (also known as the **Lake of Dragons**) was a lake on the [[Dragon Coast]] at the western edge of the [[Sea of Fallen Stars]]. [[Cormyr]] and [[Sembia]] were on the northern part of this lake, with the [[Dragon Coast]] along the south.
+
+The Dragonmere was almost 100 miles from north to south at its widest point. As of [[1372 DR]], at its narrowest point it was ten miles wide, with [[Westgate]] to the south, and [[Urmlaspyr]] to the north.

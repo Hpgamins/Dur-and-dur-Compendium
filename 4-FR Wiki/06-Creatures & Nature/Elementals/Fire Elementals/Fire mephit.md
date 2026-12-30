@@ -1,0 +1,35 @@
+﻿---
+title: "Fire mephit"
+category: Elementals
+source_url: "https://forgottenrealms.fandom.com/wiki/Fire_mephit"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Fire mephit
+
+A **fire mephit** was a [[mephit]] from the [[Elemental Plane of Fire]].
+
+1. Description
+Fire mephits had red bodies that were streaked in black. These miniature devils were surrounded in flames (or flame auras), and halos of fire covered their wings.
+
+Their wings were sometimes said to be bat-like, and they sometimes had fake facial hair, such as mustaches and goatees.
+
+1. Personality
+They were proud of their heritage, and believed themselves superior to creatures that weren't fire-based. Fire mephits indulged in torturing such creatures. As well as more serious forms of interaction, these mephits were very mischievous and natural pranksters.
+
+1. Combat
+Mephits attacked with their claws, which also burned foes, due to the flames surrounding their bodies. They could also blast flames at enemies at close range, as well as [[heat metal]]. Such mephits regenerated quickly, but only if they didn't take damage from cold- or psychic-based attacks. Due to their nature, they didn't take any damage from fire-based attacks.
+
+As well as their own fire-based attacks, they could also cast *[[Magic missile]]*, as well as *[[gate|gating]]* in other mephits. Unlike most mephits, which only spawned in their own type or similar types, fire mephits could gate in [[steam mephit|steam]], [[smoke mephit|smoke]], and [[magma mephit|magma]] mephits, as well as their own type.
+
+1. Society
+   1. Homelands
+Such mephits were usually found in the [[Elemental planes]], such as its home plane and the [[Fountains of Creation]]. Otherwise, they inhabited areas that had burnt out of control, or areas with natural blazes, such as volcanoes and forest fires.
+   1. Relationships
+Fire mephits were sometimes used by humanoids to light [[cigar]]s or heat forges.
+
+1. Notable Fire Mephits
+- [[Dimwold]]
+

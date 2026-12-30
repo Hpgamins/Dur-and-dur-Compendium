@@ -1,0 +1,16 @@
+---
+cssclasses:
+- json5e-item
+tags:
+- ttrpg-cli/compendium/src/5e/srd-5-1
+- ttrpg-cli/item/gear/
+---
+
+# Diplomat's Pack
+*Container*
+
+- **Cost**: 39 gp
+
+Includes a chest, 2 cases for maps and scrolls, a set of fine clothes, a bottle of ink, an ink pen, a lamp, 2 flasks of oil, 5 sheets of paper, a vial of perfume, sealing wax, and soap.
+
+*Source: System Reference Document 5.1 (2014)*

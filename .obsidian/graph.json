@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "Category/",
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -17,6 +17,6 @@
   "repelStrength": 0,
   "linkStrength": 0.688571979186741,
   "linkDistance": 30,
-  "scale": 0.6316046762907302,
-  "close": true
+  "scale": 0.05932617187499825,
+  "close": false
 }

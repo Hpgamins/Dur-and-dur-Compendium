@@ -1,0 +1,27 @@
+---
+title: "Atonement"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Atonement"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Atonement
+
+- Atonement*** was an [[Abjuration]] spell that could restore status, alignment, or abilities to a being who suffered a loss due to misdeeds against their deity or alignment.
+
+1. Effects
+This spell could be used to alleviate a variety of moral and ethical ailments caused by acts contrary to the ethos of their class, religion, or profession, either good versus evil, law versus chaos, or both. It could also be used to grant an opportunity to shift alignment to that of the caster. Removing the onus of misdeeds required the subject to be truly repentant and have a strong desire to set things right. Often the caster of *atonement* would give the subject a task, penance, or *[[quest]]* to complete in order to prove the subject's commitment to change. In the most serious cases, a *[[Geas-Quest|geas]]* could be used.
+
+Possible applications for *atonement* included:
+- Reversing an [[alignment]] change due to a magical effect.
+- Restoring [[paladin]]hood to a knight that committed an evil act.
+- Regaining the favor of an angry [[deity]] by the intercession of another priest of the same religion.
+- Tempting or offering redemption to a creature to change their alignment to that of the caster.
+
+If the subject committed the misdeed unwittingly or while under some form of compulsion, then forgiveness was usually without great price (only material goods). But if the subject knowingly and intentionally committed a transgression, then the caster of *atonement* had to pay a price of life experience&mdash;all the more reason to use a *quest* or *gaes* to ensure the subject was truly repentant first. The older versions of this spell did not require such a price from the caster, but also did not absolve a subject from willful misdeeds nor allow a subject to change alignments.
+
+Casting time for the newer version of *atonement* was one hour; casting time for the older versions was 10 minutes. If used as an opportunity to change alignment to that of the caster, the subject had to be present for the entire ceremony and then make a choice to either switch alignments or not. Otherwise, the caster only had to touch the creature sometime during the casting of the spell.
+1. Components
+In addition to verbal and somatic components, the priest required his or her [[holy symbol]] or [[divine focus]] and a set of prayer beads, a prayer wheel, or a book of prayers and catechisms costing at least 500 gp. For the newer version of this spell, the caster lost some life experience when interceding with their deity on behalf of an offender who willfully and deliberately acted contrary to the tenets of their faith.

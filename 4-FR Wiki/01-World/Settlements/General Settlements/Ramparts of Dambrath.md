@@ -1,0 +1,28 @@
+---
+title: "Ramparts of Dambrath"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Ramparts_of_Dambrath"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Ramparts of Dambrath
+
+> [!infobox|right]+
+> # Ramparts of Dambrath
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Fortifications |
+> | **Region** | [[Hethar Peninsula]], [[Dambrath]] |
+
+The **Ramparts of Dambrath** were a series of fortified locations along the sharp cliffs of the [[Hethar Peninsula]] in southern [[Dambrath]].
+
+1. Description
+The Ramparts had two prominent strips. The first ran for 150 miles (241 km) to the west of the most narrow strip of the Hethar Peninsula. The second strip was 100 miles (161 km) long on the eastern side of the narrow portion of the peninsula.
+
+1. Activity
+Mounted soldiers patrolled the cliff faces, gazing out to sea for many miles for approaching enemies. All approaching vessels were reported through signal stations that were found every 10 miles (16 km) along the coast.
+
+The signal stations communicated magically with each other. This rapid communication allowed for quick assembly of appropriate fighting forces to meet any enemy landing.

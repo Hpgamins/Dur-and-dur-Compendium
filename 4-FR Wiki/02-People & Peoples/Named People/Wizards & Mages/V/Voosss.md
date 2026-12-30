@@ -1,0 +1,18 @@
+---
+title: "Voosss"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Voosss"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Voosss
+
+- Voosss** was a [[steam mephit]] [[sorcerer]] who lived with the steam mephit [[Bard]] [[Gorsshhh]] in a statue called the Steaming Demon. 
+
+1. Possessions
+Voosss and Gorsshhh had stolen some treasure from travelers. They stored it in a chamber hidden inside the Steaming Demon. 
+
+1. Activities
+Voosss and Gorsshhh manipulated the steam vent that the Steaming Demon was built around in order to produce steam on command. Every nine hours, the statue would appear be a steam-breathing demon. They used this fearful sight to scare travelers and rob them, choosing their targets carefully.

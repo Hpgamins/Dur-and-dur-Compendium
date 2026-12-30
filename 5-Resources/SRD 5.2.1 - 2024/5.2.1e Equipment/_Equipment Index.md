@@ -1,0 +1,10 @@
+# Equipment - SRD 5.2.1 (2024)
+
+- [Armour](Armour/_Armour%20Index.md) (12)
+- [Consumables](Consumables/_Consumables%20Index.md) (4)
+- [Containers](Containers/_Containers%20Index.md) (16)
+- [Gear](Gear/_Gear%20Index.md) (82)
+- [Packs](Packs/_Packs%20Index.md) (7)
+- [Shields](Shields/_Shields%20Index.md) (1)
+- [Tools](Tools/_Tools%20Index.md) (25)
+- [Weapons](Weapons/_Weapons%20Index.md) (38)

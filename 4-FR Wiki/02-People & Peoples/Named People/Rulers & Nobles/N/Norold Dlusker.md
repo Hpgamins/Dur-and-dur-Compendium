@@ -1,0 +1,26 @@
+---
+title: "Norold Dlusker"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Norold_Dlusker"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Norold Dlusker
+
+Lord **Norold Dlusker** was a [[Nobility of Baldur's Gate|patriar]] that lived in [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]] in the 15 century [[Marking the years|DR]].
+
+1. Description
+Norold was the patriarch of the disgraced [[Dlusker]] family.
+
+1. Activities
+This lord made his income from animal products. Specifically, his income came from a textile mill in the [[Baldur's Gate-Lower City|Lower City]], slaughterhouses in the [[Baldur's Gate-Outer City|Outer City]], and sheepfolds outside of Baldur's Gate. He sold his wares in [[Baldur's Gate-The Wide|the Wide]], close by the [[Beloved Ranger]] statue.
+
+1. Relationships
+Norold had both an older and younger sister. His older sister contracted [[Mummy rot]] and passed away, and his younger sister, Guinever, was happily married to a young noble of the [[Caldwell]] family. This left Norold without an heir.
+
+Dlusker had relations with the patriars of the Gate, as well as both the [[Flaming Fist]] and [[the Guild]]. The leader of the Guild, [[Astele Keene|Nine-Fingers]], under the name "Lady Keene", had been paying his stall fees for almost 4 years. Dlusker would, if necessary, lie about her identity and claim she was his accountant.
+
+1. History
+In the 15 century [[Marking the years|DR]], Norold and his family supported Duke [[Valarken]] prior to Valarken's failed coup. This caused him to become disgraced. His older sister mysteriously passed away, and her husband took most of Norold's wealth to [[Waterdeep]], leaving him poor and in severe debt. In [[1482 DR]], Dlusker was investigated by Duke [[Torlin Silvershield]] for his potential links with the Guild.

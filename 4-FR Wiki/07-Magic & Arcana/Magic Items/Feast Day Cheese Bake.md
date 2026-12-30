@@ -1,0 +1,24 @@
+---
+title: "Feast Day Cheese Bake"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Feast_Day_Cheese_Bake"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Feast Day Cheese Bake
+
+- Feast Day Cheese Bake** was a comfort food dish made with [[cheese]], vegetables, and [[pasta]], found in the [[Western Heartlands]] of [[Faerûn]] in the late 15 century [[Marking the years|DR]].
+
+1. Description
+The dish consisted of two recipes, one for the filling and the second one for the sauce. The filling was made using one diced [[onion]], quartered [[Fungus|mushroom]]s, diced [[red pepper]], a generous heaping of greens ([[spinach]], [[pea]]s, [[Zucchini|courgette]], or anything else in season), and diced and fried [[bacon]] or chorizo. Lastly, the recipe called for a generous amount of boiled pasta.
+
+The sauce was made with [[butter]], flour, [[Cormyr|Cormyte]] [[mustard]], [[milk]], aged [[cheddar]], and a fistful of [[bread]]crumbs.
+
+The cook was to cook onions in [[oil]] until softened, adding peppers and mushrooms in and sautéing them together, later stirring in meat and greens, while a pot of pasta was being boiled. Then, the sauce was made by melting butter in a saucepan and mixing with flour for one minute whilst on high flame. Next, the milk was whisked into the butter as well as grated cheese. When the pasta was cooked, it was strained and mixed into the cheese sauce alongside cooked vegetables and meat. The entire mass was then placed in a square stoneware dish with a floral pattern and baked, topped with breadcrumbs and more cheese. The dish was cooked until the top was golden and bubbling.
+
+[[Emmeline Hallowleaf]] suggested that unsalted pasta water could be bused to feed plants in ones garden.
+
+1. History
+In the , the recipe for Feast Day Cheese Bake was known to Emmeline Hallowleaf, the mother of [[Shadowheart]], one of the Absolute Adversaries. She may have had shared the recipe with her daughter following the conclusion of the [[Absolute crisis]] in [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]].

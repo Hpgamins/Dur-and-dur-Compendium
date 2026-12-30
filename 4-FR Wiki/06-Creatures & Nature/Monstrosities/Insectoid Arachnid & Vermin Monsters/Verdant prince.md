@@ -1,0 +1,43 @@
+﻿---
+title: "Verdant prince"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Verdant_prince"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Verdant prince
+
+- Verdant princes** were cruel[[3-Mechanics/CLI/bestiary/fey/fey]]] that enjoyed making bargains with those in need.
+
+1. Description
+Verdant princes were slender, muscular humanoids, always male, about  tall, but with a number of plant-like features. They had woody antlers, thorn-like spikes on their shoulders, [[lichen]] that grew on the forearms like [[bracer]]s, and a mane of green leaves in place of hair. Their eyes were green and glowed.
+
+1. Personality
+Verdant princes were usually cruel and tyrannical fey, living to fulfill their own desires. They cared nothing for their mothers and hated their fathers. They enjoyed making bargains that would lead to strife and anguish.
+
+Interestingly, the season a verdant prince was born in had some effect on their personality. Those born in spring were more chaotic and less cruel, while those born in winter were crueler and more likely to hold to their word.
+
+1. Abilities
+Verdant princes were fey, with the strengths and weaknesses that entailed: they were strong in [[magic]] but [[cold iron]] caused grave damage when used against them. They possessed a number of innate magical powers, including being able to [[disguise self|disguise themselves]] at will. Some verdant princes were known to become [[druid]]s.
+
+Verdant princes also possessed a special ability that aided their habit of making bargains. Called an oath bond, it was a magical binding on bargains made with the verdant prince. A verdant prince could only have one oath bond at a time, and the bargain had to involve an exchange of goods or services. If one party broke the bargain, then the wronged one was instantly aware of the oathbreaker's distance and direction (this did not extend across [[Cosmology|planes]]), and the oathbreaker would be sickened. Only a *[[wish]]* or *[[miracle]]* [[spell]] could break an oath bond, as well as death; the wronged party would be aware that the oath was ended but not how.
+
+1. Combat
+In combat, verdant princes preferred to rely on their spell-like abilities, but would use a [[quarterstaff]] in melee if necessary.
+
+1. Society
+Verdant princes were born to [[dryad]] or [[nymph]] mothers and verdant prince fathers. They were fully grown after a single season. Like some other fey, verdant princes were nearly immortal.
+   1. Diet
+These fey had dietary habits similar to those of a human, but only required about one-third of what a [[human]] would.
+   1. Homelands
+These fey were typically found in temperate forests.
+   1. Languages
+All verdant princes knew [[Common]], [[Druidic language|Druidic]], [[4-FR Wiki/02-People & Peoples/Languages/Elven language|Elven]], and [[Sylvan]].
+   1. Relationships
+Verdant princes would set themselves as rulers over other fey and plant creatures, using them as servants in their schemes to ensnare travelers, but also a servants and spies. Although cruel, they would make an effort to appear forgiving and magnanimous to their subjects. Nymphs, dryads, and [[satyr]]s were all known to fall under the sway of verdant princes.
+
+1. Notable Verdant Princes
+[[Witchthorn]], the ruler of the [[Kryptgarden Forest]], was a verdant prince.
+

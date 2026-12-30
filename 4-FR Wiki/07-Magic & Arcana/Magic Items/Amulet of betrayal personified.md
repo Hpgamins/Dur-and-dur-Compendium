@@ -1,0 +1,25 @@
+---
+title: "Amulet of betrayal personified"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Amulet_of_betrayal_personified"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Amulet of betrayal personified
+
+The ***amulet of betrayal personified*** was a powerful, yet [[curse]]d [[artifact]] that bestowed great powers upon its wearer.
+
+1. Description
+As its name suggested, the [[amulet]]'s creation was linked an individual who betrayed those closest to them. Their very souls had to be consumed by the amulet's crafter and molded together to form the artifact.
+
+It emitted the horrible shrieks of the souls that were claimed in its creation
+
+1. Powers
+The wearer of the *amulet of betrayal personified* was granted tremendous power, both physical and mental. However they were left more susceptible to a variety of magical spells, or other effects that inflicted non-physical harm.
+
+They gained immunity to [[negative energy]] but suffered tremendous damage from [[positive energy]], along with magic and weapons that were divine in nature.
+
+1. History
+It was believed that the [[Kalach-Cha]] was capable of creating this amulet, though it was unknown if they actually went through with it.

@@ -1,0 +1,20 @@
+---
+title: "Baergil"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Baergil"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Baergil
+
+- Baergil** was a family from [[Mistledale]], in the [[Dalelands]]. It had many members who were Captains of the [[Riders of Mistledale]].
+
+1. Members
+**[[Ellusk Baergil]] : 12th century Captain of the Riders of Mistledale.**
+**[[Angram Baergil]] (? – 1333 DR) : Father of Darrask Baergil.**
+**[[Baelaetha Baergil]] (? – 1337 DR) : Mother of Darrask Baergil.**
+**[[Athror Baergil]] (1301 – 1391 DR) : Older brother of Darrask Baergil.**
+**[[Darrask Baergil]] (1302 – 1358 DR) : Joined the Riders of Mistledale in 1321 DR, and rose through its ranks to become Captain. Later, became a war priest of [[Tempus]].**
+**[[Emrius Baergil]] : Became Captain of the Riders of Mistledale in 1477 DR. Descendant of Athror Baergil.**

@@ -1,0 +1,14 @@
+---
+title: "Kaa Mihnd"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Kaa_Mihnd"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Kaa Mihnd
+
+- Kaa Mihnd** was an inhabitant of a poor fishing village somewhere and sometime.
+
+According to an unconfirmed account by Kaa Mihnd, falling stars crashed into the village square one night, and the villagers used these to forge the magical [[katana]]s known as *[[Divine Fury]]*. Kaa Mihnd and the other villagers used these swords to rise up against their rich overlord and reclaim their ancestral land.

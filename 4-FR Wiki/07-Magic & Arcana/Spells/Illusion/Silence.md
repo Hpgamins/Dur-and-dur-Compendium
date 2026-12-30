@@ -1,0 +1,18 @@
+---
+title: "Silence"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Silence"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Silence
+
+- Silence** was an [[illusion]] spell that created an area where sound was negated.
+
+1. Effects
+Total silence enveloped an area 40 feet (12 meters) wide, centered on a target creature or object (in which the area would move with them) or a fixed location up to long distance away. An unwilling target creature could resist through force of will, as could magic items in their possession that made sound. Within this area, no sounds could be made or heard, nor could sound transmit through the area. It was impossible to speak or cast spells with verbal components, an approaching attacker could not be heard, and sonic- or language-based magics, like the spell *[[command]]*, the song of a [[harpy]], or a *[[horn of blasting]]*, might not function. It lasted at least three minutes, longer for more experienced casters.
+
+1. Components
+The spell required only [[Verbal component|verbal]] and [[Somatic component|somatic]] components.

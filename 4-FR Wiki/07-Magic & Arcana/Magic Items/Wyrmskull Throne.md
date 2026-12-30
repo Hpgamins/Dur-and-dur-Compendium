@@ -1,0 +1,21 @@
+---
+title: "Wyrmskull Throne"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Wyrmskull_Throne"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Wyrmskull Throne
+
+The **Wyrmskull Throne** was a throne made from the skulls of four [[Blue dragon|blue dragons]] slain by [[Taark Shanat]] around  to bring the [[Cloaker Wars]] to a victorious end for his [[dwarf|dwarves]]. It was believed that the throne was forged by [[Dumathoin]]'s hand.
+
+1. History
+The throne originally resided in [[Brightaxe Hall]] (originally the Rift of Dhalnadar), in the lair of the blue dragons. When Brightaxe Hall was abandoned during the Third Spider War around , the dwarves took the throne with them.
+
+In [[1360 DR]], a gang of pirates briefly recovered the Wyrmskull Throne in the Bay of Skulls near [[Hook Isle]], but then lost it again
+
+The Throne resurfaced around [[1370 DR]] in possession of the [[aquatic elf]] tyrant [[Gantar Kraok]]
+
+After an adventuring party took it away from the Gantar Kraok they sold it to [[storm giant]] queen [[Neri]] for a considerable fortune. She magically enlarged it and gave it as gift to her husband king [[Hekaton]].

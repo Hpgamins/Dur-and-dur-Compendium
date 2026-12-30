@@ -1,0 +1,22 @@
+---
+title: "Command monster"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Command_monster"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Command monster
+
+- Command monster*** was a [[divine magic|divine]] [[enchantment]] spell, similar to *[[command]]*, that forced one creature to obey a one-word order.
+
+1. Effects
+This spell was similar to the beginning level *command* spell but it did not require the caster to know a language understood by the target, was harder to resist, and it had greater range (60 yd/55 m) and duration.
+
+- Command monster* translated the command into whatever language or method of communication the target creature understood, as long as the creature had a modicum of intelligence (enough to understand the command). Only creatures with greater life experience than the caster or exceptionally high intelligence had a chance to resist this spell. The command had to be clear, concise, and unequivocal for the creature to understand and not misinterpret. The target obeyed the command to the best of its ability for a minimum of five minutes and even longer for more experienced casters. If the command put the life of the target creature in jeopardy, then it got a chance to resist the spell even if it normally would not be able to do so. Commands of "sleep" or "die" caused the target to fall unconscious for the duration of the spell.
+
+[[3-Mechanics/CLI/bestiary/undead/undead]] creatures were unaffected by this spell.
+
+1. Components
+There were no somatic or material components to this spell, only verbal, including the command word.

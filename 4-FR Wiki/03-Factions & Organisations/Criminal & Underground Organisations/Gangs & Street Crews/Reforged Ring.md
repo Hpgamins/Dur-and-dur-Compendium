@@ -1,0 +1,18 @@
+---
+title: "Reforged Ring"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Reforged_Ring"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Reforged Ring
+
+The **Reforged Ring** was, as of [[1479 DR]], a relatively new criminal gang in the town of [[Skullport]].
+
+1. Organization
+Members of the gang were initiated with a painful rite that involved branding the ring finger with a set of red-hot tongs.  The branding made it difficult for gang members to leave the gang since many people outside of Skullport understood the significance of the brand and wouldn't hesitate to attack [[World Lore/Laws/Slavery|slavers]].
+
+1. History
+The gang's name invoked the name of the [[Iron Ring]], a slaver gang that operated in Skullport in the 14th century DR.  The gang owned slave pens and warehouses throughout the town.  The gang was not very popular in Skullport and was despised by the Lowfellows who had a large number of slaves within their ranks.

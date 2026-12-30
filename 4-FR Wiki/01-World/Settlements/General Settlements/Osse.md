@@ -1,0 +1,20 @@
+---
+title: "Osse"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Osse"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Osse
+
+- Osse** was a continent on [[Toril]], located between [[Kara-Tur]] and [[Maztica]]. It lay between the [[Eastern Sea]] of Kara-Tur and the [[Patzcoatl|Western Ocean]] before Maztica, and north of the [[Southern Ocean]]. It was mysterious and little-known to [[Faerûn]].
+
+1. People
+The people of this land were known as the Osse, or Osslanders. An aboriginal people with an ancient culture, they had strong ties to their ancestors and to their land, and in touch with the natural world. They believed all things had spirits, from trees to rocks to the air itself. They venerated these natural spirits and the spirits of the ancestors alike.
+
+They gave rise to [[Shaman|spirit shaman]]s, shamanic priests who commanded the spirit world, and to [[Totemist]]s, who channeled the raw [[magic]] of nature spirits, in the form of [[incarnum]]. Spirit shamans went on quests to discover their path in life, to preserve nature, and to balance the spirit world. This walkabout could take these spirit shamans as far as the distant continent of [[Faerûn]].
+
+1. Notable Osslanders
+- [[Gunggari Ulmarra]]

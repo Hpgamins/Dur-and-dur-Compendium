@@ -1,0 +1,34 @@
+---
+title: "Fallen Giant Rift"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Fallen_Giant_Rift"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Fallen Giant Rift
+
+> [!infobox|right]+
+> # Fallen Giant Rift
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Rift |
+> | **Region** | The [[Plain of Standing Stones]], [[Anauroch]] |
+> | **Size** | ~3 mi. wide &times; ~24 mi. long |
+> | **Races** | [[Hill giant]]s |
+
+- Fallen Giant Rift** was a crack in the earth within the [[Plain of Standing Stones]] in [[Anauroch]].
+
+The rift was a crooked and branched canyon or ravine that stretched for nearly  miles and was more than three miles (five kilometers) wide in places. At a depth of several hundred feet (about a hundred meters), the floor of the rift was packed-down earth covered in thick [[grass]]es&mdash;a rare haven of life within the otherwise arid Plain of Standing Stones. Here lived long-horned antelope, sheep, and goats. A spring at one end of the rift provided water for the hidden valley, and this source of water fed several pools throughout the ravine.
+
+Gold veins were found in some of the caves within the rift.
+
+1. Inhabitants
+Living within caves in the rift walls overlooking the pools were [[Hill giant]]s. They would hurl large rocks down upon anyone coming to drink the water in their pools, and they kept the wild herd populations from growing out of control.
+
+The giants adorned themselves in necklaces made from skulls dipped in gold and polished.
+
+1. History
+Fallen Giant Rift received its name from an ancient battle there, where a group of [[Dwarf|dwarves]] felled a huge, forty-foot-tall giant in a bloody fight to the death.

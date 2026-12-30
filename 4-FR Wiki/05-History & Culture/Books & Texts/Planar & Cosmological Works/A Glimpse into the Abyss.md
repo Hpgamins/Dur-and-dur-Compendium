@@ -1,0 +1,14 @@
+---
+title: "A Glimpse into the Abyss"
+category: Fortresses & Ruins
+source_url: "https://forgottenrealms.fandom.com/wiki/A_Glimpse_into_the_Abyss"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - fortresses-and-ruins
+---
+# A Glimpse into the Abyss
+
+- A Glimpse into the Abyss*** was a book written by [[Tahyr yn Savras]], known as "the Mad Seer of [[Manshaka]]", and is presumed to be about the [[Abyss]]. It was written in two volumes in [[1322 DR]].
+
+A copy was kept in the great fortress-library of [[Candlekeep]] around [[1372 DR]].

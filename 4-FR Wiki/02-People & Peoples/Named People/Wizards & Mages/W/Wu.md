@@ -1,0 +1,22 @@
+---
+title: "Wu"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Wu"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Wu
+
+First Grandfather **Wu** was one of the seven [[lich]]es who created [[Crenshinibon]], and was later consumed by it.
+
+1. Description
+Wu was described to be a shadowy figure of extraordinary power. Even highly enchanted [[Category-Weapons|weapon]]s, such as [[Cracker and Whacker]], would not damage or even slightly affect the ancient lich.
+
+1. History
+Wu was the first [[Wizard|mage]] on a celestial world beyond [[Toril]]. He accidentally let loose a plague of [[magic]] upon this world, killing a billion inhabitants.
+
+In the , Crenshinibon, [[Hephaestus]], and [[Yharaskrik]] joined to become the [[Hephaestus|Ghost King]]. Around this time, the liches that made up Crenshinibon wandered [[Toril]]. First Grandfather Wu attacked [[Jarlaxle]] and [[Athrogate]], and to their dismay, he could not be damaged at all. Jarlaxle, out of other options, created an extra-dimensional pocket, which drew the lich into another dimension or plane. At this point, the fabric of the [[Prime Material plane]] was torn asunder. Extreme power was emitted from the spot, providing a grand view into the [[Astral Plane]], causing the two companions to float, defying gravity. Gradually, the planar tear diminished, and Wu was gone.
+
+Later that year, the news that Wu had disappeared from the Prime Material Plane reached the [[Hephaestus|Ghost King]]. The triumvirate believed the conflict must have resulted in the death of Jarlaxle.

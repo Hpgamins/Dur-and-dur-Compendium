@@ -1,0 +1,18 @@
+---
+title: "Kronus Seven Scars"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Kronus_Seven_Scars"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Kronus Seven Scars
+
+- Kronus Seven Scars** was a ranking member of the Order of the One Light, a cult that worshiped *[[Crenshinibon]]* in the mid–14 century [[Marking the years|DR]].
+
+1. Powers
+Like other cultists, Kronus Seven Scars consumed shards of *[[Tenebrous Creed|black ice]]* created by *Crenshinibon*. The evil substance changed their bodies and gave them magical abilities, but also tainted their minds and made them hear the "whispers" from the crystal. Kronus used *[[curse]]ing* magics against his opponents and *[[teleport]]ed* away from harm. His other abilities included charged blast of dark magics and focused beams. He also could encase himself in an *ice tomb* that temporarily made the cultist immune to all cold damage and immediately froze anyone foolish enough to approach Kronus.
+
+1. History
+In the , after the war against [[Akar Kessell]] was over, many entities attacked [[Icewind Dale]], all searching for *Crenshinibon*. The Order of the One Light was among those malevolent groups. Kronus Seven Scars, was among the cultists who used their dark magics to raise Akar Kessell as a powerful spell-casting undead on the [[Spine of the World (disambiguation)|Spine of the World]].

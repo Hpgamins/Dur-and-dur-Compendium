@@ -1,16 +1,5 @@
 {
-  "players": [
-    {
-      "note": null,
-      "path": null,
-      "name": "Test",
-      "ac": 10,
-      "hp": 12,
-      "level": 1,
-      "modifier": 1,
-      "player": true
-    }
-  ],
+  "players": [],
   "parties": [],
   "defaultParty": null,
   "statuses": [
@@ -109,31 +98,7 @@
   "playerMarker": "default",
   "monsterMarker": "default",
   "state": {
-    "creatures": [
-      {
-        "name": "Test",
-        "initiative": 11,
-        "manualOrder": 0,
-        "static": false,
-        "modifier": 1,
-        "hp": 12,
-        "currentMaxHP": 12,
-        "ac": 10,
-        "currentAC": 10,
-        "note": null,
-        "path": null,
-        "id": "ID_493908f8e9ba",
-        "currentHP": 12,
-        "tempHP": 0,
-        "status": [],
-        "enabled": true,
-        "level": 1,
-        "player": true,
-        "active": true,
-        "hidden": false,
-        "friendly": false
-      }
-    ],
+    "creatures": [],
     "state": true,
     "name": null,
     "round": 1,

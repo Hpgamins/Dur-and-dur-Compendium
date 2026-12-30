@@ -1,0 +1,21 @@
+---
+title: "Leather Market"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Leather_Market"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Leather Market
+
+The **Leather Market** was a semi-annual fair held in the spring and fall seasons in [[Duirtanal]], [[Semphar]].
+
+1. Activities
+Each Leather Market was held for one week at a time. During this period merchants from all over the [[Hordelands]] and [[East Faerûn|eastern Faerûn]] gathered to examine and trade fine goods made from leather. The fabulous [[Duir leather]] was always a highlight.
+
+Prices during the Leather Market were posted daily by the Tanner's Guild of Duirtanal. These prices were based upon sales from the previous day.
+
+The Leather Market also attracted traders of wool, livestock, and edible products such as coffee. Additionally, entertainers flocked here to amuse the large crowds.
+
+Due to the mass influx of people attracted by the Leather Market, extra guards were posted to ensure that everyone behaved. The cost for the added security was billed to the Tanner's Guild.

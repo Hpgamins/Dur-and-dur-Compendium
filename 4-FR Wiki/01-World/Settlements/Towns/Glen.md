@@ -1,0 +1,40 @@
+---
+title: "Glen"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Glen"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Glen
+
+> [!infobox|right]+
+> # Glen
+> ###### Details
+> | | |
+> |---|---|
+> | **Region** | [[Mistledale]], [[Dalelands]] |
+> | **Size** | Village |
+> | **Population** | 701 |
+> | **Races** | Dwarves ,  Some [[halfling]]s and [[human]]s |
+> | **Imports** | [[3-Mechanics/CLI/bestiary/dragon/dragon]] eggs |
+> | **Exports** | Mushrooms from the [[Underdark]] |
+
+- Glen** was a [[Dwarvish|dwarven]] "mining village" on the outskirts of the town of [[Ashabenford]], nestled in a small gorge south of the [[Moonsea Ride]] in the eastern region of [[Mistledale]]. Although Glen was known as a settlement meant for mining, and its industrial elevator that plunged into the tunnels of the [[Underdark]], it was renowned for its unique architecture, specialty items that could be traded within, and subterranean routes that led to other dwarven settlements.
+
+1. Description
+It was made up of stone-and-thatch cottages, connected by deeply sunken cobblestone streets. Elaborate gears and machinery were integrated into the town's construction to supplement unique feats of engineering to assist with the town's drainage, smithing endeavors, and cultivation of crops. 
+
+The buildings of Glen were seemingly single-story cottages, owing to the terrain on which the village was built, but actually were often three stories tall or more. The steeply sunken stone streets created the need for a system of elaborate drainage gutters to prevent flooding. Furthermore, the unique construction of the settlement called for the dwarven farmers to be inventive with their techniques to grow crops, which included cultivation on raised platforms, in tubs and cellars (the latter of which was especially for mushrooms), and within glass cases to offer protection from the cold during winter.
+
+Although it was known on the surface as a "deep mine", the subterranean tunnel beneath Glen was actually an entrance to the Underdark. These deep expanses led to the [[Long Road (Underdark)|Long Road]] and allowed the dwarves of Glen to trade with their kin from as far away as [[Dwarves' Deep (settlement)|Dwarves' Deep]] to the [[Great Rift]]. By the 1370s [[Marking the years|DR]], this secret had leaked into the general community of the Mistrans, which, if not for the dwarves' self-policing, would have been a major cause for concern for the Dalesfolk.
+
+1. Economy
+Glen's access to the Underdark allowed its residents to gather the largest, and most sumptuous mushrooms that could be found from any nearby town on the surface. This valuable export attracted dwarven merchants from far and wide to the small village. The dwarves of Glen often traded these for an extremely rare and even-more-valuable commodity, fertilized [[3-Mechanics/CLI/bestiary/dragon/dragon]] eggs. These eggs were kept in cool, deeply set cellars far under the surface of [[Toril]] to inhibit their gestation, and delay their hatching until they could be resold at a later date.
+
+The trade of dragon eggs was both extremely lucrative and particularly dangerous. Although they would often have to deal with the likes of members of the [[Cult of the Dragon]], they could earn up to 17,000 [[Currency|gp]] per egg.
+
+1. Notable locations
+- [[Dark Door]]: The only inn within Glen was well furnished but quite expensive.
+- Deep mine: This deep-plunging elevator connected the village of Glen with the labyrinthine network of tunnels of the Underdark.

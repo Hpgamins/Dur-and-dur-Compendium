@@ -1,0 +1,37 @@
+---
+title: "Ahskahala Durothil"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Ahskahala_Durothil"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Ahskahala Durothil
+
+- Ahskahala Durothil** was a legendary dragonrider in [[Evermeet]] in [[1367 DR]].
+  
+1. Activities
+Ahskahala unknown to many still lived in the island. She settled in the [[Eagle Hills]] among her beloved [[3-Mechanics/CLI/bestiary/dragon/dragon]]s. For most time she was in a state of constant [[reverie]] assisted by few elven servants and communicating with the [[Seldarine]]. Ashkahala was awoken only in time of great danger.
+
+1. History
+Ahskahala was born in [[145 DR]] at [[Semberholme]] in [[Cormanthor]].
+
+at one point Ahskahala joined the [[Akh'Velahr]] division of dragonriders, the Wing and Horn, and in time become the second-in-command.
+
+In [[398 DR]] during the Night Dragon's Attack five [[black dragon]]s and two [[Green dragon]]s attacked the [[mythal]] of [[Myth Drannor]]. All the Wing and Horn division was lead by their leader Lieutenant Itham to fight the evil dragons. The dragonriders won the battle but died Itham and three other dragonriders, one [[bronze dragon]] and half of [[hippogriff cavalry]]. Ashkahala become the new commander.
+
+During the [[Weeping War]] Ahskahala and her dragonriders fought the [[Army of Darkness]] in [[kythorn 11]]-[[Kythorn 13|13]] of [[714 DR]]. Ashkahala and her companion the [[Gold dragon]] Haklashara despite navy losses managed to destroy the magical Staff of the Windrider used by the [[mezzoloth]] General Nyzhink of the Imperious to enslaved some [[Wyvern|wyverns]], the mature black dragon Naxorlytaalsxar, and two wandering green dragons to act as air cavalry of the Army of Darkess. Quickly the black Naxor killed Nyzhink and tried to kill also [[Aulmpiter]]. However the Wing and Horn division had suffered too losses with only Ashkahala, two other dragonriders and five dragons alive. So [[Hachaam Selorn]] ordered them to retreat to the [[Elven Court]] to protect the evacuation of [[Myth Drannor]].
+ 
+Ahskahala relocated to Evermeet and gained great glory during the Green Island Dragonwar.
+
+1. Personality
+Ahskahala respected humans and was respected by her troops and her mounts.
+
+1. Relationship
+Ahskahala had loved her commander the [[human]] paladin Itham until his death in 398. After she became the new rider of the gold dragon Haklashara, the mount of Ithar.
+
+From that time Ahskahala mounted the gold dragon Haklashara The gold dragon Haklashara was still at her side in Evermeet.
+
+1. Possessions
+As leader of the Wing and Horn Ahskahala wielded the [[baneblades of Demron]] [[Morvian]]. she still possessed it in Evermeet.

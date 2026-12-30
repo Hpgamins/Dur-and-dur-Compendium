@@ -1,0 +1,33 @@
+{
+  "size": {
+    "w": 5250,
+    "h": 3488
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    "5-Resources/z_Assets/Maps/BaldursGate.webp"
+  ],
+  "overlays": [],
+  "activeBase": "5-Resources/z_Assets/Maps/BaldursGate.webp",
+  "measurement": {
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {},
+  "textLayers": []
+}

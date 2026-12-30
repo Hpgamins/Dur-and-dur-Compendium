@@ -1,0 +1,37 @@
+---
+title: "Quace"
+category: Flora
+source_url: "https://forgottenrealms.fandom.com/wiki/Quace"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Quace
+
+Plant
+| image         = 
+| caption       = 
+| name          = Quace
+| othernames    = 
+| nicknames     = 
+| type          = Fruit-bearing vine
+| location      = [[4-FR Wiki/01-World/Regions & Nations/Empires & Imperial Powers/South Faerûn\|South Faerûn]], [[4-FR Wiki/01-World/Regions & Nations/Regions Territories & Frontiers/Southeast Faerûn\|southeast Faerûn]][[Shining Sea]] coast
+
+1. Description
+Quace was a vine that preferred hilly terrain with plenty of sunlight and water. It would grow to cover most horizontal surfaces that it could easily reach. The leaves were broad with irregularly serrated edges and sprouted in clusters that shaded the fruit. as it turned completely green with slightly darker green veins. Mature fruit ranged in diameter from the size of a large [[human]]'s palm to head-sized, but rarely grew more than six inches (fifteen centimeters) tall.
+
+In times of drought, the leaves curled inward and turned yellow while the fruit shrunk and turned brown or dark purple. But quace was a hardy plant and both leaves and fruit would quickly return to health if water again became available before the plant died.
+
+1. Uses
+Cutting the fruit open revealed a thick, waxy rind that was quite tough and inedible surrounding a soft, green flesh with the consistency of jelly with a strong acidic taste. If crushed, a quace produced a good amount of syrup. Quace flesh could be eaten raw and was thirst-quenching, with a taste like sharp [[cheese]] with a sweet finish.
+
+In addition to being eaten raw, the edible flesh could be fried (usually still attached to the rind, which was then discarded), or [[pickle]]d to preserve it from spoiling. Quace absorbed the flavor of whatever [[oil]] and [[Spice|spices]] were used in frying. Pickled quace could be flavored in myriad ways, from sweet, to salty, to smoky, to savory.
+
+The vines of the quace plant were brittle enough to be broken by hand and therefore not appropriate as a substitute for [[rope]] or twine.
+
+1. Culture
+In the hills around [[Delzimmer]], quace was plentiful when in season and many poor folk and some children took handcarts and [[wheelbarrow]]s outside the city and returned within an hour or two with a full load of fruit. A brace of sixteen quace was called a "qrey" and typically sold for a [[Currency|copper piece]]. Half that amount was known as a "qro".
+
+Many people (about a third to a fourth of the adult population) in Delzimmer, particularly the elderly, had one or more secret recipes for cooking or pickling quace with unique flavors, from [[mint]]y sweet to smoked [[eel]] and everything in between. They would prepare these and sell them out of a window in their dwelling or to street vendors to resell elsewhere.
+

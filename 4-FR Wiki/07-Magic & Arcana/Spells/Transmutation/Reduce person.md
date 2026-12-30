@@ -1,0 +1,20 @@
+---
+title: "Reduce person"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Reduce_person"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Reduce person
+
+- Reduce person*** was a [[transmutation]] spell that was the counter to *[[Enlarge-reduce|enlarge person]]*. This was the only version that was considered a separate spell for the purposes of adding it to a [[spellbook]]&mdash;all others were considered facets of their corresponding *enlarge* spells. (See *[[Enlarge-reduce|enlarge or reduce person]]*.)
+
+1. Effects
+Unless the subject resisted, this spell instantly caused the target [[3-Mechanics/CLI/bestiary/humanoid/humanoid]] creature to shrink to half-size in all three dimensions and correspondingly weigh one-eighth of their original weight. This change generally made the target more dexterous and harder to hit, but also made them weaker and reduced their reach. All clothing, equipment, and carried items shrank proportionately, but any item that was dropped, thrown, or shot immediately returned to original size and weight upon leaving the *reduced* person's possession.
+
+A creature already under the influence of this or any other reduction spell was immune to another application of this or any other reduction spell. *Reduce person* countered and was countered by the transmutation version of *[[Enlarge-reduce|enlarge person]]*.
+
+1. Components
+In addition to [[Verbal component|verbal]] and [[Somatic component]]s, this spell required a pinch of powdered [[3-Mechanics/CLI/items/iron]] as a [[material component]].

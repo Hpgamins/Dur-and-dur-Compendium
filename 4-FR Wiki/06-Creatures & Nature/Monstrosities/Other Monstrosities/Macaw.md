@@ -1,0 +1,26 @@
+﻿---
+title: "Macaw"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Macaw"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Macaw
+
+- Macaw** was a species of a loud and brightly-colored [[parrot]] found in the jungles and hot humid forests in [[4-FR Wiki/01-World/Regions & Nations/Empires & Imperial Powers/South Faerûn|South Faerûn]] and on the continent of [[Maztica]]. Like other parrots, they had strong claws and beaks used for climbing and their toes allowed the birds to handle small objects.
+
+1. Ecology
+The macaw diet consisted of fruits, nuts, and a small quantity of meat. Their brightly colored feathers were used in the region's unique *[[pluma]]* magic. The more colorful the feather was, the more valuable it was to a pluma-user. Macaw plumage was gathered from birds caught by masterfully-crafted snares after the hunters quickly wrung their necks. These feathers were used by crafters to weave bright and brilliant macaw cloaks for Maztican nobles.
+
+- Pluma* spells of *[[bird charm II]]* could be used to tame and command Maztican birds, including macaws.
+
+   1. Habitats
+In the [[Shining South]], macaws and other parrots swarmed the [[Forest of Amtar]] in [[Dambrath]].
+
+Domesticated macaws could be found in the ancient city of [[Cursrah]] in the [[Calim Empire|Calim Caliphates]].
+
+1. History
+In the , a Maztican deity [[Qotal]] used talking macaws to guide his chosen [[cleric]] [[Erixitl]] during the period of war between the conquistadors of [[Amn]] and the men of the [[Maztica|True World]], corrupted by [[Lolth]]'s shadowy manipulations and the cruel god of war [[Zaltec]].
+

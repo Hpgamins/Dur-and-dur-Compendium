@@ -1,0 +1,21 @@
+---
+title: "Hajama"
+category: Deities & Religion
+source_url: "https://forgottenrealms.fandom.com/wiki/Hajama"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - deities-and-religion
+---
+# Hajama
+
+__NOTOC__
+
+   - Hajama** was the [[Zakhara]]n god of bravery. He was one of the [[Zakharan pantheon|eight Great Gods]] of the Land of Fate and encouraged his followers to never shy away from any opposition—be it in battle or other circumstances. His followers believed that it is better to try and fail than not to try at all, as even living through a defeat strengthens the spirit. Hajama's symbol was a featureless disc or none at all.
+
+In tales the god was described as a stocky man with a long, deeply black beard, who wore either a [[jellaba]] or [[lamellar]] armor the color of midnight. Like other Zakharan gods, he was above such concerns as alignment, as, it was said, "Bravery can be found in the most noble [[faris]] and the most black-hearted [[assassin]], and who is Hajama to turn his ear from either of them?"
+
+Hajama's faith was especially strong in regions bordering dangerous areas like deserts and mountains. It was on friendly terms with the faith of [[Najm]]. In the [[Cities of the Pantheon]], **Brave Hajama** was said to be the son of [[Kor]] and [[Najm]]'s twin.
+
+1. Temples
+- Main article: Category-Temples to Hajama*

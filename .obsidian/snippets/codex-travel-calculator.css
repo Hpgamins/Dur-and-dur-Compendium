@@ -1,0 +1,13 @@
+/* The DM’s Codex compact journey planner. */
+.markdown-preview-view.codex-travel-calculator { --file-line-width: 820px; }
+.workspace-leaf-content[data-type="markdown"] .markdown-preview-view.codex-travel-calculator :is(.metadata-container,.inline-title) { display: none !important; }
+.codex-travel-calculator h1 { font-size: 1.65em; margin: 0 0 12px; }
+.codex-travel-calculator h2 { font-size: 1.2em; margin: 22px 0 12px; }
+.codex-travel-calculator table { width: 100%; font-size: 1em; }
+.codex-travel-calculator :is(th,td) { padding: 7px 10px; vertical-align: middle; }
+.codex-travel-calculator :is(th,td):first-child { width: 34%; }
+.codex-travel-calculator input[type="number"] { width: 10ch; max-width: 100%; }
+.codex-travel-calculator .callout { background: transparent; border: 0; border-bottom: 1px solid var(--background-modifier-border); padding: 10px 0; margin: 0; box-shadow: none; }
+.codex-travel-calculator .callout-title { font-size: .95em; }
+.codex-travel-calculator .callout-content { font-size: .94em; line-height: 1.5; }
+.codex-travel-calculator .callout-content > :last-child { margin-bottom: 4px; }

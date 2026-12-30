@@ -1,0 +1,19 @@
+---
+title: "Riurmorn's Silks and Linens"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Riurmorn's_Silks_and_Linens"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Riurmorn's Silks and Linens
+
+> [!infobox|right]+
+> # Riurmorn's Silks and Linens
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Shop |
+
+- Riurmorn's Silks and Linens** was a shop in Moontassel that sold textiles imported from [[Sembia]] as well as [[silk]] from the east during the mid-to-late 14 century [[Marking the years|DR]]. The shop also sold carpets and [[linen]]s. One was able to get a good deal on carpets if they did not mind the bloodstains. The establishment was run by [[Riurmorn]], who was secretly an agent for the [[Cult of the Dragon]].

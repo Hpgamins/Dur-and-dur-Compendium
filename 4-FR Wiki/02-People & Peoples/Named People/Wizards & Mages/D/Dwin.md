@@ -1,0 +1,23 @@
+---
+title: "Dwin"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Dwin"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Dwin
+
+- Dwin** was an adventuring [[Cleric|priest]] of [[Tymora]] who traveled alongside famed [[Bard]] of [[Starmantle]] and author [[Adamar Session]] for a decade in the mid-to-late 14 century [[Marking the years|DR]]. as well as *[[flame strike]]* and the power to *[[turn undead]]*.
+
+1. Relationships
+For a Dwin was part of an adventuring group composed of friends in Starmantle. Besides Adamar, this included Anathet the [[fighter]] and Sarun the [[wizard]]. Dwin was among the group of friends that Adamar Session tried to convince to go adventuring on the island of [[Wavecrest]]. It took him quite some time to convince them that there was a reason to do so. Everyone they met would warn them that some kind of evil creature roamed the island, slaying man and beast alike. and guided their way through the channel. Dwin was amazed at the whole affair, having never witnessed such a thing before in her life. Meanwhile Adamar wondered to himself if Dwin attributed their lucky break to her goddess, Tymora, or some other power. Either way, he had a feeling that deities were surely watching them that day. It was for this reason why no new building permits had been issued there since the [[1340 DR|1340s DR]] and, consequently, all archived sales of homes on the island had outlandish prices attached.
+   1. Time in Alaghôn
+The adventuring company later followed Sarun to Alaghôn, capital city of [[Turmish]], just as it was a few months away from having a big election for the [[Turmish|Assembly of Stars]]. Luckily for Dwin and the rest of the group, Adamar learned that it was customary among the Vilhonese to paint small dots on one's forehead as an indication of one's level of learning.
+
+The adventuring company ended up spending several months in and around Alaghon, being there for much of the fall season and its grand festivals. Whilst there the [[Church of Tyr|Tyrran]] [[Denton Crimsguard]] tried to implore them to bring the Huntmaster [[Jaras Silverblood]] to justice, but they passed on the offer, feeling that they had better things to do. The grand festivals they got to participate in included the [[Feast of the Moon]], [[Highharvestide]], and the [[Reign of Misrule]]. When the latter&mdash;a festival unique to Turmish&mdash;was underway they were taken aback by the fighting that broke out in Alaghôn's streets. A burly man that Sarun had befriended previously lunged at their friend Adamar and gave him quite a thrashing, leaving the bard never wanting to experience the Reign of Misrule ever again.
+
+These guest houses would end up becoming the favored rest stops of Dwin and her friends. On one occasion they aided a homeowner by the name of Arshen in repairing damages to his guest house that a prior tenant had inflicted, working late into the night. Being an older gentleman, Arthen was grateful for the adventurers' help. As they all worked he regaled them with stories about Turmish guest houses. Whilst putting on a fresh coat of paint on a newly erected door frame, the old man grumbled about how vandals were always a problem that guest houses faced, but remarked that one simply couldn't let deteriorate as, "a guest house is the sign of a man's good nature in Turmish." [[Nonthal]], They would end up fighting over a dozen patrols of kobolds, as well as [[goblin]]s and [[orc]]s. However, the adventurers never found any large community of the creatures. Feeling ready to move on, they decided to travel west, leaving Turmish for the [[Shining Plains]]. they attended one of the annual remembrance vigils held at the [[Field of Tears|Hill of Memories]] by the [[Three Free Cities of the Shining Plains]] and the [[3-Mechanics/CLI/bestiary/humanoid/humanoid]] tribes of the Shining Plains. For the most part, their assembled leaders discussed necessities, things such as seasonal trade routes or reports of monsters, but they did bare witness to some tense moments between Chief [[Entawanata]] of [[Lheshayl]] and [[Kissikit'a]], representative of the [[Thri-kreen]] tribes of the [[Rushing Hills]].
+
+Over the next four months in the Shining Plains, they would to visit all three of the Free Cities, bear witness to the local Festival of the Hunt, received invitations to the [[Sun Festival]] after a public act of heroism. Wandering southward through the Chondalwood, they eventually stumbled upon the community of [[Elbulder]] in [[Sespech]].

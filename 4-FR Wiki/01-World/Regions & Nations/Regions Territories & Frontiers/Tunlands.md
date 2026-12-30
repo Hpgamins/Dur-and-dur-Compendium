@@ -1,0 +1,40 @@
+---
+title: "Tunlands"
+category: Regions & Nations
+source_url: "https://forgottenrealms.fandom.com/wiki/Tunlands"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - regions-and-nations
+---
+# Tunlands
+
+> [!infobox|right]+
+> # Tunlands
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Region |
+> | **Region** | [[Western Heartlands]], [[Faerûn]] |
+> | **Also known as** | Tun Plain, Plains of Tun, The God's Theater |
+
+The **Tunlands**, also known as the **Tun Plain**
+
+1. Description
+The Tunlands consisted largely of grassy steppes and large swathes of wetlands, The soil was largely considered too damp and marshy for farming, especially since the plains were often flooded by the [[Tun River]].
+
+1. Geography
+Bounded by the Sunset Mountains and [[Far Hills]] to the west, the Sunset Foothills to the north, the Storm Horns to the east, and Proskur to the south, which originated in the Farsea Marshes though this was largely a nominal claim by the Forest Kingdom as it exercised little direct control of the region. The closest thing to an organized government was the "bandit kingdom" of [[Thaalim Torchtower]], which per definition was a rather lawless affair. between [[5125 DR|-5125]] and . Although most of that ancient kingdom lay beneath the surface in the [[Underdark]], the dwarves maintained a number of surface holdings to raise livestock.
+
+[[Human]] settlement of the Tunlands stretched back to at least the 300s [[Marking the years|DR]]; King [[Thargreve Obarskyr the Greater|Thargreve the Greater]] of Cormyr ordered the construction of the fortress [[High Horn (hold)|High Horn]] to ward against both [[lizardfolk]] from the Tun marshes and "border raiders" from the plains.
+
+The [[Chessenta]]n [[3-Mechanics/CLI/classes/wizard]] Tashara of the Seven Skulls, notable for defeating the [[beholder]] lords of the Ring of Eyes, was annihilated by the [[deity]] [[Azuth]] in the Tunlands in the .
+
+   1. Betwixt the Zhents and Cormyr
+Over the course of the 14 century [[Marking the years|DR]], the [[Zhentarim]] began taking an interest in the Tunlands to challenge the authority of Cormyr. In the , Zhent forces led by [[Manshoon]] conquered [[Darkhold]] and killed the [[lich]]-queen [[Varalla]], who they claimed had terrorized the people of the Tunlands and the Far Hills with Cormyr turning a blind eye. Under the guise of maintaining safety in the region, the Zhentarim settled in Darkhold permanently. A major benefit of controlling the Tunlands was that it allowed the Zhentarim to create a "short cut" caravan route south of the [[Anauroch]], thereby linking [[Zhentil Keep]] with [[West Faerûn|western Faerûn]]. The major downside was the many lawless tribes inhabiting the area, especially the nomadic Tunlar people. As a security measure, Zhentarim forces used [[magic]] to discreetly slaughter many non-compliant locals. The Zhents also hired mercenaries from [[Calimshan]] and [[Tashluta]], the warlord Thaalim Torchtower united several Tunlar tribes to form a "bandit kingdom" to prey on caravans traveling through the Tunlands. Thaalim maintained spies in several nearby towns and cities to gather information about viable raiding targets.
+
+In time, the bandit activity in the Tunlands became untenable for Cormyrean authorities, and in [[Calendar of Harptos|Tarsakh]] of the , Cormyr began cracking down by increasing it patrols in the area, both from the [[Bridge of Fallen Men]] to the south and [[High Horn]] to the northeast. Cormyrean patrols attacked the Tunlar on several occasions, fomenting the ire of the local tribes against King [[Azoun Obarskyr IV|Azoun IV]]. Thaalim Torchtower lost his youngest son in one of these attacks and swore to exact personal vengeance against the Cormyrean monarch.
+
+1. Rumors & Legends
+Both the Tun Marsh and the Farsea Marshes were home to mysterious ruins, said to belong to one or several mysterious civilizations that preceded even the [[elf|elven]] kingdoms of antiquity. The ruins were supposedly made from glass as hard as steel, With little basis in fact, [[Bard]]s invented a story of the ancient Tunlands where two rivaling city-states fought each other in a magical war that ended in their mutual destruction and the poisoning of the land&mdash;both factions having been manipulated by [[Talona]]. On one occasion, a group of Drovers was attacked by a [[lich]] calling himself Nyrax, " Lord of the Eight Thrones", who demanded they "return what they had stolen". Fortunately, the lich was swiftly defeated. The combined weight of all these recurring incidents lent a good measure of credence to the idea that the Tunlands was haunted by the undead remnants of a long-vanished kingdom. The [[Chauntea]]n [[cleric]] Twick, who had visited the area and written about it extensively, dismissed these notions as misleading. Instead, he described the marshes of the Tunlands as verdant places filled with a rich array of flora and fauna.
+- The [[black dragon]] [[Skurge]] resided in the Marsh of Tun, though her domain also stretched below the surface to encompass the capital of ancient Oghrann, Araulurrin.

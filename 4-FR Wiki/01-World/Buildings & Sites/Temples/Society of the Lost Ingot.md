@@ -1,0 +1,28 @@
+---
+title: "Society of the Lost Ingot"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Society_of_the_Lost_Ingot"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Society of the Lost Ingot
+
+> [!infobox|right]+
+> # Society of the Lost Ingot
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Private club |
+
+The **Society of the Lost Ingot** was a private club for noble youths of [[Athkatla]], located in the city's rich [[Athkatla-Temple District|Temple District]].
+
+1. Location
+The Society of the Lost Ingot stood on Sarlannus Street, facing the home of collector Thammas Thoul across the street. The [[Crown Aflame]] theater stood on the same side of Sarlannus Street as the Society, just separated by a single building.
+
+1. Activities
+Only males born in Athkatla were allowed membership in the Society of the Lost Ingot. All of the club's young members were wealthy merchants who owned trading ships and fleets. The name of the "Lost Ingot" was inspired by one thing the cult's members had in common – they lost at least one merchant ship at sea. The Society of the Lost Ingot's meetings were dedicated to discussing social gatherings and investment discussions.
+
+1. History
+Before the city of Athkatla sacked temples and shrines of the Temple District in the , the building where the Society of the Lost Ingot was located was a temple to [[Ilmater]].

@@ -1,0 +1,49 @@
+---
+title: "Trail of Mists"
+category: Fortresses & Ruins
+source_url: "https://forgottenrealms.fandom.com/wiki/Trail_of_Mists"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - fortresses-and-ruins
+---
+# Trail of Mists
+
+The **Trail of Mists** was a secret *[[portal]]* network used by [[gnome]]s that stretched across [[Faerûn]].
+
+1. Notable Locations
+The Trail of Mists was connected to many sites all across western Faerûn, especially those where gnomes lived. Nexus points could be found in or near the following places:
+- Many locations throughout the [[High Forest]]
+- The [[Castle of Illusion]]
+- [[Glaurachyndaar|Myth Glaurach]]
+- The [[Citadel of the Mists]]
+- The ruins of [[Hellgate Keep]]
+- [[Dolblunde]]
+- [[Forharn]]
+- The [[Forgotten Forest]]
+- The [[Trollbark Forest]]
+- [[Stormpemhauder]]
+- [[Beldenshyn]]
+- The [[Trielta Hills]]
+- [[Hardbuckler]]
+- [[Tempus's Tears]]
+- [[Anga Vled]]
+- [[Skultan]]
+- The [[Friendly Arm]]
+- The taproom of the Thrashing Flail in [[Purskul]]
+- [[Elbencort]]
+- The [[Shinglefell Gnome Burrow]], the location of which was lost.
+- Many cities in [[west Faerûn]].
+
+1. Description
+The Trail of Mists was a network of linked nexus points that allowed travel through the [[Ethereal plane|Border Ethereal]] from point to point. A given nexus point was connected to as little as one or as many as twelve other points. Nexus points were invisible and difficult to detect even by magical means. To step through a nexus point, a traveler would need to envelop it in a [[Magic|magical]] [[illusion]] and pass a part of their body through it while carrying a specific type of [[Gem|gemstone]]. Different nexus points were known to require different gemstones. Upon entering the Trail, a mistwalker could travel unimpeded by beings from the [[Ethereal plane]] or obstructions on the [[Prime Material plane|material plane]]. Mistwalkers could cover many miles in an hour of travel along the Trail, and more intelligent creatures could travel at faster paces.
+
+1. History
+The Trail of Mists was founded around , when [[Elven high mage|High Mage]]s from the kingdom of [[Eaerlann]] helped gnome [[illusionist]]s create a system of portals to allow safe passage of escaped gnome slaves from [[Netheril]]. A part of the abandoned elven fortress that would become the [[Citadel of the Mists]] was given to the gnomes to use as a waypoint in the Trail.
+
+Around , a [[demon]] that was bound in the Citadel of the Mists escaped, and the gnomes abandoned it as a stop on the Trail.
+
+The famous gnome illusionist [[Fitzmilliyun Sparkledrim]] was one of many known to have extended the Trail.
+
+1. Rumors & Legends
+The [[Vault of the Sages|Keeper]] of the [[Vault of the Sages]] who annotated the gnome drinking song *[[Ga Nomes]]* as part of [[Mintiper's Chapbook]] speculated that it had been written by [[Mintiper Moonsilver]] as thanks to gnomes who had helped him and his [[Moonlight Men]] travel through the [[High Forest]] by the Trail.

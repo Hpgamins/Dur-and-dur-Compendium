@@ -1,0 +1,23 @@
+---
+title: "Chameleon key"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Chameleon_key"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Chameleon key
+
+- Chameleon keys*** were a variety of [[Item enchantment|enchanted]] keys that could mimic others, much like their namesake the [[chameleon]],
+
+1. Description
+These large, [[3-Mechanics/CLI/items/iron]] keys were mundane in appearance and measured  in length. Their only unusual characteristic was that they lacked teeth.
+
+1. Powers
+When pressed up against another key, a *chameleon key* would change its size and shape until it became an exact duplicate of the key it was pressed against. It would retain this form until it was pressed up against another key. However, upon the fourth key it was pressed against a *chameleon key* would lose its magical effect and become locked in that new form.
+
+- Chameleon keys* could also be made to duplicate the appearance of other enchanted keys, though they would not inherit that other key's magical properties. They could only open whatever locks that enchanted key could open, including magical locks.
+
+1. Notable Owners
+Most guilds in the Dalelands possessed one or more *chameleon keys*.

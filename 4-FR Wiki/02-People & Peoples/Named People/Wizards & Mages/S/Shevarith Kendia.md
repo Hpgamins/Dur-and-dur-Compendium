@@ -1,0 +1,36 @@
+---
+title: "Shevarith Kendia"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Shevarith_Kendia"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Shevarith Kendia
+
+- Shevarith Kendia** was a [[Rashemaar|Rashemi]] [[wizard]] and [[Adventurer]] who operated out of [[Waterdeep]] during the late 15 century [[Marking the years|DR]].
+
+1. Description
+The [[human]] wizard wore a hood over her auburn hair, and mainly dressed in white, and sometimes cyan and red. She often complimented this outfit with a mask, and its hood was often furred. She was said to show typical Rashemi pride, such as that of [[Minsc]].
+
+1. Personality
+Shevarith had been likened to the winds of Rashemen: she was a cold, stubborn, and driven spellcaster with something to prove. She threw herself into her studies of the [[Arcane magic|arcane]] with the goal of becoming a generalist, and sought to be ready for any challenge.
+
+1. Possessions
+Shevarith owned several magic items, such as the *[[Claws of the Owl]]* (her Rashemi magic boots), the *[[Mask of the Owl]]* (her enchanted face mask), a *[[ring of spell power]]*, an *[[abjurer's necklace]]*, a pair of *[[arcane dice]]*, and the *[[vial of revenge]]*, a powerful [[potion]] of her own creation. She possessed several *[[spellbook]]s* and arcane tomes, including her personal [[grimoire]].
+
+She was armed with [[Staff|staves]] and [[wand]]s. Some of the other weapons of choice for Shevarith were her *[[wand of the war mage]]*, *[[staff of icy touch]]*, green *[[ceremonial kris]]*, a *[[wand of lightning bolts]]*, and the *[[staff of fiery wrath]]* that once belonged to the [[Cult of the Eternal Flame]]. She was also gifted with the *[[Dagger of lasting memory]]*, the *[[seal of readiness]]*, and the *[[Winter's Mask]]* by [[Laeral Silverhand]].
+
+1. Abilities
+Shevarith's magic was inspired by her native Rashemen. She was a prolific maker of [[Item enchantment|enchanted items]] and a potent spellcaster. In combat, she released strange and surprisingly powerful spells with seemingly simple gestures, often leaving her enemies and allies alike in disbelief. She was known to prepare spells such as *[[darkness]]*, *[[disintegrate]]*, *[[fire storm]]*, *[[gust of wind]]*, *[[hold monster]]*, *[[Ice storm]]*, *[[lightning bolt]]*, *[[poison spray]]*, *[[power word, stun]]*, *[[ray of frost]]*, *[[scorching ray]]*, *[[shield]]*, *[[witch bolt]]*.
+
+1. Relationships
+She was known to work for Waterdeep's [[Lords of Waterdeep|Open Lord]], [[Laeral Silverhand]], and regarded as allies her adventuring companions: [[Halbenet Soladonel]], [[Naomlen Girdaur]], and [[Tommus Tallstep]]. She was at least loosely affiliated with the [[Wychlaran]].
+
+1. History
+As a young girl in [[Rashemen]], she once watched an [[owl]] paralyze its prey with fear using a terrifying screech. This resonated with her, and as an adult she adopted the symbol of the owl to remind her to command similar power over her foes.
+
+She later set out for Waterdeep to become an apprentice of the [[Blackstaff]], [[Vajra Safahr]]. However, she was too proud, and so did not ask Vajra directly. Instead, she wished to impress the archmage by helping Open Lord Laeral Silverhand's band of adventurers accomplish feats across the city and surrounding region, and hoped that this would gain her an invitation to become an apprentice of the Blackstaff. In service to Laeral, she and Halbenet Soladonel were among those who assaulted [[Sharpstone Keep]] to battle the threat of the [[Burntbone Horde]], an army of bandits that threatened the roads around Waterdeep.
+
+At some point she succeeded in gaining acceptance to [[Blackstaff Academy]], and was acknowledged by Vajra as one of her exceptional pupils.

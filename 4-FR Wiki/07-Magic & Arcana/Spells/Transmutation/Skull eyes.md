@@ -1,0 +1,22 @@
+---
+title: "Skull eyes"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Skull_eyes"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Skull eyes
+
+- Skull eyes*** was a [[transmutation]] spell available only to [[cleric]]s of [[Cyric]], the Prince of Lies. It was similar to the *[[eyebite]]* spell except it *[[Charm|charmed]]* or *[[confusion|confused]]* its targets.
+
+1. Effects
+This spell allowed the caster to perform gaze attacks on three or more victims, one at a time. The intended targets had to be alive (not [[3-Mechanics/CLI/bestiary/undead/undead]]), in sight, and within 45 ft (14 m). More experienced casters could extend the range and duration, allowing more time to attack more targets. Each victim got a chance to resist the magic of this spell and, if successful, suffer no ill effects.
+
+The caster could choose between a *charm* effect, very similar to the *[[Charm monster]]* spell, or a *[[confusion]]* effect for each victim in turn, until the spell duration expired or until no more targets were available, whichever came first.
+
+As a harmless but dramatic side-effect of this spell, the caster's eyes turned jet black with irises shaped like skulls.
+
+1. Components
+Only verbal and somatic components were required to cast this spell.

@@ -1,0 +1,21 @@
+---
+title: "Imperishable"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Imperishable"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Imperishable
+
+The **Imperishable** was an elite mamluk order who dedicated their lives to serving the [[Brotherhood of the True Flame]].
+
+1. Activities
+The primary goal of the Imperishable was defending the great fortress of [[Krak al-Mazhar]] from all enemies of the Brotherhood. The ranks were filled with slaves purchased as young children and indoctrinated throughout their lives to serve the Brotherhood. Upon reaching an age of retirement, if they survived that long, a mamluk of the Imperishable began training the younger mamluks of the order.
+
+1. Organization
+Unique among other mamluk orders who also tattooed their faces, the crimson tattoos of the Imperishable were actually special [[tattoo of power|tattoos of power]], granting them useful resistances to fire. Most of the members of the Imperishable dressed in red [[scale armor]] and white *[[aba]]s*. They wore yellow silk sashes over one shoulder.
+
+1. Base of Operations
+The Imperishable were based in the fortress of Krak al-Mazhar located somewhere in the [[Great Anvil]].

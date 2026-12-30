@@ -1,0 +1,17 @@
+---
+title: "Feston Bargewright"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Feston_Bargewright"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Feston Bargewright
+
+- Feston Bargewright** was an innkeeper and the founder of the settlement of [[Bargewright Inn]] within the [[Dessarin Valley]] in the mid-to-late 14 century [[Marking the years|DR]].
+
+1. History
+Once, he was the proprietor of a simple wayside inn standing alone atop a hill beside the ford. However, after numerous attacks from bandits and brigands, Feston elected to fortify the hill. This feat was accomplished with the help of several [[Waterdeep|Waterdhavian]] merchants whom Feston had encouraged to join him to share the costs. The Bargewright Inn sold a chilled green [[wine]] from [[Mintarn]]; given that it was an acquired taste, [[Volothamp Geddarm]] suspected Feston stocked it because he had a taste for it.
+
+He also chaired the Council of Directors that served as the local government.

@@ -1,0 +1,22 @@
+---
+title: "Mound of the Sleepless"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Mound_of_the_Sleepless"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Mound of the Sleepless
+
+> [!infobox|right]+
+> # Mound of the Sleepless
+> ###### Details
+> | | |
+> |---|---|
+> | **Region** | [[Aerilpar Forest]], [[Beastlands]] |
+> | **Also known as** | Aerilpar Mound |
+
+The **Aerilpar Mound**, also known as the **Mound of the Sleepless**, was a mysterious mound in the center of the [[Aerilpar Forest]] in the [[Shining South]].
+
+It was a location that radiated [[magic]]. The origins of its magical energy were unknown but no trees grew within the encircling walls and all the predatory animals of the forest kept away.

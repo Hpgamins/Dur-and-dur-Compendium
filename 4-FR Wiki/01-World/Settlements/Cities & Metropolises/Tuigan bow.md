@@ -1,0 +1,18 @@
+---
+title: "Tuigan bow"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Tuigan_bow"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Tuigan bow
+
+- Tuigan bows*** were [[Item enchantment|enchanted]] [[shortbow]]s crafted by the [[Tuigan]] people of the [[Hordelands|Endless Wastes]] steppes.
+
+1. Powers
+- Tuigan bows* were masterfully crafted specifically to accommodate mobile Tuigan [[horse]]back riders. The process of the bows creation was a closely guarded sacred, but these weapons possessed a *+1* enchantment and could be shot at a dazzling speed, thrice quicker than any ordinary shortbow.
+
+1. History
+- Tuigan bows* found their way into the hands of the inhabitants of the [[Sword Coast]] following the [[Grand Army of the Tuigan]] invasion of the . In the , one such bow was in the hands of the Beastmaster who worked in the illicit fighting pits in the [[Copper Coronet]] in the City of Coin, [[Athkatla]].

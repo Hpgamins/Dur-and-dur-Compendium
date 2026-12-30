@@ -1,0 +1,29 @@
+---
+title: "Alsapir's Rock"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Alsapir's_Rock"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Alsapir's Rock
+
+> [!infobox|right]+
+> # Alsapir's Rock
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Island |
+> | **Region** | [[Red Rocks]], [[Sea of Swords]] |
+
+- Alsapir's Rock** was a tiny island in the [[Red Rocks]] in the [[Sea of Swords]] of the [[Sword Coast North]]. Notably, it was once the lair of the [[copper dragon]] [[Tyrangal|Gaulauntyr]], called Glorytongue.
+
+1. Geography
+Part of the Red Rocks archipelago, it lay just north of [[Waterdeep]] and so near the coast and [[Mount Sar]] that it was rarely marked on [[map]]s and sea charts.
+
+1. Notable Locations
+On its western side was a many-branched sea cave carved out by the waves, with tidal waters flooding its entrance. Here was where Gaulauntyr had made her lair. Although she had moved away by [[1372 DR]], she left behind her food source—a captive [[deepspawn]] that produced [[boar]]s, [[deer]], [[rothé]], and sundry other prey animals to satisfy her appetite. Unfortunately, while the deepspawn kept birthing them, there was no food for them and no way out of the caves, so they simply starved and died.
+
+1. History
+It acquired its name after a fisherman called [[Alsapir]] met his death here when a storm smashed his boat against the rock.

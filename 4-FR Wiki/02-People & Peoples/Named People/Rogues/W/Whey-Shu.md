@@ -1,0 +1,33 @@
+---
+title: "Whey-Shu"
+category: Rogues
+source_url: "https://forgottenrealms.fandom.com/wiki/Whey-Shu"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rogues
+---
+# Whey-Shu
+
+- Whey-Shu** was a famous [[kenku]] [[v2 test/NIA SHADOWDASH]] of the [[Shadowdancer|Way of the Shadow]] who was active on the [[Sword Coast]] as of the late 15 century [[Marking the years|DR]]. "Whey-Shu" was not her actual name, but rather an approximation of the sound that she called herself: that of a soft slipper sliding across a wood floor.
+
+1. Personality
+Whey-Shu was calm and serene, even in the face of catastrophe. However, she was very inquisitive, and prone to take risks in pursuit of knowledge. She valued free thinking, quiet planning, and confident action. With her actions, she strove to be both subtle and powerful.
+
+In a fight, Whey-Shu studied her opponent and made a plan to defeat them as swiftly as possible. She cared about winning in the end even if it meant accepting defeat or retreat in the short term.
+
+She preferred foods that did not overwhelm her senses.
+
+1. Abilities
+Whey-Shu was a [[Shadowdancer]]. She possessed considerable power through her monastic training, including exceptional control over her *[[ki]]* and the ability to manipulate shadows. She could disappear into the darkness or teleport between shadows, both of which allowed her to disorient her opponents before striking quickly.
+
+1. History
+Whey-Shu was the youngest child in her family. When she was young, her flock was attacked by [[goblin]]s, sparking within her a lifelong hatred of such creatures. She and her parents were saved by [[dwarf|dwarven]] monks, and Whey-Shu was offered to the monastery as thanks. She was subsequently raised by the monks.
+
+Because she was unable to communicate easily with the dwarves owing to her kenku mimicry, Whey-Shu became little more than a servant in the dwarven monastery. Aside from cleaning, she also found herself copying sacred texts, which put her in a position to begin teaching herself the Way of the Shadow in secret each night. Her gift for mimicry and her perseverance meant that she had become quite powerful by the time the monks learned of her studies.
+
+She began her [[Adventurer|adventuring]] career at the age of 14, having failed to find enlightenment in her seclusion. By this time, she had developed mastery over her *ki* that rivaled many senior monks, and she was widely regarded as a master of the Way of Shadow despite her youth.
+
+In her travels, Whey-Shu worked as a mercenary and found that it suited her. However, she was known to accept jobs free of charge if they involved fighting goblins. By the late 15 century DR, her reputation was that of a legendary monk.
+
+It was said that at some point, she travelled to [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]] and introduced a [[tea]]-flavored [[cookie]] to the proprietor of the [[Hissing Stones]] bathhouse, which would come to be served to patrons.

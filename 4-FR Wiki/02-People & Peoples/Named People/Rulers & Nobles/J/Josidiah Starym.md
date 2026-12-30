@@ -1,0 +1,32 @@
+---
+title: "Josidiah Starym"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Josidiah_Starym"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Josidiah Starym
+
+- Josidiah Starym** was an honorable and noble-born [[elf]] born in the [[elf|elven]] empire of [[Cormanthyr]]. A [[bladesinger]] and adventurer, he was known for finding the *[[Artblade]]* and returning it to [[Myth Drannor]], where he later served on the [[Council of Twelve]] and as Spell-Major. He was also known for being the first owner of [[Guenhwyvar]], a magical figurine of power.
+
+1. Description
+Josidiah had long golden hair and bright blue eyes.
+
+1. History
+Josidiah was born in [[101 DR]] to a [[sun elf]] father and [[Ysmyrl'da Starym]], his [[Moon elf]] mother. He largely inherited his father's features, save for his mother's blue eyes, which made him a unique noble elf at the time. Being a member of the [[House Starym|Starym]] clan of elves in the city of Myth Drannor, Josidiah was meant to defend the kingdom like his Lord Protector uncle, [[Taleisin Starym]], who disagreed with the decision of [[Eltargrim Irithyl]], [[Coronal]] of Cormanthyr, to allow "other goodly races" into the fabled city.
+
+In the year [[253 DR]], Josidiah was granted a gift from [[Anders Beltgarden]], a [[human]] [[wizard]] who settled in Cormanthyr. The gift was a magical figurine of a black panther that could transform into [[Guenhwyvar]], who became Josidiah's friend.
+
+Later in his life, Josidiah embarked on a quest to retrieve the lost [[Warblade]] of [[Cormanthyr]] (an [[Elfblade]] called *Ary'Velahr'Kerym*) after it had been lost for over 800 years. He did this in [[500 DR]] as a means to prove to Coronal Eltargrim, that he, as heir of House Starym, was worthy of marriage to the Coronal's great-niece, [[Aravae Irithyl]], heir to the kingdom, whom Josidiah dearly loved. He and his band of adventurers ventured into the [[Twisted Tower of Ashaba|Twisted Tower]] and battled [[drow]], then entered the [[Underdark]], vowing to return within a century. During this long trek, the Starym clan faced much uncertainty as its heir was missing.
+
+In [[674 DR]], Josidiah returned at last to Myth Drannor, not with the expected Warblade, but the Akh'Faer's *[[Artblade]]* (the [[Akh'Faer]] was the magical military force of Cormanthyr), which he discovered in the lair of a dragon beneath the [[Storm Horns]].  Unfortunately, he discovered he was too late, as the Coronal and his love Aravae Irithyl had passed on (she had, in fact, been secretly murdered by members of Josidiah’s puritanical family).  Instead of taking his rule of the Starym clan, Josidiah instead drew the Artblade and took command of the Akh'Faer as Spell-Major. It is noted that, at this time, he no longer had the figurine Guenhwyvar, and it was rumored that he had to trade it for the blade.
+
+Later, in [[689 DR]], Josidiah survived four assassination attempts from the [[archmage]] [[Paeris Haladar]], who sought vengeance for lost honor when Josidiah took his post as Spell-Major. Paeris was ultimately beaten when he tried to wield the Artblade and was deemed unworthy (and forever punished to emanate [[Dead-magic zone|dead magic]]). Josidiah maintained his post.
+
+1. Known magic items
+Josidiah had twin swords that burned with greenish fire, with the [[command word]]s of *Cleansing Flames*.
+
+1. Known spells
+Josidiah knew the spells *[[fireball]]*

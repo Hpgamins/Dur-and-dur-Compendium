@@ -1,0 +1,13 @@
+---
+title: "Tongue of madness"
+category: Humanoids
+source_url: "https://forgottenrealms.fandom.com/wiki/Tongue_of_madness"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - humans
+---
+# Tongue of madness
+
+- Tongue of madness** was a fungus that grew in the [[Underdark]]. When mature, it resembled a large human tongue and was edible but somewhat poisonous. When consumed, any creature with the power of speech who did not have sufficient constitution to resist the mind-altering effects was compelled to speak his or her every thought for the next hour. This compulsion could be cured by a *[[lesser restoration]]* or similar spell.
+

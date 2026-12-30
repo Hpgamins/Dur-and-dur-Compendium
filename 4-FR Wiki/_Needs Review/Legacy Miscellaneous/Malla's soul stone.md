@@ -1,0 +1,41 @@
+---
+title: "Malla's soul stone"
+category: Miscellaneous
+source_url: "https://forgottenrealms.fandom.com/wiki/Malla's_soul_stone"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - miscellaneous
+---
+# Malla's soul stone
+
+BGitem
+| image         = Malla.PNG
+| caption       = 
+| name          = *Malla's soul stone*
+| othernames    = 
+| nicknames     = 
+| type          = *[[Ioun stone]]*
+| location      = 
+| school        = 
+| level         = 
+| value         = 
+| weight        = 
+| rules         = 
+| value1e       = 
+| weight1e      = 
+| refs1e        = 
+| school2e      = 
+| level2e       = 
+| value2e       = 4000 [[Currency|gp]]
+| weight2e      = 
+| refs2e        = 
+
+1. Description
+It was a small tear-shaped [[star sapphire]], weighing .
+
+1. Powers
+When attuned, the stone provided several benefits to its bearer: increased agility and dexterity, a stronger constitution, and the power to use *[[neutralize poison]]* once each day. However, the knowledge that the stone trapped the soul of an innocent person made it too terrible for good-hearted folk to use.
+
+1. History
+In [[1368 DR]], the [[lich]] [[Vongoethe]] stole Malla's soul and placed it in this gem, because her father, Marlowe, had refused to give up his own soul after making a deal with the lich for twenty years of prosperity as a merchant. In [[Amkethran]] in [[Amn]], Marlowe sought adventurers such as [[Abdel Adrian|Gorion's Ward]] to deal with the lich. Vongoethe kept the stone with him in his lair in the Cave of the Dead in Amkethran.

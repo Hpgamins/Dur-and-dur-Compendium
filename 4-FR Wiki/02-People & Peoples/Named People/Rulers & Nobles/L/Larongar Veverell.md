@@ -1,0 +1,32 @@
+---
+title: "Larongar Veverell"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Larongar_Veverell"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Larongar Veverell
+
+- Larongar Veverell** was the [[Magister]] from  to .
+
+1. Appearance
+He was handsome.
+
+1. Personality
+He was rebellious and haughty, almost stereotypically so for an elf.
+
+1. Possessions
+Besides numerous potions and a few daggers with minor magic, Larongar had crafted three magical staves, and later crafted ribbons that bore *[[nondetection]]* spells to better conceal them.
+
+1. Abilities
+He had a natural aptitude for fiddling with spells and for enchanting items. His nickname came from his affinity for a spell that created a pair of man-sized hands, blazing with flames, that attacked his foes without direction on his part.
+
+1. History
+Originally, Veverell's surname was different; however, he changed it at some point. He was cast out of his family due to his rebelliousness, and became an adventurer; eventually, he settled down for a series of careers as a magical tutor, after making a number of enemies. He had created many potions and daggers with minor magic, but his most important creation were three staves.
+
+Larongar began to take steps to conceal his creations after adventuring bands, which he assumed were sent by his family, began to raid the rooms he rented despite him moving several times. He was eventually slain while sleeping in a ruin, by a [[beholder mage]] named [[Quaervaxthanus]], who lurked above the chamber where he settled down to sleep.
+
+1. Rumors & Legends
+Larongar was said to have acquired much of his learning on magic by betraying his human teachers and taking possession of their magic.

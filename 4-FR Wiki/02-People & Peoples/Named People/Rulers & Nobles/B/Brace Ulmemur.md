@@ -1,0 +1,18 @@
+---
+title: "Brace Ulmemur"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Brace_Ulmemur"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Brace Ulmemur
+
+- Brace Ulmemur** () was a member of the [[Waterdeep]] [[City Watch (Waterdeep)|City Watch]] in the 14 century [[Marking the years|DR]].
+
+1. Personality
+Brace was very loyal to friends but was liable to hunt a betrayer to the end of the world. He was a little paranoid and distrustful of people he didn't know.
+
+1. History
+Brace was an adventurer devoted to [[Tymora]] but every adventuring party he joined was decimated by monsters. In time, most adventurers said that Brace was "kissed by [[Beshaba]]" and nobody wanted him in their party any more. So Brace joined the City Watch to have a regular income and home.

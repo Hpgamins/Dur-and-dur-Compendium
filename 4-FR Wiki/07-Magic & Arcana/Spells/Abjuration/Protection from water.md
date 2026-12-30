@@ -1,0 +1,15 @@
+---
+title: "Protection from water"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Protection_from_water"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Protection from water
+
+- Protection from water*** was an [[Abjuration]] [[spell]] that created a magical, impermeable sphere that followed the caster for a set duration of time.
+
+1. Effects
+The sphere encompassed the caster 5" (12.7 centimeters) outward from their person and was completely impenetrable by any solid, gas, or liquid, including water. If the caster were to step into a body of water they would seem to walk on its surface. They felt no lack of mobility when walking upon any icy surface. The sphere lasted anywhere from 5 to 8 minutes.

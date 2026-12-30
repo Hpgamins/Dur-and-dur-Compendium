@@ -1,0 +1,15 @@
+---
+title: "Annaeus"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Annaeus"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Annaeus
+
+- Annaeus** was a [[dwarf|dwarven]] priest in the [[Illefarn]] empire, and was responsible for the creation of the [[King of Shadows]].
+
+1. History
+When the Knight Captain of Crossroad Keep encountered his spirit in the Gem Mines in the ruins of Arvahn, Annaeus stated that he did not regret his creation, before helping the Captain to unlock one of the statues of the [[Ritual of Purification]] designed by Annaeus himself to weaken the King of Shadows.

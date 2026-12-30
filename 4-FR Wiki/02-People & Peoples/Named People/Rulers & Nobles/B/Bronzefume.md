@@ -1,0 +1,18 @@
+---
+title: "Bronzefume"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Bronzefume"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Bronzefume
+
+- Bronzefume** was a weak [[Dragon turtle]] in service to the [[Cult of the Crushing Wave]] at the Temple of the Crushing Wave in [[Tyar-Besil]] during the [[Elemental Evil]] crisis.
+
+1. Personality
+Bronzefume agreed to help the Cult in exchange for riches. She was a young and impressionable creature. She preferred to destroy boats more than people.
+
+1. History
+In [[1491 DR]], [[Gar Shatterkeel]] convinced Bronzefume to help him in exchange for treasures. She patrolled a part of the temple, waiting for her next meeting with the water prophet.

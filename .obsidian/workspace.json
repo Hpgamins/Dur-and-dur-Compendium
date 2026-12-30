@@ -1,19 +1,19 @@
 {
   "main": {
-    "id": "5182de467b6798af",
+    "id": "starter-main",
     "type": "split",
     "children": [
       {
-        "id": "e15bf1a9269f67ca",
+        "id": "e336a39f0c8d984a",
         "type": "tabs",
         "children": [
           {
-            "id": "841d664850a6495f",
+            "id": "80384917043c45a3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homebrew/5.2.1c Subclasses/Beast.md",
+                "file": "4-FR Wiki/05-History & Culture/Books & Texts/Planar & Cosmological Works/Planar & Cosmological Works.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,42 +21,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Beast"
-            }
-          },
-          {
-            "id": "de08e55724abf7e8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Homebrew/5.2.1c Subclasses/Beast.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Beast"
+              "title": "Planar & Cosmological Works"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "f19b460bb186f801",
+    "id": "a972398bf9eef658",
     "type": "split",
     "children": [
       {
-        "id": "af35bc56c4be37c8",
+        "id": "b901abf10d6bbdf2",
         "type": "tabs",
         "children": [
           {
-            "id": "d73842b81665be86",
+            "id": "9a69b9ddada17e37",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -71,24 +53,24 @@
             }
           },
           {
-            "id": "a8112ded7f7531a9",
+            "id": "e7fb1026049eb23e",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "",
-                "matchingCase": true,
+                "query": "tag:Category/Item",
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "byRelevance"
+                "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
               "title": "Search"
             }
           },
           {
-            "id": "c1acdefa598536dc",
+            "id": "d74edd5339d052ec",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -101,7 +83,24 @@
             }
           },
           {
-            "id": "b51705e534cb2867",
+            "id": "f24e0ffc60d9b723",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-DM Toolkit/DnD5e-DM Screen-2014.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "DnD5e-DM Screen-2014"
+            }
+          },
+          {
+            "id": "f2499ca394a83a56",
             "type": "leaf",
             "state": {
               "type": "story-line-navigator",
@@ -114,24 +113,33 @@
       }
     ],
     "direction": "horizontal",
-    "width": 378.5
+    "width": 423.5
   },
   "right": {
-    "id": "d577ce3c637cef10",
+    "id": "c96eb0764330115e",
     "type": "split",
     "children": [
       {
-        "id": "1eb61f62cbf857f9",
+        "id": "dd6046517dfac2f8",
         "type": "tabs",
-        "dimension": 85.63218390804597,
         "children": [
           {
-            "id": "05b4f45774e5e013",
+            "id": "f53ce02f5a16608b",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "2ef5905087639c89",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "file": "1-DM Toolkit/0-Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -141,25 +149,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Nova"
             }
           },
           {
-            "id": "35fa39e7e48f0752",
+            "id": "c6ba2d48a304d6b7",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "file": "5-Resources/Content from Original Vault/Baldur's Gate 1/The Wide.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from The Wide"
             }
           },
           {
-            "id": "cd64a8cd541f408d",
+            "id": "3cc089d4c63bc472",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -174,7 +182,7 @@
             }
           },
           {
-            "id": "8045d4cbd8181029",
+            "id": "60a1a476040304d4",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -188,12 +196,12 @@
             }
           },
           {
-            "id": "647b52a46e9b302d",
+            "id": "66975ab0accfd2c6",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "StoryLine/DND Adventures/Scenes/00-08 Take Me Out To The Skull Game.md",
+                "file": "5-Resources/Content from Original Vault/Blue Wax Delivery Seal.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,27 +211,19 @@
             }
           },
           {
-            "id": "762d391982dc904f",
+            "id": "31e080e08750051d",
             "type": "leaf",
             "state": {
-              "type": "story-line-scene-inspector",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "story-line-scene-inspector"
+              "type": "file-properties",
+              "state": {
+                "file": "5-Resources/Content from Original Vault/Blue Wax Delivery Seal.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
             }
           },
           {
-            "id": "14161f6dc4c0d06e",
-            "type": "leaf",
-            "state": {
-              "type": "DICE_ROLLER_VIEW",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "DICE_ROLLER_VIEW"
-            }
-          },
-          {
-            "id": "3f1ad63973618338",
+            "id": "6118c9862ff118a3",
             "type": "leaf",
             "state": {
               "type": "initiative-tracker-view",
@@ -233,7 +233,7 @@
             }
           },
           {
-            "id": "f72e07e9f58ad822",
+            "id": "d3e09ef9cf5acb6f",
             "type": "leaf",
             "state": {
               "type": "DICE_ROLLER_VIEW",
@@ -244,27 +244,10 @@
           }
         ],
         "currentTab": 7
-      },
-      {
-        "id": "7c8c3529692c0519",
-        "type": "tabs",
-        "dimension": 14.367816091954023,
-        "children": [
-          {
-            "id": "c296c6e372b26226",
-            "type": "leaf",
-            "state": {
-              "type": "fantasy-statblocks-creature-pane",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "fantasy-statblocks-creature-pane"
-            }
-          }
-        ]
       }
     ],
     "direction": "horizontal",
-    "width": 526.5,
+    "width": 849.5,
     "collapsed": true
   },
   "left-ribbon": {
@@ -272,20 +255,69 @@
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "storyline:StoryLine projects": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian42-brat:BRAT": false,
+      "obsidian-custom-frames:Open Interactive Mapping": false,
       "obsidian-5e-statblocks:Open Creature pane": false,
-      "initiative-tracker:Initiative Tracker Encounter Builder": false
+      "helpmate:HelpMate": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-import-json:JSON/CSV Importer": false,
+      "pexels-banner:🚩 Pixel Banner Menu": false,
+      "templater-obsidian:Templater": false,
+      "initiative-tracker:Initiative Tracker Encounter Builder": false,
+      "storyline:StoryLine projects": false
     }
   },
-  "active": "de08e55724abf7e8",
+  "active": "80384917043c45a3",
   "lastOpenFiles": [
-    "Characters/Test test.md",
-    "Characters/gtestst.md",
-    "Characters/asdasd.md",
-    "Untitled.canvas"
+    "4-FR Wiki/05-History & Culture/Books & Texts/Books & Texts.md",
+    "4-FR Wiki/05-History & Culture/05-History & Culture.md",
+    "4-FR Wiki/4-FR Wiki.md",
+    "3-Mechanics/3-Mechanics.md",
+    "2-World/01-Regions/Brassmarch.md",
+    "2-World/01-Regions/01-Regions.md",
+    "2-World/2-World.md",
+    "4-FR Wiki/08-Objects & Resources/08-Objects & Resources.md",
+    "4-FR Wiki/09-Sources & Meta/09-Sources & Meta.md",
+    "1-DM Toolkit/0-Home.md",
+    "1-Party/Character Sheets/Character Sheets.md",
+    "1-Party/1-Party.md",
+    "1-DM Toolkit/1-DM Toolkit.md",
+    "1-Party/DM style Sheets/DM style Sheets.md",
+    "1-Party/DM style Sheets/Lyra Thistledown.md",
+    "1-Party/DM style Sheets/Bram Ironford.md",
+    "2-World/01-Regions/Cheshire.md",
+    "2-World/01-Regions/Khazad-dûm.md",
+    "2-World/02-Hubs/02-Hubs.md",
+    "5-Resources/5-Resources.md",
+    "2-World/08-Items/08-Items.md",
+    "2-World/08-Items/Dwarven War Weapons.md",
+    "5-Resources/Images assets/Armoury.webp",
+    "5-Resources/Images assets/Unconfirmed 273302.crdownload",
+    "World Lore/Weapons/Dwarven War Weapons.md",
+    "2-World/10-History/10-History.md",
+    "2-World/09-Planet/09-Planet.md",
+    "2-World/06-People/06-People.md",
+    "2-World/08-Items/Resource",
+    "example-vault/Images assets/Cheshire Image.markers.json",
+    "example-vault/Images assets",
+    "example-vault",
+    "World Lore/Cities",
+    "World Lore/Continents",
+    "World Lore/Culture",
+    "2-World/08-Items/Resources",
+    "5-Resources/z_Assets/Placeholder Images/MapPlaceholder.png",
+    "Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png.markers.json",
+    "Maps/World map/Previous Versions/Brassmarch Map v0.2 Without Names.png",
+    "5-Resources/Images assets/Middlesteel.png",
+    "5-Resources/Images assets/Khazad-dûm image.png",
+    "5-Resources/Images assets/Smokepowder-5e.webp",
+    "5-Resources/Images assets/Runepowder.webp",
+    "5-Resources/Images assets/Propaganda posters.webp",
+    "5-Resources/Images assets/Cheshire Image.png"
   ]
 }

@@ -1,0 +1,54 @@
+---
+title: "Moonstone dragon"
+category: Dragons
+source_url: "https://forgottenrealms.fandom.com/wiki/Moonstone_dragon"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - dragons
+---
+# Moonstone dragon
+
+- Moonstone dragons** were a species of [[Gem dragon|gem]] or neutral [[4-FR Wiki/06-Creatures & Nature/Dragons/Other Dragons & Dragon Lore/Dragon]].
+
+1. Description
+They were the largest of the gem dragons, being at least  at hatching and growing to as much as  in length as great wyrms; despite this, they were graceful and elegant creatures. Their scales were an opalescent pale silver with a hint of blue in moonlight, and ruffs of emerald-green fur ran down their chin and chest, back and tail. One short horn curved forward from the nose, while a longer one curved back from the head, together forming a shape reminiscent of a crescent moon.
+
+1. Personality
+Moonstone dragons cared little for the affairs of humans or other material species. When young, they were impetuous, mischievious, and playful. Though they eventually matured into wise and gentle storytellers and teachers, if sometimes pompous, and always curious.
+
+1. Abilities
+Moonstone dragons were a rare and magical species. Like other neutral gem dragons, they knew both wizardly spells (normally of illusion and enchantment schools, and alteration spells of dim light and darkness, as well as various dream-related spells) and priestly spells of the [[all sphere|all]], [[Healing sphere|healing]], necromancy (good only), and [[divination sphere|divination]] spheres. They could also use *[[faerie fire]]* at will and *[[calm emotions]]*, *[[dispel magic]]* *[[invisibility]]* and *[[revivify]]* as much as twice each day. They themselves were immune to charm magic. Within their lair, a moonstone dragon could compel an enemy to dance, effectively incapacitating them.
+
+Moonstone dragons were variously reported as having one or two of three different breathe weapons:
+- A cloud of light motes some  long and wide, and  high, that dispelled all spells and potion effects within except those needed for a creature to live, and which put those creatures caught within to sleep (even if they were normally unable to sleep or be put to sleep). When they awoke, they would only have fleeting memories of the dragon.
+- A  cone of mist that simply knocked all creatures caught within unconscious unless they were particularly hardy.
+- A  beam of radiant energy resembling moonlight that injured any foe that could not get out of the way quickly enough.
+
+Moonstone dragons, unlike most other dragons, had an aura that induced awe rather than fear, causing those affected to stand quietly and stare, and to have no clear memory of the encounter afterwards. They could also become ethereal at will, and the magic inherent to them overcame most damage resistances of less than artifact-level power.
+
+Moonstones dragons were perhaps most well-known for their odd dream-magic: they were reported to appear in people's dreams and speak with them, always in the native tongue of the dreamer, and were known to offer guidance on matters related to faeries, shadows, lunar matters, healing, or suchlike (some claimed this ability only worked on creatures within  of their lair, while other stated it was because they could enter the dreamscape at will). They could also banish enemies within their lair into a dream-place, and odd and disorienting dream-visions flitted around their lairs.
+
+1. Combat
+Moonstone dragons would use their teeth, claws, and tail as weapons in combat, as well as their extensive magical abilities.
+
+Moonstone dragons were, for all the power, vulnerable to elemental attacks, and bright light injured them such that if sufficiently hurt by it, they faded into the Border Ethereal and could not leave that plane until they healedâ€”a process which was inordinately long and slow.
+
+1. Society
+They were obscure and secretive dragons, sometimes claimed to guard sylvan regions, and other times reported to have been seen at the celebrations of faerie courts in deep forests. They were, variously, said to try and influence the [[Prime Material plane|Material plane]] through use of agents, to inspire artists and poets, encourage great thinkers, or spur on adventurers to do heroic deeds.
+
+Moonstone dragons did not prize gold or copper, but instead made their hoards out of silver, platinum, and mithril. They also valued art and other things that were less easily quantified as valuable: a heartfelt song, a story of happy times, a painting of a favored place, or even a lock of a loved one's hair.
+
+1. Ecology
+Moonstone dragons were thought to live on moonbeams and nectar as their food and drink; for certain, they were not carnivorous.
+
+They lived in the [[Feywild]] and in the Border [[Ethereal plane]], where they were said to make their lairs in faerie mounds or hidden woodland caverns. Among dragons, they were more likely to make several lairs due to their whimsical nature. Portals between the Feywild, Border Ethereal, and Material plane often formed within a few miles of their lairs.
+
+1. Rumors & Legends
+Among the stories that surrounded these rare creatures, it was variously said that:
+- They first hatched from the eggs of a clever dragon who fled to the Feywild to hide her clutch.
+- Their tears were drops of mithril, and [[elf|elves]] used them to fashion chain mail.
+- When one died, it vanished into moonbeams.
+- When one died well, its heart turned into a lump of pure adamantine.
+- If one killed a creature unjustly, then it turned into sand and its spirit was destroyed.
+

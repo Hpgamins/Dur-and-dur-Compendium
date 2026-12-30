@@ -1,0 +1,33 @@
+---
+title: "Veilstone Peaks"
+category: Geography
+source_url: "https://forgottenrealms.fandom.com/wiki/Veilstone_Peaks"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - geography
+---
+# Veilstone Peaks
+
+> [!infobox|right]+
+> # Veilstone Peaks
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Mountains |
+> | **Region** | [[Sunset Mountains]] |
+
+The **Veilstone Peaks** was a mountainous region in the [[Sunset Mountains]].
+
+1. Description
+The Veilstone Peaks were located to the northwest of [[Cormyr]], approximately  west of the [[Farsea Marshes]]. It was a desolate region populated by a handful of impoverished villages.
+
+1. Geography
+The majority of the region comprised flat and uninhabited terrain, interspersed with isolated hillocks and areas of scant pastureland. The mountains within the Veilstone Peaks ascended  above sea level. These peaks were composed entirely of solid rock, featuring smooth and sheer faces.
+
+1. Inhabitants
+The villages situated within the Veilstone Peaks were among the poorest in the region, primarily due to their scarce natural resources and their remote location, far from principal trade arteries. Connectivity was primarily through trails, and the villages generally remained insular, with minimal interaction between themselves or with the external world.
+
+A standard village in this area was essentially a cluster of rudimentary homes, constructed from wood and stone, and containing a single room. Additionally, there were a few unassuming shops and storage facilities. Despite their lack of sophistication, the villagers were known for their honesty, amiability, and industrious nature, endeavoring to eke out a living from their diminutive farms.
+
+The population of these villages was entirely [[human]]. With the notable exception of Garnerr, governance in each village was provided by a constable or sheriff. These officials were elected by the villagers and possessed qualities that distinguished them from their fellow villagers, reflecting their exceptional status.

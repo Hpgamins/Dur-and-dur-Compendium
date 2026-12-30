@@ -1,0 +1,25 @@
+---
+title: "Ibn Al'Arif"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Ibn_Al'Arif"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Ibn Al'Arif
+
+- Ibn Al'Arif**, whose name translated to **Son of the Great Lore** but who was only referred to as **the Wandering Son**, was a desert guide who lived within the great desert of [[Anauroch]] during the 14 century [[Marking the years|DR]].
+
+1. Description
+The knowledgeable traveler possessed a legendary level of stubbornness and pride.
+
+Ibn saw the outsiders of the desert, called the *berrani* in [[Midani language|Uloushinn]], as ignorant and without honor, until they proved themselves otherwise.
+
+1. History
+The Wandering Son was born to the sheikh of the Maurani tribe. He inherited the title at the age of 16, when his father was turned to stone by a [[basilisk]]. He led his people for at least a year, but the passionate young leader did not have the experience or wisdom to avoid making a grave mistake. When the tribe vehemently disagreed with an ill-formed decision, they abandoned Ibn and split off into two separate groups, and never again spoke of their former sheikh.
+
+From then on, Ibn wandered, braving the elements of the desert and traveling not only throughout [[the Sword]] but exploring the more isolated [[Plain of Standing Stones]] and even the [[High Ice]] glacier. At some point, he was captured by unknown forces from beneath the [[Underdark]]. Rather than giving in to their will, he waited and learned as much as possible about his captors, eventually able to escape from their grasp.
+
+1. Bibliography
+Ibn contributed to the compiled works of *[[Elminster's Ecologies (in-universe)|Elminster's Ecologies]]* with the naturist's guidebook *Anauroch*, which shared the wisdom and knowledge he had attained after years of travel.

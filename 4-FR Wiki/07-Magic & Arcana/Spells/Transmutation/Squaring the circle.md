@@ -1,0 +1,15 @@
+---
+title: "Squaring the circle"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Squaring_the_circle"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Squaring the circle
+
+- Squaring the circle*** was an [[Transmutation|alteration]] spell that allowed a [[wizard]] to modify the shape of the effective area of other spells. Square or cubic areas could be changed to circular or spherical or vice-versa; a square into a rectangle; or a circle or sphere into an oval or egg shape.
+
+1. History
+The creation of *squaring the circle* was attributed to young [[archmage]] [[Sammaster]], in the period of his delving into [[metamagic]] in the [[840 DR|late 830s DR]], though it was unclear if he indeed developed the spell himself, or was merely instrumental in its rediscovery and subsequent distribution.

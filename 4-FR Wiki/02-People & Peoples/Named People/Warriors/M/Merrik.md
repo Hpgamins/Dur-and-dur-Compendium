@@ -1,0 +1,18 @@
+---
+title: "Merrik"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Merrik"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Merrik
+
+- Merrik** was a loyal [[fighter|warrior]] of the [[Zhentarim]] operating from around the town of [[Yûlash]], active in the late 14 century [[Marking the years|DR]].
+
+1. Relationships
+Merrik showed no respect to Captain [[Haliator Mendara]] of the [[Red Plumes]], thinking him to be a poor fighter.
+
+1. History
+In the , the Zhentarim became targeted by a mysterious Order of the Crippled Fang. The [[Shind Road]] that connected [[Hillsfar]] to the rest of the [[Moonsea]] region became swarmed by the [[3-Mechanics/CLI/bestiary/fiend/fiend]]s in service to the cult. The creatures relentlessly attacked Zhentarim patrols and agents. Merrik and his fellow men were among those who stood against the fiends, and a [[shadow dragon]] [[Gloomfang]], leaving him bloodied, battered, and hurt but alive. The Zhent fighter reached the safety of Yûlash only to be arrested by Haliator Mendara and his Red Plumes as an enemy to the Red Plumes. Haliator toyed with the idea of executing Merrik where he stood but decided to take the Zhent prisoner, heal his wounds and have him stand trial in Yûlash.

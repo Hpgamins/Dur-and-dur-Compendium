@@ -1,0 +1,25 @@
+---
+title: "Amedahast"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Amedahast"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Amedahast
+
+- Amedahast** was a female [[human]] [[3-Mechanics/CLI/classes/wizard]], and a descendant of [[Baerauble Etharr]] and [[Alea Dahast]]. She was the successor of Baerauble in the position of High Wizard of [[Cormyr]].
+
+1. Description
+Amedahast was thin with reddish blonde hair worn in a braid to halfway down her back. She had a slight [[3-Mechanics/CLI/bestiary/fey/fey]] look to her face. By the , Amedahast's hair was still long, but it had turned silver.
+
+1. Relatives
+Amedahast was a descendant of Baerauble Etharr and Alea Dahast, a relationship between a [[human]] and an [[elf]], but due to many years of human breeding, she was completely human.
+
+1. History
+Amedahast was summoned personally by Baerauble Etharr from her home in [[Myth Drannor]] to study in [[Suzail]] to become his successor. They met each day for a month, during which time Amedahast fell for Azoun, but was crushed when she discovered him with another woman.
+
+Amedahast liked cats and introduced them to [[Suzail]] after a plague in [[Marsember]]. She kept around a dozen in her chambers.
+
+Amedahast created the [[longsword]] *[[Orbyn]]*, one of the [[Cormyrean Swords of State]], for King [[Duar Obarskyr|Duar]].

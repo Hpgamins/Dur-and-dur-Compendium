@@ -1,0 +1,12 @@
+---
+title: "Dark Diviners"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Dark_Diviners"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Dark Diviners
+
+The **Dark Diviners** were a cadre of wizards based in [[Myth Drannor]]'s [[Windsong Tower]]. They discovered the tome the *[[Book of the Black]]*. Written (in part) by the [[Netherese]] seer [[Augathra|Augathra the Mad]], the book revealed many of the goddess [[Shar]]'s dark secrets. The Dark Diviners wrote of their findings and insights in *[[The Leaves of One Night]]*. Shar, displeased with their work, and acrimonious of their text, cursed both books and arranged for them to be stolen from Windsong Tower, after which they were not to be seen again for centuries. After the theft, the Dark Diviners left Windsong Tower to try to recreate their stolen work (*The Leaves of One Night* was unique) and deduce what went wrong.

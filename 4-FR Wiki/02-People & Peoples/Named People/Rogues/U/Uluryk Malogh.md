@@ -1,0 +1,15 @@
+---
+title: "Uluryk Malogh"
+category: Rogues
+source_url: "https://forgottenrealms.fandom.com/wiki/Uluryk_Malogh"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rogues
+---
+# Uluryk Malogh
+
+- Uluryk Malogh** was a notorious violent [[Rogue|thief]] who inhabited the city of [[Waterdeep]] sometime before the mid-to-late 14 century [[Marking the years|DR]].
+
+1. History
+Uluryk murdered the heads of two noble houses and taunted their relatives, and also boasted of his association with Waterdeep's banished [[Thieves' guild]]. Wishing to tie off a loose end, agents of the guild were sent to Waterdeep and eventually cornered Uluryk in an alley in the [[Waterdeep-North Ward|North Ward]], where they slew him with poisoned [[arrow]]s. The alley where he died was later named [[Catchthief Alley]] because of this event.

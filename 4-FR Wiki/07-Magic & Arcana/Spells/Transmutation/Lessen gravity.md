@@ -1,0 +1,22 @@
+---
+title: "Lessen gravity"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Lessen_gravity"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Lessen gravity
+
+- Lessen gravity*** was an [[Transmutation|alteration]] [[spell]] used to weaken gravity's pull within a targeted area. This spell was created by [[Darsson Spellmaker]].
+
+1. Effects
+This spell allowed the caster to reduce the pull of gravity to a quarter of it's normal force within an area. The area of effect was determined by the skill of the caster.
+
+Flying creatures passing through the area typically experienced trouble compensating for the change in force. The inertia of missiles passing through the area caused them to remain unaffected, but missiles fired from within the area traveled at a much higher speed.
+
+This spell could be cast by multiple casters for a cumulative effect, with three castings creating a weightless environment.
+
+1. Components
+This spell required verbal and somatic components to cast.

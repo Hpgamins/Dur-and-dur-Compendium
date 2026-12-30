@@ -1,0 +1,20 @@
+---
+title: "Thunder step"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Thunder_step"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Thunder step
+
+- Thunder step*** was a [[conjuration]] [[spell]] that teleported the caster over a short distance, leaving behind a deafening shockwave of sonic energy.
+
+1. Effects
+Upon casting the spell, the caster could teleport to a visible location within a distance of . It was possible to take objects or a nearby willing creature along, provided the creature was willing and that there was enough room at the destination.
+
+As soon as the caster disappeared from the original location, a loud sonic boom detonated in the area, injuring anyone within  of the origin. The boom could be heard from as far as  away.
+
+1. Components
+The spell required only a [[verbal component]].

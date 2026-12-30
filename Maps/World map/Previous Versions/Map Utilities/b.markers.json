@@ -25,7 +25,7 @@
       "y": 0.5769675925925926,
       "layer": "layer_ut07l3",
       "link": "Cheshire",
-      "iconKey": "pinRed",
+      "iconKey": "forest",
       "tooltip": ""
     },
     {
@@ -35,8 +35,9 @@
       "y": 0.053819444444444454,
       "layer": "layer_ut07l3",
       "link": "Middlesteel",
-      "iconKey": "pinRed",
-      "tooltip": ""
+      "iconKey": "fort / keep",
+      "tooltip": "",
+      "iconColor": "#4f3030"
     },
     {
       "type": "pin",
@@ -45,8 +46,9 @@
       "y": 0.1829545702154025,
       "layer": "layer_ut07l3",
       "link": "Iron wall",
-      "iconKey": "pinRed",
-      "tooltip": ""
+      "iconKey": "POI",
+      "tooltip": "",
+      "iconColor": "#ff0000"
     }
   ],
   "bases": [

@@ -1,0 +1,26 @@
+---
+title: "Geran Hulmaster"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Geran_Hulmaster"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Geran Hulmaster
+
+- Geran Hulmaster** was a powerful [[human]] [[swordmage]] and a member the ruling [[Hulmaster]] family of [[Hulburg]] on the coast of the [[Moonsea]] in the late 15 century [[Marking the years|DR]].
+
+1. Description
+Geran stood  tall and had shoulder-length brown hair that was cut short in the front.
+
+1. Possessions
+Geran Hulmaster wielded a Myth Drannan [[Broadsword|backsword]] that he earned in service to the [[Coronal]] of [[Myth Drannor]]. He has also wielded the sword *Umbrach Nyth*, the Sword of Shadows, which was created for Geran by King [[Aesperus]] during his raid on Griffonwatch to dispatch the runehelms that were created by Rhovann. The sword itself was a double-edged [[broadsword]] with a blade of an unknown black metal. The hilt was wrapped in dark pebbled leather, and its pommel was a flat disk in which small glyphs were inscribed around a large [[onyx]] gemstone. It was a sword forged of shadow and meant to dispose creatures of shadow. Geran also had a lightly enchanted suit of [[leather armor]].
+
+1. Relationships
+Geran was the cousin of [[Kara Hulmaster]], the regent of Hulburg.
+
+1. History
+Geran was formerly a member of an adventuring group, the Company of the Dragon Shield. After retiring from adventuring, Geran partnered with a [[ghostwise halfling]] named [[Hamil Alderheart]] to form the [[Red Sail Coster]] in [[Tantras]]. Geran later left his position with the Red Sail Coster to study sword magic in [[Myth Drannor]] under the tutelage of the [[Sun elf|gold elf]] swordmaster [[Daried Selsherryn]]. However, he was banished permanently from Myth Drannor in the , for maiming a [[Moon elf]] mage named [[Rhovann Disarnnyl]] in a duel over the affections of a moon elf maiden.
+
+When Rhovann seized power in Hulburg in the , Geran was exiled to [[Thentia]] with the rest of the [[Hulmaster]] clan. Geran engaged in several clandestine missions to destabilize Rhovann's rule and was captured by Rhovann while attempting to infiltrate Hulburg the . As retribution for his maiming by Geran, Rhovann dissolved Geran's right hand with magical acid. Geran was rescued by his friends [[Sarth Khul Riizar]], Hamil, and Miyra, who traveled with him to the [[Shadowfell]] to destroy the magical device Rhovann used to animate his [[Golem|golems]]. Geran later slew Rhovann in a battle at [[Griffonwatch Keep]] and took Rhovann's magical silver hand to replace the hand Rhovann destroyed. With Rhovann dead and the golems disabled, the Hulmasters were able to retake control of Hulburg.

@@ -5,8 +5,8 @@
   "copyContentButton": true,
   "customFormulas": [],
   "displayFormulaForMod": true,
-  "displayResultsInline": true,
-  "displayFormulaAfter": false,
+  "displayResultsInline": false,
+  "displayFormulaAfter": true,
   "escapeDiceMod": true,
   "signed": false,
   "displayLookupRoll": true,
@@ -14,11 +14,11 @@
   "defaultRoll": 1,
   "defaultFace": 100,
   "renderer": true,
-  "renderAllDice": false,
-  "addToView": false,
+  "renderAllDice": true,
+  "addToView": true,
   "renderTime": 2000,
   "colorfulDice": false,
-  "scaler": 1.5,
+  "scaler": 1,
   "diceColor": "#202020",
   "textColor": "#ffffff",
   "textFont": "Arial",
@@ -78,25 +78,382 @@
   "version": "11.4.2",
   "viewResults": [
     {
-      "result": "13",
-      "original": "2d8",
-      "resultText": "2d8\n[5, 8]",
-      "timestamp": 1798139924637,
-      "id": "dcPLfd5mRPNf"
+      "result": "7",
+      "original": "1d8",
+      "resultText": "1d8\n[7]",
+      "timestamp": 1798484431495,
+      "id": "PSgXmijg8DXD"
+    },
+    {
+      "result": "9",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[7]+2",
+      "timestamp": 1798484431496,
+      "id": "WiLu715KTB2V"
     },
     {
       "result": "2",
-      "original": "2d10",
-      "resultText": "2d10\n[1, 1]",
-      "timestamp": 1798139987009,
-      "id": "RDhjSOruldeA"
+      "original": "1d8",
+      "resultText": "1d8\n[2]",
+      "timestamp": 1798484521622,
+      "id": "AJYZgzEgs_hO"
+    },
+    {
+      "result": "19",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[17]+2",
+      "timestamp": 1798484521623,
+      "id": "gLpBoNJ2sQNk"
+    },
+    {
+      "result": "5",
+      "original": "1d8",
+      "resultText": "1d8\n[5]",
+      "timestamp": 1798484521650,
+      "id": "Pa369wDRerSz"
+    },
+    {
+      "result": "5",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[3]+2",
+      "timestamp": 1798484521650,
+      "id": "wu_Gdlx7NkR_"
+    },
+    {
+      "result": "7",
+      "original": "1d8",
+      "resultText": "1d8\n[7]",
+      "timestamp": 1798484523296,
+      "id": "1FSdYxXq8ti5"
+    },
+    {
+      "result": "7",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[5]+2",
+      "timestamp": 1798484523296,
+      "id": "wiNIlZAh_VgO"
+    },
+    {
+      "result": "6",
+      "original": "1d8",
+      "resultText": "1d8\n[6]",
+      "timestamp": 1798484524761,
+      "id": "PT5snequkeLj"
+    },
+    {
+      "result": "8",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[6]+2",
+      "timestamp": 1798484524761,
+      "id": "_9gI4yfbDtqF"
+    },
+    {
+      "result": "1",
+      "original": "1d8",
+      "resultText": "1d8\n[1]",
+      "timestamp": 1798484528545,
+      "id": "Y9Fw1kUM2i2a"
+    },
+    {
+      "result": "8",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[6]+2",
+      "timestamp": 1798484528546,
+      "id": "P5gmH91AJ4i0"
+    },
+    {
+      "result": "4",
+      "original": "1d8",
+      "resultText": "1d8\n[4]",
+      "timestamp": 1798484540388,
+      "id": "WC06wOOG7kSL"
+    },
+    {
+      "result": "7",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[5]+2",
+      "timestamp": 1798484540388,
+      "id": "clDWH-oBcWhe"
+    },
+    {
+      "result": "4",
+      "original": "1d8",
+      "resultText": "1d8\n[4]",
+      "timestamp": 1798484561072,
+      "id": "CTzr9yhizKlN"
+    },
+    {
+      "result": "15",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[13]+2",
+      "timestamp": 1798484561072,
+      "id": "kCMe93KZ2O35"
+    },
+    {
+      "result": "7",
+      "original": "1d8",
+      "resultText": "1d8\n[7]",
+      "timestamp": 1798484567917,
+      "id": "zP6PSObGITfk"
+    },
+    {
+      "result": "14",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[12]+2",
+      "timestamp": 1798484567918,
+      "id": "-lfAAOFS_j9N"
+    },
+    {
+      "result": "3",
+      "original": "1d8",
+      "resultText": "1d8\n[3]",
+      "timestamp": 1798484568849,
+      "id": "tjw-gGB5YKIL"
+    },
+    {
+      "result": "15",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[13]+2",
+      "timestamp": 1798484568853,
+      "id": "KY23AoXLvmM_"
+    },
+    {
+      "result": "1",
+      "original": "1d8",
+      "resultText": "1d8\n[1]",
+      "timestamp": 1798484569355,
+      "id": "jSxvQ9JAokfk"
+    },
+    {
+      "result": "14",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[12]+2",
+      "timestamp": 1798484569355,
+      "id": "1tYVGvfeWbw0"
+    },
+    {
+      "result": "1",
+      "original": "1d8",
+      "resultText": "1d8\n[1]",
+      "timestamp": 1798484573122,
+      "id": "DZMQ_M7Cwp2P"
+    },
+    {
+      "result": "12",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[10]+2",
+      "timestamp": 1798484573125,
+      "id": "k8ulapQ-YG96"
+    },
+    {
+      "result": "6",
+      "original": "1d8",
+      "resultText": "1d8\n[6]",
+      "timestamp": 1798484577904,
+      "id": "luPW50d5tNik"
     },
     {
       "result": "20",
-      "original": "1d20",
-      "resultText": "1d20\n[20]",
-      "timestamp": 1798381384458,
-      "id": "HND8j16Pe8ld"
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[18]+2",
+      "timestamp": 1798484577904,
+      "id": "vcdiVROAC98B"
+    },
+    {
+      "result": "1",
+      "original": "1d8",
+      "resultText": "1d8\n[1]",
+      "timestamp": 1798484586657,
+      "id": "mbvkaHeUctoP"
+    },
+    {
+      "result": "13",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[11]+2",
+      "timestamp": 1798484586657,
+      "id": "MTK3a_DlGoNH"
+    },
+    {
+      "result": "6",
+      "original": "1d8",
+      "resultText": "1d8\n[6]",
+      "timestamp": 1798485891141,
+      "id": "WAAaBdKY86Ar"
+    },
+    {
+      "result": "12",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[10]+2",
+      "timestamp": 1798485891142,
+      "id": "DI0-e3a4PGiw"
+    },
+    {
+      "result": "4",
+      "original": "1d8",
+      "resultText": "1d8\n[4]",
+      "timestamp": 1798485892875,
+      "id": "INuhtUADNuRP"
+    },
+    {
+      "result": "7",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[5]+2",
+      "timestamp": 1798485892875,
+      "id": "v_OthmlALk_n"
+    },
+    {
+      "result": "2",
+      "original": "1d8",
+      "resultText": "1d8\n[2]",
+      "timestamp": 1798494615286,
+      "id": "xrC_lCU_Hlct"
+    },
+    {
+      "result": "17",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[15]+2",
+      "timestamp": 1798494615286,
+      "id": "oF-k4VGEewRK"
+    },
+    {
+      "result": "5",
+      "original": "1d8",
+      "resultText": "1d8\n[5]",
+      "timestamp": 1798494632458,
+      "id": "Zi2ICP6zvK7I"
+    },
+    {
+      "result": "11",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[9]+2",
+      "timestamp": 1798494632459,
+      "id": "u_DSy9VKeAhC"
+    },
+    {
+      "result": "3",
+      "original": "1d8",
+      "resultText": "1d8\n[3]",
+      "timestamp": 1798494640153,
+      "id": "4ocQKzvKR1wg"
+    },
+    {
+      "result": "16",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[14]+2",
+      "timestamp": 1798494640153,
+      "id": "c9C64Pkc_W-W"
+    },
+    {
+      "result": "8",
+      "original": "1d8",
+      "resultText": "1d8\n[8]",
+      "timestamp": 1798494645238,
+      "id": "p0gitRxcpoex"
+    },
+    {
+      "result": "4",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[2]+2",
+      "timestamp": 1798494645239,
+      "id": "c_3HUhx_mAy7"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558709811,
+      "id": "X1SdFyGngFaX"
+    },
+    {
+      "result": "3",
+      "original": " 1d10",
+      "resultText": " 1d10\n [3]",
+      "timestamp": 1798558709812,
+      "id": "RfigrC13tVz7"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558713251,
+      "id": "_ZOC1r2PG-Em"
+    },
+    {
+      "result": "1",
+      "original": " 1d10",
+      "resultText": " 1d10\n [1]",
+      "timestamp": 1798558714910,
+      "id": "S4F0QDKRdMgu"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558718497,
+      "id": "Vqix7RJlx32s"
+    },
+    {
+      "result": "7",
+      "original": " 1d10",
+      "resultText": " 1d10\n [7]",
+      "timestamp": 1798558718498,
+      "id": "wpmaZ6F_FBZH"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558721856,
+      "id": "fwP-DiHaIhYG"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558722538,
+      "id": "m79kkXP931wM"
+    },
+    {
+      "result": "8",
+      "original": " 1d10",
+      "resultText": " 1d10\n [8]",
+      "timestamp": 1798558722546,
+      "id": "bI9_97p7bQxg"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558723910,
+      "id": "y2B94EeXXCjI"
+    },
+    {
+      "result": "1",
+      "original": " 1d10",
+      "resultText": " 1d10\n [1]",
+      "timestamp": 1798558723927,
+      "id": "gEawT3_tSbPS"
+    },
+    {
+      "result": "1",
+      "original": "1",
+      "resultText": "1\n1",
+      "timestamp": 1798558724550,
+      "id": "o1n8vnmctwTa"
+    },
+    {
+      "result": "9",
+      "original": " 1d10",
+      "resultText": " 1d10\n [9]",
+      "timestamp": 1798558724559,
+      "id": "bTqXlhuTyFLW"
+    },
+    {
+      "result": "3",
+      "original": " 1d10",
+      "resultText": " 1d10\n [3]",
+      "timestamp": 1798558727445,
+      "id": "W4EVUVNW5cCa"
     }
   ]
 }

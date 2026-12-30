@@ -1,0 +1,34 @@
+---
+title: "Takari Moonsnow"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Takari_Moonsnow"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Takari Moonsnow
+
+- Takari Moonsnow** was a [[Wood elf]] and [[ranger]] and [[wizard]] of [[Evereska]] who served under [[Galaeron Nihmedu]] as a member of the [[Evereskan tomb guardian|Evereskan Tomb Guard]] during the mid–14 century [[Marking the years|DR]].
+
+1. Personality
+A playful and happy elf, Takari was noted as being quite different in battle, where she was particularly focused. Like others of her kin, she was mistrusting of [[human]]s.
+
+1. Relationships
+Takari and her squad leader Galaeron served together for many years and they enjoyed an intuitive bond with one another. Takari believed that he was her 'spirit-deep mate' but had yet to realize that fact. In fact, Galaeron was of the opinion that only misfortune befell moon and wood elves, when they chose to partner, as evidenced by his parents parting ways.
+
+1. History
+   1. Early Life
+Takari grew up among the wood elves of the [[High Forest]], in [[Reitheillaethor]]. It was not until Galaeron Nihmedu visited the High Forest that Takari considered leaving the woodland realm. She had fallen in love with the Evereskan elf and, despite Galaeron not reciprocating her feelings, Takari followed him  to Evereska in the , and joined the Evereskan Tomb Guard.
+
+The humans and elves fought together and slew one of the terrible creatures, but unfortunately Takari was pierced by its tail barb. and Galaeron rushed her to Evereska on [[horse]]back for healing at the [[Hall of the High Hunt]]. Melegaunt offered his healing powers to those of the Hall's Singing Spring, and Takari was expected to make a full recovery. Nonetheless, Galaeron directed that she return to the wood elves of Reitheillaethor for a year to recover.
+
+   1. Retrieving the Karsestone
+Takari was reunited with Galaeron and his new human companions—and their new friend [[Aris (giant)|Aris]] the [[stone giant]]—when their traveling party arrived at Reitheillaethor within the High Forest a few days later. Takari teased Galaeron and tried to get him to join in celebration with her fellow wood elves, but saw that he had changed during their short time apart. She joined the group's trek north through the High Forest, to retrieve the *[[Karsestone]]* from within the [[Dire Wood]], on their quest to undo their mistake of freeing the phaerimm. 
+
+After passing through the [[Dire Wood|Pale Ring]], Takari introduced Galaeron and the others to [[Jhingleshod]], the [[half-golem]] that could lead them to the ancient ruins of [[Karse]]. Their journey took them along the path of the [[Heartblood River]]. The group were attacked by a swarm of [[3-Mechanics/CLI/bestiary/undead/undead]] and Galaeron risked his life, along with those of Takari and Melegaunt, to race to Vala's rescue. Takari was left heartbroken. Eventually, they reached the [[Shrine of the Undying Heart]] atop the [[Karsus Butte]], and found the *Karsestone* within. A terrible battle broke out between the companions, Jhingleshod, and his [[lich]] master [[Wulgreth (Ascalhorn)|Wulgreth]], and Takari was left in mortal danger. Galaeron ignored her cries for help while focused on the magic of the *Karsestone*, but fortunately Vala came to Takari's rescue. Takari remained deeply wounded, both in body and spirit, and just barely remained conscious as Galaeron used the *Karsestone* to summon [[Thultanthar]] back to the [[Prime Material plane]]. 
+
+   1. Evereska–Phaerimm War
+She was estranged from Galaeron for a while and, during the later part of the Evereska–phaerimm war, she decided to bed [[Kuhl]] in order to get pregnant and thus be able to wield his family blade, a *[[darksword]]*.
+
+Following Kuhl's death, and the victory over the phaerimm, she traveled to [[Vaasa]] with Galaeron and Vala.

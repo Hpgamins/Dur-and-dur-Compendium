@@ -1,0 +1,15 @@
+---
+title: "Cloak of many fashions"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Cloak_of_many_fashions"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Cloak of many fashions
+
+- Cloak of many fashions*** was a magical cloak.
+
+1. Powers
+An individual could change the color, quality and style of this cloak. For the transformation to function, the cloak had to be worn by the individual. Despite changing appearances, the weight of the cloak remained unchanged. An individual could not transform the cloak into another item of clothing. While the cloak could duplicate the appearance of another magical cloak, it did not inherit any magical properties of said cloak.

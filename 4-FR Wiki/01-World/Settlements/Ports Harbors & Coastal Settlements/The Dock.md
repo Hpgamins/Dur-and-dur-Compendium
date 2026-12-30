@@ -1,0 +1,47 @@
+---
+title: "The Dock"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/The_Dock"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# The Dock
+
+> [!infobox|right]+
+> # The Dock
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | [[Spelljammer|Spelljamming]] port |
+> | **Region** | [[Wu Pi Te Shao Mountains]] |
+> | **Imports** | Food, magic items, general merchandise |
+> | **Exports** | Magic items, [[spelljamming helm]]s, [[spelljammer]]s, general merchandise |
+> | **Also known as** | The Only [[Arcane (race)|Arcane]] Trading Post on [[Toril]] |
+
+- The Dock** was a large [[Spelljammer|spelljamming]] port located in the middle of the largest glacier of the [[Wu Pi Te Shao Mountains]] on [[Toril]]. Controlled by the [[Arcane (race)|arcane]] and operated by many spacefaring races, The Dock's more than 300 dry docks continuously attracted business and visitors willing to trade, despite its relatively high taxes.
+
+1. Trade
+The Dock charged high taxes from the moment of landing up to takeoff. Landing and dry dock rental fees included:
+
+- Docking maintenance fee: 1 [[Copper|cp]] per ship tonnage
+- Docking insurance (optional): 1 [[Silver|sp]] per 10 ship tons (sometimes called use of planet's air fee)
+- Rental fee: 1 sp per day spent at the docks
+
+Trade taxes practiced at The Dock ran as following:
+
+- Import tax: 2% to 5% of the value of any item unloaded from the ship
+- Sales tax: 10%
+- Export tax: 5% of the value of every item leaving the premises
+
+These taxes and fees were strictly enforced by guards and tax agents who were continuously kept updated on the trade values of even the most unusual items. Failure to pay the taxes could incur several forms of punishment, ranging from damage to one's ship to confiscation of all trade goods and even loss of ship and permanent confinement to the premises.
+
+Despite these high taxes, The Dock attracted many traders. A large amount of spelljamming-related equipment could be found for sale in the indoor bazaar, such as [[spelljamming helm]]s, *rudders of propulsion* and a large variety of ships. In order to encourage business, the arcane sold ships at discounted prices, usually 10% less than their typical market value.
+
+The bazaar traded in an immense selection of merchandise and crews available for hire. It was sometimes possible even for [[neogi]] merchants to visit The Dock seeking to sell slaves or buy valuable items.
+
+The only trading good that was not easy to come by was food, mostly due to the lack of farming land in the surrounding glacial region. Food acquired from merchants was then sold at the bazaar for up to ten times its normal price. Liquid water ran up to 1 cp per glassful.
+
+1. Inhabitants
+The arcane Calabrie Zhentle was the informal leader of all other arcane in The Dock, controlling all aspects of its operation. Spelljammer sales were allowed to be made at a discount only under her authority.

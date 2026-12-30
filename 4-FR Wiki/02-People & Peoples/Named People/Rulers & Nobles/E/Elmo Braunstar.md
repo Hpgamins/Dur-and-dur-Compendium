@@ -1,0 +1,17 @@
+---
+title: "Elmo Braunstar"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Elmo_Braunstar"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Elmo Braunstar
+
+- Elmo Braunstar** was the quiet and well-regarded expert wainwright in the city of [[Ashabenford]] within [[Mistledale]] in the mid-to-late 14 century [[Marking the years|DR]].
+
+One of the most renowned wainwrights in the [[Dalelands]], Braunstar not only sold and repaired carriages and wagons, but created a few designs that were particularly in-demand. His Swanswing model was popular among the regional nobility and the Fleetrun long wagon was a favorite among merchants of the [[Dragon Coast]] and had a three-year back order as of [[1367 DR]].
+
+1. Personality
+Braunstar, the designation he preferred over his first name, was a quiet, thoughtful man who was well known throughout Mistledale for his empathy, foresight, and trustworthiness with confidential information. He was quite skilled in cutting through to the heart of a problem when talking them out with others, and offering clear perspective and sound advice. In these regards he was often sought out for council by other members of the community.

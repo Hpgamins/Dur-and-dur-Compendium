@@ -1,0 +1,47 @@
+﻿---
+title: "Arraccat"
+category: Monstrosities
+source_url: "https://forgottenrealms.fandom.com/wiki/Arraccat"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - monsters
+---
+# Arraccat
+
+- Arraccats** were rarely seen aggressive [[Category-Monstrosities|monstrous]] predators, a particularly nasty combination of a [[spider]], [[scorpion]], and a [[lion]]. Arraccats were encountered in the ruins of [[Myth Drannor]] *circa* *[[1369 DR]]*
+
+1. Description
+Arraccats were a nightmarish combination of features of various territorial predatory beasts. They walked on four scorpion-like two-jointed legs ending in sharp claws, with two pairs of frontal clawed appendages resembling a scorpion's chelicera. Their bodies had thick leathery hides and patches of fur that grew like a lion's mane and in stripes on the creatures' back, akin to those of a [[tiger]]. The bodies ended in a long scorpion-like tail with a dangerous stinger. Their boar-like faces had tusks and six spider-like eyes.
+
+1. Abilities
+Arraccats were completely immune fo *[[Paralyze|paralysis]]* and *[[poison]]*, and their thick hides made them especially resistant to critical hits. Staring into their eyes could cause dizziness.
+
+Arraccat mothers had paralyzing venom in their tail stingers.
+
+1. Behavior
+Even though arraccats were terrifyingly aggressive, they were not particularly intelligent, mostly functioning on instinct. Due to those two characteristics, arraccats often attacked creatures much bigger and stronger than them and fought to the death. When around the arraccat mother, all other arraccats did everything they could to frenziedly defend the leader.
+
+Arraccats showed aggression with a loud hiss.
+
+These creatures were known to collect everything that sparkled, dragging shiny [[gem]]s and treasures into their lairs.
+
+1. Combat
+Arraccats had higher than average movement speed and could attack twice in six seconds.
+
+Their main tactics when hunting was reliant on the fast movement and precise attacks, followed by a retreat into shadows while searching for another opportunity to strike with their bites causing infection and injecting minor green-colored venom.
+
+1. Ecology
+.''|330x330px]]
+Arraccats dwelt in the ruins and dungeons and catacombs under the destroyed city of [[Myth Drannor]]. They lived in hive-like groups and ventured away from their nests to hunt and drag the slain prey back to the nest to feed the mother arracat.
+
+Black arraccats were a dark-furred bigger and stronger type of these creatures.
+
+Some arraccats were known to be trained or possibly charmed to be hunters and guards for the [[Cult of the Dragon]] and [[drow]] of the [[House Freth]]. These trained creatures were known as guard arraccats.
+
+1. History
+Arraccats could be found in many locations across the ruined Myth Drannoor *circa* 1369 DR. They hunted in [[Dwarven Dungeons]], [[Nightingale Court]], [[Speculum Grounds]], and nested deep under [[Castle Cormanthor]] in [[Elven Catacombs]].
+
+1. Notable Arraccats
+- Kalannar - was a trained guard arraccat pet of Greyanna Freth *circa* 1369 DR.
+

@@ -1,0 +1,39 @@
+{
+  "size": {
+    "w": 742,
+    "h": 662
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    {
+      "path": "5-Resources/Images assets/Khazad-dûm image.png"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "5-Resources/Images assets/Khazad-dûm image.png",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "markerRevealLayerIds": [],
+    "showGrids": true
+  },
+  "textLayers": []
+}

@@ -1,0 +1,15 @@
+---
+title: "Selov"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Selov"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Selov
+
+- Selov** was an innkeep and former [[wizard]] inhabiting the village of [[Urling]] in [[Rashemen]] in the . 
+
+1. Activities
+Selov owned [[the Green Chapel]] [[Category-Inns|inn]]. He warned his guests that trespassing into the nearby [[Urlingwood]] was punishable by death. Selov was once a powerful wizard and former [[Vremyonni]] who lost all of his powers while testing a "mage-negating" [[spell]] designed to be used against the [[Red Wizards of Thay|Red Wizards]] of [[Thay]]. The [[Wychlaran]] trusted the former wizard and placed protective spells upon him that would wipe any memories he retained related to the Old Ones.

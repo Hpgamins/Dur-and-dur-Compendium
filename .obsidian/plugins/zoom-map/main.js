@@ -26954,5 +26954,3 @@ var ZoomMapSettingTab = class extends import_obsidian30.PluginSettingTab {
     renderIcons();
   }
 };
-
-/* nosourcemap */

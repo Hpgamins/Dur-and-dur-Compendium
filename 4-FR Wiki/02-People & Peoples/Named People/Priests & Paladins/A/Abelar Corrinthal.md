@@ -1,0 +1,26 @@
+---
+title: "Abelar Corrinthal"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Abelar_Corrinthal"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Abelar Corrinthal
+
+- Abelar Corrinthal** was a holy warrior of [[Lathander]] of [[Sembia]] in the late 14 century [[Marking the years|DR]]. Though he later fell from grace, in the end he regained his faith.
+
+1. Relationships
+Abelar's son [[Elden Corrinthal]] became a [[cleric]] of [[Amaunator]] and the head priest of the [[Abbey of the Rose]]. Abelar was first taught about Lathander by the old family priest Mriistin. 
+
+1. History
+In his youth, Abelar was an adventurer but later he went to serve his father [[Endren Corrinthal]], the lord of [[Saerb]].
+
+He was once a member of the [[Order of the Aster]] but was dismissed because Abelar disagreed with the truth of the [[Risen Sun heresy]].
+
+When in the  he heard about the sack of Corrinthal Estate and the abduction of his son, Abelar blamed his god. In desperation, Abelar asked the help of [[Erevis Cale]] and [[Drasek Riven]] to save his son and had his vengeance upon [[Malkur Forrin]], but in killing the cruel mercenary he lost his faith.
+
+Afterward, Abelar led the refugees of Saerb to [[Daerlun]] but the rising of the Shadowstorm ruined his plan. He decided to assist Cale, Riven, and even [[Rivalen Tanthul]] in the battle against [[Kesson Rel]] and in the battle against the [[shadow]]s he regained the benevolence of Lathander.
+
+In later stages of the Twilight War Corrinthal commanded troops and faced off against against [[Zeeahd]] and [[Sayeed]], two agents of [[Mephistopheles]]. His troops removed the thumbs of their fighting hands.

@@ -1,0 +1,17 @@
+---
+title: "Battle of the Fortress of the Half-Demon"
+category: History & Culture
+source_url: "https://forgottenrealms.fandom.com/wiki/Battle_of_the_Fortress_of_the_Half-Demon"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - fortresses-and-ruins
+---
+# Battle of the Fortress of the Half-Demon
+
+The **Battle of the Fortress of the Half-Demon** was fought in late [[1479 DR]] between [[3-Mechanics/CLI/bestiary/undead/undead]] [[Durthan]]s and their [[3-Mechanics/CLI/bestiary/humanoid/humanoid]] allies and [[Rashemen|Rashemi]] berserkers and [[3-Mechanics/CLI/bestiary/fey/fey]] commanded by [[Aoth Fezim]].
+
+The Rashemi lead the attack and forced their way past the ruined gates of the fortress.  Fey loyal to the [[Stag King]], a dark fey with features of a deer, followed the Rashemi.  Aoth Fezim and his companion [[Cera Eurthos]]  circled above the battle and blasted Durthan [[wizard|witches]] off the battlements and the elemental mage [[Jhesrhi Coldcreek]] provided additional fire support for Aoth and his allies. 
+
+The Durthan were driven back into the catacombs underneath the fortress where most were hunted down and slaughtered by Aoth and his allies although several key Durthan leaders escaped.
+

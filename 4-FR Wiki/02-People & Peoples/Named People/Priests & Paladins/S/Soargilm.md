@@ -1,0 +1,15 @@
+---
+title: "Soargilm"
+category: Priests & Paladins
+source_url: "https://forgottenrealms.fandom.com/wiki/Soargilm"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - priests-and-paladins
+---
+# Soargilm
+
+- Soargilm** was a [[cleric]] and [[paladin]] of [[Ilmater]] who served as one of the [[Lords of Imphras II]], the advisory council that aided in the governance of [[Impiltur]] during the mid-to-late 14 century [[Marking the years|DR]]. As one of the elder lords of the realm, Soargilm offered his sage advice to the [[Sambryl|Queen-regent Sambryl]] in the years leading up to the coronation of [[Imbrar II|King Imbrar II]].
+
+1. Description
+Soargilm was a man of good sense who became quite wise throughout his years of service to the kingdom. Despite his wealth of perspective, he largely retired from public life and seldom spoke during council meetings. He preferred to share his guidance with the Queen-regent directly acting alongside [[Rilimbraun]] as her personal advisers.

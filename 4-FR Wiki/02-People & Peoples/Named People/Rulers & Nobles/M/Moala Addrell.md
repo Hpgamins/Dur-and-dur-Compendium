@@ -1,0 +1,21 @@
+---
+title: "Moala Addrell"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Moala_Addrell"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Moala Addrell
+
+- Moala Adrell** was one of the [[Stalwart Lions]] at [[Crosswinds Keep]] as of .
+
+1. Activities
+Moala was the party member who most often handled diplomacy for [[Crosswinds Keep]]. She was also the spiritual center for the keep, and viewed every battle as a blessing from [[Chauntea]].
+
+1. Relationships
+Bran Oakenshire and her had both confessed their love for each other.
+
+1. History
+One of the Stalwart Lions, she hid her feelings for Brak Oakenshire for many years during their time as adventurers in [[Faerûn]]; when he confessed his feelings for her, she revealed her own rather than let him go. She received a vision from [[Chauntea]] shortly after, where she was prompted to build a safe haven in the [[Astral Plane]]. Together with the rest of the [[Stalwart Lions]], she helped found Crosswinds Keep, her leadership becoming central to the effort.

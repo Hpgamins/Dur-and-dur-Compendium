@@ -1,0 +1,23 @@
+---
+title: "Spawn of Tiamat (spell)"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Spawn_of_Tiamat_(spell)"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Spawn of Tiamat (spell)
+
+- Spawn of Tiamat*** was a [[Divine magic|divine]] [[Transmutation|alteration]] spell granted by [[Tiamat]] that could bestow an additional head and neck to a [[chromatic dragon]].
+
+1. Effects
+Upon casting the spell, the targeted chromatic dragon grew an additional head and neck identical in appearance to the original. This extra head had no intelligence and couldn't be used to cast further spells, but it was completely under control of its dragon host, who could use it to bite or employ their breath weapon. The head disappeared whenever the spell duration was up, it took a certain amount of damage, or the host dragon died.
+
+1. Components
+This spell required the use of the casting priest's [[holy symbol]], as well as a pair of [[hydra]] scales.
+
+1. History
+It was reputed that the [[Unther]]ic cult of Tiamat used a more powerful variant on this spell, *Lernaean spawn of Tiamat*, which granted the additional head the regenerative properties of the [[Lernaean hydra]].
+
+Besides her conventional [[human]] clergy, some dragons that worshiped Tiamat were supposedly able to cast this spell.

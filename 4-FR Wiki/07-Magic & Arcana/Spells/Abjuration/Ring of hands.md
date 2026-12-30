@@ -1,0 +1,22 @@
+---
+title: "Ring of hands"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Ring_of_hands"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Ring of hands
+
+- Ring of hands*** was a cooperative [[Abjuration]] spell that formed a circle that acted as a zone of *[[protection from evil]]*. The reverse, ***ring of woe***, had the identical effect except it created a zone of *[[protection from good]]*.
+
+1. Effects
+Two to ten priests were required to cast this spell simultaneously and then join hands at the conclusion of the ritual. Once cast, the priests and all those within the circle were encompassed by a barrier that acted like an enhanced *protection from evil* spell, with armor and spell resistance effects increased for every priest beyond the minimum two required to cast the spell. However, if any participant broke the circle, or if a protected being attacked a warded extraplanar or summoned creature outside the circle, the spell was immediately canceled.
+
+Since the priests did not have freedom of movement and their hands were occupied, they did not have much chance to dodge blows and this negated the improvement in armor conferred by *protection from evil*. However, with more than two priests in the circle, armor benefits were again better than nothing. Priests in the circle could not cast any spell that required a somatic or material component while maintaining the circle. Protected individuals within the circle were free to act but could not engage in melee combat with those outside of the circle except using thrusting weapons that did [[Category-Piercing weapons|piercing]] damage because the priests were interposed. Thus, the safest use of this spell was to ward against mental attacks, charms, compulsions, and possession, or the repulsion of extraplanar or summoned creatures.
+
+If cast in reverse, *ring of woe* functioned as above except the effects were as an enhanced *protection from good* spell.
+
+1. Components
+Only verbal and somatic components were required to cast this spell.

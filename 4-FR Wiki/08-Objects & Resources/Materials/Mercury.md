@@ -1,0 +1,25 @@
+---
+title: "Mercury"
+category: Planes
+source_url: "https://forgottenrealms.fandom.com/wiki/Mercury"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - planes
+---
+# Mercury
+
+- Mercury***, often called ***quicksilver***, was a heavy, white-silver metal refined from [[Cinnabar]].
+
+1. History
+The age-old [[Netheril|Netherese]] [[Dekanter|Mines of Dekanter]] were rich in mercury, as well as other metals, and the steady supply met the Netherese arcanists' demands. After the fall of Netheril, the mines became overrun by [[Dekanter goblin|goblin]]s but still had a rich abundance of metal.
+
+A companionless [[duergar]] once believed he had come across a whole pool of mercury, but it actually turned out to be an [[Abyss]]al *[[gate]]*. After touching the otherworldly gate, he fell under the control of [[Orcus]], who used him to conquer [[Deepearth]].
+
+1. Usages
+The [[Divine magic|divine]] [[evocation]] [[spell]] *[[flame shield]]* required a drop of mercury as one of its [[material component]]s. The extremely powerful [[Arcane magic|arcane]] spell *[[chain contingency]]* needed 500 [[Currency|gp]] worth of quicksilver in order to be cast. Other arcane spells, such as *[[Tenser's floating disk]]* and *[[maddening darkness]]* only required a drop of the substance.
+
+1. Trivia
+Some [[3-Mechanics/CLI/bestiary/dragon/dragon]]s, known as [[mercury dragon]]s, had the ability to turn into liquid quicksilver, a form that allowed them to easily pass through difficult terrain.
+
+The [[portal]] between the [[gate-town]] of [[Ecstasy]] and [[Elysium]] was a pool of mercury.

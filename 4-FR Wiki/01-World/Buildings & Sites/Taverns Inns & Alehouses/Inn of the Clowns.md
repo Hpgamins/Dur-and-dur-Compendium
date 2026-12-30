@@ -1,0 +1,19 @@
+---
+title: "Inn of the Clowns"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Inn_of_the_Clowns"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Inn of the Clowns
+
+> [!infobox|right]+
+> # Inn of the Clowns
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Inn |
+
+The **Inn of the Clowns** was a weak establishment that was once a fine place, located in the village of [[Bloodstone Village|Bloodstone]]. The symbol of the inn was a battered sign of a clown juggling bottles of wine. The Inn of the Clowns was once renowned all throughout the Kingdom of [[Damara]]. The inn once housed grand entertainment and hospitality to traders far and wide, even rumored to attract the attention of nobility from far away. By the time of [[1357 DR]], this was no more. The war with the Kingdom of [[Vaasa]] had taken its toll on Bloodstone Village.

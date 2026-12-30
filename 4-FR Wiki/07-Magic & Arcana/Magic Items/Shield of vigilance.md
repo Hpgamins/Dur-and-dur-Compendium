@@ -1,0 +1,12 @@
+---
+title: "Shield of vigilance"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Shield_of_vigilance"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Shield of vigilance
+
+A ***shield of vigilance*** was a large [[magic]]al steel shield adorned with a symbol of [[Torm]]. The wielder of a *shield of vigilance* could sheath it in electricity, causing injury to foes bashed with the shield. Although a relatively common magical item, it was worth around 9000 gold pieces. A more powerful version of *shield of vigilance* was rumored to exist, able to reflect all electricity.

@@ -1,0 +1,34 @@
+---
+title: "Fools Finger"
+category: Settlements
+source_url: "https://forgottenrealms.fandom.com/wiki/Fools_Finger"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - settlements
+---
+# Fools Finger
+
+> [!infobox|right]+
+> # Fools Finger
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Obelisk |
+> | **Region** | [[Greypeak Mountains]], [[Delimbiyr Vale]] |
+
+The **Fools Finger**, also seen as **Fool's Finger**,
+
+1. Geography
+It was situated somewhere on the northern side of the range, some three days by foot from [[Shining Falls]]. It was a marker of the unofficial boundary between the Delimbiyr Vale and the wild, monster-plagued [[Fallen Lands]] beyond.
+
+1. Description
+Standing at a lean, it was a massive pillar of stone formed of an unidentified magical stone that radiated cold and had a rosy red glow. The surface was crumbling, possibly because of the souvenir hunters.
+
+1. Trade
+Around [[1372 DR]], [[Hendris Teinel]] of the [[Scarlet Shield]] inn in [[Loudwater]] promised free meals nightly to any [[Adventurer]] who could bring him back a piece of the Fools Finger obelisk. Despite the quality of the Scarlet Shield's food, many adventurers took him up on this for the sake of a ready source of food, luring many into the dangerous mountain territory and almost as many made it back with one of the stones. These he carved into small shields and sold to merchants leaving for [[Waterdeep]]. Apparently they were quite popular there among adventurers and nobles, who used them to make their drinks cold and glow. However, Hendris required them to be at least as big as his own, sizeable, big toe.
+
+1. History
+It's unknown for certain what the Fools Finger was or where it came from, but it was commonly believed to be an artifact of the fallen empire of [[Netheril]], perhaps a part of one of its [[Netherese enclave|flying cities]].
+
+In [[Calendar of Harptos|Eleasias]] of the , adventurers returning from Fools Finger with some stones for Hendris met others returning from a failed effort to find [[Iirikos Stoneshoulder]]'s lost [[dwarf|dwarven]] complex, and still more patrolling the road between Loudwater and [[Shining Falls (village)|Shining Falls]]. Near [[Tanglefork Woods]], they rescued [[Blaz Merrymar]] from being tortured by [[Skar]]'s bandits.

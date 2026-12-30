@@ -1,0 +1,33 @@
+---
+title: "Haures"
+category: Undead
+source_url: "https://forgottenrealms.fandom.com/wiki/Haures"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - undead
+---
+# Haures
+
+A **haures** was a type of quasi-undead demon that were dedicated to fighting.
+
+1. Description
+Haureses were massive demons with the upper body of [[goristro]] situated upon a spider-like lower body.
+
+1. Behavior
+Haureses enjoyed fighting and would charge into the middle of enemies so as to fight more. They only "shared" combat with their allies begrudgingly, only because they could not be everywhere at once.
+
+1. Abilities
+Haureses were capable of climbing like a spider, and jumping great distances (most often in order to get into combat). They could also shoot out short bursts of spiderweb to pull enemies closer, or unleash blasts of necrotic energy.
+
+1. Combat
+Haureses were without fear, and always went after the strongest melee combatants first. They fought with a pair of [[war pick]]s.
+
+1. Society
+Haureses were rarely seen outside of the [[Abyss]], where they acted as leaders, frontline soldiers, and executioners, although they were sometimes sent to the [[Underdark]] as scouts. They typically kept company with other demons such as [[marilith]]s, [[balor]]s, and [[glabrezu]]s, and were known to lead companies of [[armanite]]s and [[jovoc]]s into battle.
+
+Their spider-like form was seen as an afront by [[Lolth]], and other demon lords found it amusing to send haureses to harass her forces.
+
+1. History
+The original haureses were created by Orcus from the corpses of goristros that died defending him. They were then experimented upon for centuries to perfect their form.
+

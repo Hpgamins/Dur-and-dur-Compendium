@@ -1,0 +1,26 @@
+---
+title: "Arderiel"
+category: Wizards & Mages
+source_url: "https://forgottenrealms.fandom.com/wiki/Arderiel"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - wizards-and-mages
+---
+# Arderiel
+
+- Arderiel** was a Champion of [[Sune]] from the town of [[Skull Crag]] in the mid-to-late 14 century [[Marking the years|DR]].
+
+1. Description
+Arderiel was a polite male [[half-elf]] with pale skin and long blonde hair. He was a devoted follower of his goddess, a talented [[fighter]], and a capable [[3-Mechanics/CLI/classes/wizard|mage]].
+
+1. Possessions
+The half-elf champion was armed with a [[Longsword|long sword]] and a [[Longbow|composite longbow]]. He was protected by an [[Elven chainmail|elfin chain]] and a [[helmet]].
+
+1. Relationships
+Arderiel was a trusted companion of [[Kallithrea Starbrow]], a daughter of the Roadwarden [[Arelin Starbrow]].
+
+1. History
+In the early [[1360 DR|1360s DR]], when Arderiel was 27 winters old, Arelin Starbrow perished in a treacherous monster ambush on the [[High Road (Cormyr)|High Road]]. Her set of [[Item enchantment|enchanted]] arms – the symbol of the office, were lost to the monsters. Subsequently, Kallithrea Starbrow was tasked by her father in the recovery of the *[[Shield]] of the Roadwarden* in her stead, Kallithrea sent Arderiel, who was to join a group of caravan guards in the arms' recovery.
+
+The search of the *Shield of the Roadwarden* led the group to an [[ogre]] cave village in the [[Storm Horns]]. Arderiel witnessed image of Arelin Starbrow in a crystal ball, alive and well, and he immediately rushed to what he thought was the Roadwarden. The woman he found looked like the hero but in reality was just a trick of the mastermind behind the ogre and ogre magi alliance, a [[3-Mechanics/CLI/bestiary/fiend/fiend]]ish [[rakshasa]] who claimed the *Shield of the Roadwarden*. A second rakshasa joined the fray, but both were slain by the adventurers who claimed the enchanted item and returned it to Kallithrea Starbrow.

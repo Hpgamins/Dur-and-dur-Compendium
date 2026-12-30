@@ -1,0 +1,20 @@
+---
+title: "Belinda Heavensbow"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Belinda_Heavensbow"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Belinda Heavensbow
+
+- Belinda Heavensbow** was a former member of [[Silverymoon]]'s [[Knights in Silver]] in the late 15th century [[Marking the years|DR]].
+
+1. Relationships
+She was the best friend of [[Aleina Brightlance]].
+
+1. History
+Belinda enrolled in the Knights in Silver together with Aleina. They rose through the ranks together until Belinda quit in order to help her father in their archers' shop. They remained friends however.
+
+In [[1485 DR]], Belinda was the first to welcome Aleina back to the city, after believing her dead at the fall of [[Sundabar]]. Aleina explained all her adventures to her friend, including her sexual relations with the reborn [[Wulfgar]].

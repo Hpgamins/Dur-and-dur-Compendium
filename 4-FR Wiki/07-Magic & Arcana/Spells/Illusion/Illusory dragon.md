@@ -1,0 +1,18 @@
+---
+title: "Illusory dragon"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Illusory_dragon"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Illusory dragon
+
+- Illusory dragon*** was a powerful [[spell]] that created an [[illusion]] of a [[3-Mechanics/CLI/bestiary/dragon/dragon]].
+
+1. Effects
+This spell created an illusion of a massive dragon. The illusion was life-like and creatures who saw the dragon were wracked with fear. The illusion was also capable of using a breath weapon that inflicted terrible damage. During casting, the caster chose which type of breath weapon the dragon used: acid, fire, lightning, necrotic, or poison. The caster was able to move the illusion up to  in any direction. Magical and non-magical attacks had no effect on the illusion, and it was immune to damage from spells. 
+
+1. Components
+Although this spell required only a [[Somatic component|somatic]] component, the caster had to draw shadow material from [[Shadowfell]] to cast it successfully.

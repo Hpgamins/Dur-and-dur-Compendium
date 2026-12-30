@@ -1,0 +1,21 @@
+---
+title: "Gretchen Titchwillow"
+category: Rangers & Druids
+source_url: "https://forgottenrealms.fandom.com/wiki/Gretchen_Titchwillow"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rangers-and-druids
+---
+# Gretchen Titchwillow
+
+- Gretchen Titchwillow** was a wandering [[halfling]] [[druid]] in the late 15 century [[Marking the years|DR]].
+
+1. Personality
+Gretchen had a love for the tranquility of nature, and a dislike for busy cities.
+
+1. Abilities
+A capable druid, Gretchen could *[[wild shape]]* into a number of animal forms, including [[badger]], [[mouse]], [[owl]], and tortoise.
+
+1. History
+Gretchen found her vocation as a druid in a grove of [[willow]] trees near [[Waterdeep]]. She visited often, content to enjoy the silence of the woods. One day, the willow trees began speaking to her. They took her under their boughs, telling her stories and teaching her many willow-secrets over the course of a full year. At year's end she was given a huge gem that allowed her to commune with the willows always, and was sent off to wander under the wise guidance of the trees. Eventually she was tasked with traveling to the city of [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Baldur's Gate]] to put down an evil presence and plant a willow tree.

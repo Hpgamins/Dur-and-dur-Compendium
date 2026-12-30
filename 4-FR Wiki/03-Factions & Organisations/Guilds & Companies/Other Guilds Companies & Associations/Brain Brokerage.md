@@ -1,0 +1,15 @@
+---
+title: "Brain Brokerage"
+category: Organizations
+source_url: "https://forgottenrealms.fandom.com/wiki/Brain_Brokerage"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - organizations
+---
+# Brain Brokerage
+
+The **Brain Brokerage** was located on the edge of the southwestern-most section of the [[Ring Caverns (Oryndoll)|Ring Caverns]] of [[Oryndoll]]. The [[Mind flayer]] merchants of the consortium often specialized in acquiring rare brains from willing merchants of other races.
+
+1. Activites
+It was common for the brain brokerage to organize caravans to other Underdark cities with the purpose of getting access to rare brains. Caravans traveled to [[Guallidurth]], [[Ooltul]], [[Sloopdilmonpolop]], [[Sshamath]], and [[Zokir]].

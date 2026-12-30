@@ -1,0 +1,23 @@
+---
+title: "Cold fire"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Cold_fire"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Cold fire
+
+- Cold fire*** was a [[divine magic]] spell available to priests of [[Auril]], the Frostmaiden. It could temporarily change hot flames into cold, or damage a cold-sensitive creature.
+
+1. Effects
+This spell could be used on normal or magical fires of size up to a 20 ft (6.1 m) cube. The target had to be within 30 ft (9.1 m) of the caster and the spell lasted for two minutes. Higher level casters could extend this range and duration. The hot fire was immediately transformed into blue and white flames that radiated cold and inflicted cold damage on creatures that came into contact with them. The targeted flames had to be relatively permanent&mdash;*cold fire* would work on a small *[[wall of fire]]* but not on the instantaneous burst of a *[[fireball]]*, for example.
+
+If a creature that was vulnerable to cold was the target of *cold fire*, this spell did cold damage to that creature (instantaneously, like a *fireball*, but only targeting one creature). Higher level casters could cause more damage. If the creature managed to resist the magic of this spell, it took half the normal damage. If the creature was not especially sensitive to cold, then this spell had no effect.
+
+1. Components
+This spell required verbal and somatic components as well as the use of the caster's [[holy symbol]] or [[divine focus]].
+
+1. History
+This spell was believed to be recorded in a holy book of Auril called *[[Revelations of the Icedawn]]* and was only granted to her clerical and druidic followers.

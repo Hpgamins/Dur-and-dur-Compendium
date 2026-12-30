@@ -1,0 +1,30 @@
+---
+title: "Dymondheart"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Dymondheart"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Dymondheart
+
+- Dymondheart*** was the [[Nentyarch]]'s sword. On , he bestowed it upon the Nentyar huntress [[Elowen]].
+
+1. Description
+- Dymondheart* was a sword made of a single block of gleaming wood. It appeared as if darkly oiled, with the wooden grain running with the length of the blade. When it was swung, the air whistled as it parted.
+
+1. Powers
+The sword's edge was hard to dull. Against some demons, the blade strobed green, causing their hide to erupt in green flame by simply brushing them. Against greater demons, their skin peeled itself back on contact.
+The blade had defensive powers as well, being able to prevent attacks with a flash of light, but such things caused it to expend its charge. but it could regain its charge by being exposed to sunlight.
+The blade also had the power to launch rays of powerful radiance like that of the sun, down to the ability to annihilate vampires.
+
+For a wielder with some knowledge of history, fluency in the elven language, and fair skill at arms, Dymondheart could also progress differently, showing other powers.
+
+1. History
+- Dymondheart*  grew fully formed out of the trees in [[The Close]]. This was a gift from the green powers, gods of the wild, a signal of favor and approval. The blade was passed down from Nentyarch to Nentyarch, being instrumental in keeping the Nar fiends beneath [[Dun-Tharos]] sealed. At some point, one Nentyarch lost it in the ruins beneath; the Nentyarch in  had recovered the sword in his youth, almost at the cost of his own life.
+In , the Nentyarch gave the sword to [[Elowen]] before sending her to accompany [[Marrec]] and [[Araluen]] in their quest against the [[Rotting Man]].
+
+1. Notable Owners
+- [[Nentyarch]]
+- [[Elowen]]

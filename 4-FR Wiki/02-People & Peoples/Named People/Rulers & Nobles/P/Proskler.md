@@ -1,0 +1,15 @@
+---
+title: "Proskler"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Proskler"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Proskler
+
+- Proskler** () was a member of the [[Cult of the Howling Hatred]] in [[Mulmaster]].
+
+1. History
+In [[1491 DR]], while posing as a strange adept of [[Talos]], Proskler helped the relatives of Maude Kron to devise a plot against Cloak [[Nelvon deJun]] by kidnapping his younger brother, [[Larch deJun]]. They seized him at a great party in the [[Astrid Saj]] villa and took him to a nearby tower to enact a revenge rite. In truth, Proskler wanted to summon some [[hippogriff]]s from the [[Elemental Plane of Air]], using the lives of all present at the rite. Eventually, an adventuring party hired by Nelvon foiled his plan and Proskler died.

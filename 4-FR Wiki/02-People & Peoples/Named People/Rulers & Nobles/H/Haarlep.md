@@ -1,0 +1,28 @@
+---
+title: "Haarlep"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Haarlep"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Haarlep
+
+- Haarlep** was an [[Succubus|incubus]] at the House of Hope in the [[Nine Hells]], in service to [[Raphael]] the [[cambion]].
+
+1. Description
+Haarlep was an incubus shapeshifted to resemble Raphael, Master of the House of Hope. However, instead of being a perfect copy of Raphael's true form, he was noticeably younger. As befitting his kind, Haarlep was a lascivious and seductive creature, using charm and guile to get his way. Even Raphael, who was highly charismatic himself, could not hide or deny anything from him. However, when charisma failed, he had no qualms about resorting to lethal violence.
+
+He dressed in a skimpy [[leather]], spike-studded getup that bared most of his red skin. The leather harness around his chest was inscribed with glowing red [[Infernal language|Infernal]] runes. He was able to take male and female forms.
+
+1. Relationships
+Haarlep was the personal incubus of Raphael, and his lover. He satisfied both Raphael's ego by taking his form and his carnal urges by laying with him. However, Haarlep was actually sent to Raphael by Raphael's father [[Mephistopheles]], and his true loyalties may have belonged with the [[archdevil]] rather than his son. Mephistopheles tasked Haarlep with distracting Raphael from some unknown task. According to Haarlep, Raphael was a rather unsatisfying lover.
+
+As Raphael's lover and Mephistopheles's subordinate, Haarlep was nominally on the side of both devils. He acted as a guardian of sorts for the *[[Orphic Hammer]]*, a powerful [[artifact]] that remained in Raphael's possession.
+
+1. Activities
+Haarlep was instructed by the archdevil Mephistopheles to keep his son, Raphael, distracted. In order to achieve this, the incubus used their wiles and shapeshifting abilities to turn his new master's arrogance against him.
+
+1. Powers
+If engaged, Haarlep summoned [[imp]]s to fight alongside him and used his charm to turn friend against foe.

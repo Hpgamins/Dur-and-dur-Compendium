@@ -1,0 +1,24 @@
+---
+title: "Robe of gentle repose"
+category: Items & Artifacts
+source_url: "https://forgottenrealms.fandom.com/wiki/Robe_of_gentle_repose"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - items-and-artifacts
+---
+# Robe of gentle repose
+
+A ***robe of gentle repose*** was a garment that when worn would halt the decomposition process. This was especially valued by [[3-Mechanics/CLI/bestiary/undead/undead]] who wished to maintain the appearance of still being a living creature.
+
+1. Description
+The *robe of gentle repose* was an unassuming garment. It appeared as an open-fronted robe of light green.
+
+1. Powers
+Especially prized by [[3-Mechanics/CLI/bestiary/undead/undead]] who wished to masquerade as living creatures or simply did not want their bodies to decay, the robe could halt all decay and decomposition of a creature's corporeal form whilst worn, operating in much the same fashion as a permanent *[[gentle repose]]* spell.
+
+1. History
+Around [[1372 DR]], an example of this item had come into the hands of the [[lich]] [[Umaerh]]. Thanks to the robe he could still pass for a healthy male [[drow]] while he resided in [[Irae T'sarran]]'s [[Undying Temple]].
+
+1. Notable Owners
+- [[Umaerh]]

@@ -1,0 +1,22 @@
+---
+title: "Regenerate"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Regenerate"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Regenerate
+
+- Regenerate***, also known as ***regeneration***, was a [[conjuration]] or [[necromancy]] spell that could reattach or regrow severed body parts. The reverse of this spell, ***wither***, shriveled a body part to dust.
+
+1. Effect
+The caster had to successfully touch the subject for this spell to work. The subject had to be alive (neither dead nor [[3-Mechanics/CLI/bestiary/undead/undead]]) for this spell to have any effect. Any severed appendages, including severed heads of multiheaded creatures, could be reattached by means of this spell. The process only took one minute if the body parts were placed back in their original positions touching the live body. If the parts were not available or too damaged, the live body would regrow the missing members, but it took longer. The conjuration version of this spell took less than half an hour to regenerate missing parts, the necromantic version could take up to an an hour longer than that. Bones and missing or damaged organs would also grow back.
+
+As a side effect, the conjuration version of this spell also performed an enhanced version of *[[cure critical wounds]]*.
+
+When the necromantic version was cast in reverse, it caused the touched limb, bone, or organ to shrivel with necrosis and cease to function, turning to dust and falling off in less than an hour.
+
+1. Components
+The priest's [[holy symbol]] or [[divine focus]] was required, along with verbal and somatic components, to cast this spell. The necromantic version also required [[holy water]] for *regenerate* and unholy water for *wither*. The [[Arcane magic|arcane]] version of this spell required a [[lizard]] that had the ability to regrow severed limbs. The lizard was killed during casting.

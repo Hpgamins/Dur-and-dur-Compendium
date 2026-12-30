@@ -1,0 +1,12 @@
+---
+title: "Ziplocbagration"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Ziplocbagration"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Ziplocbagration
+
+- Ziplocbagration** was a bishop from the nation of [[Inter Mierionydd]] in the [[Whamite Isles]]. Along with the archbishop [[Bucket (archbishop)|Bucket]], Ziplocbagration represented Inter Mierionydd in a series of wild conflicts between various nations and pirates of the Whamite Isles

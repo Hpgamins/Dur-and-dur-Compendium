@@ -1,0 +1,33 @@
+---
+title: "Arch Hold"
+category: Buildings
+source_url: "https://forgottenrealms.fandom.com/wiki/Arch_Hold"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - buildings
+---
+# Arch Hold
+
+> [!infobox|right]+
+> # Arch Hold
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Stronghold |
+
+- Arch Hold** was a stronghold in [[Archendale]] that was a part of [[White Ford]]'s defensive system.
+
+1. Name
+Arch Hold was named for its strategic position, overseeing the dark and perilous [[Arch Wood]].
+
+1. Location
+It stood close to the western edge of Arch Wood and bordered White Ford's [[Wolfwall]].
+
+1. Structure
+Arch Hold comprised a ring-shaped stone wall with a protective ditch. It had a dug-out sleeping quarters for the members of the one or two  [[Archenriders|Rides]] (sixty members each) garrisoned in White Ford and the Archenriders patrolling [[Archendale]].
+
+Its elevated location afforded a commanding view of the whole Wolfwall encircling White Ford and linking Arch Hold with the other local stronghold, Beacon Tor.
+
+1. Defenses
+Around [[1370 DR]], the stronghold possessed some [[ballista]] emplacements scattered along its walls. Arch Hold's arsenal had giant [[crossbow]] used by the garrison to target the edge of Arch Wood. The [[bolt]]s were often treated with [[pitch]] and ignited to be used as [[fire arrows]].

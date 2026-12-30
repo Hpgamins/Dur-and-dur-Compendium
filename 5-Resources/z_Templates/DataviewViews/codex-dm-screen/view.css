@@ -1,0 +1,114 @@
+.codex-reference {
+  container-type: inline-size;
+  color: var(--text-normal);
+  font-size: max(17px, var(--font-text-size));
+  line-height: 1.6;
+  --codex-ref-accent: var(--interactive-accent);
+}
+.codex-reference .codex-ref-caption {
+  color: var(--text-muted);
+  font-size: .69em;
+  font-weight: 650;
+  letter-spacing: .09em;
+  margin: 8px 0 12px;
+}
+.codex-reference .codex-ref-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0;
+  margin-bottom: 24px;
+}
+.codex-reference button.codex-ref-tab {
+  height: auto;
+  min-height: 40px;
+  padding: 6px 0;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: .94em;
+  font-weight: 550;
+  cursor: pointer;
+}
+.codex-reference button.codex-ref-tab.is-active {
+  border-bottom-color: var(--codex-ref-accent);
+  color: var(--text-normal);
+  font-weight: 750;
+}
+.codex-reference button:is(:hover, :focus-visible) { color: var(--text-normal); }
+.codex-reference button:focus-visible { outline: 2px solid var(--codex-ref-accent); outline-offset: 3px; }
+.codex-reference .codex-ref-full-layout {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+.codex-reference .codex-ref-rule-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border-right: 1px solid var(--background-modifier-border);
+  padding-right: 16px;
+}
+.codex-reference button.codex-ref-rule-button {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 34px;
+  white-space: normal;
+  text-align: left;
+  padding: 5px 8px;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: .87em;
+  line-height: 1.45;
+  font-weight: 450;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.codex-reference button.codex-ref-rule-button.is-active {
+  border-left-color: var(--codex-ref-accent);
+  color: var(--text-normal);
+  font-weight: 700;
+}
+.codex-reference .codex-ref-rule-select-wrap { display: none; }
+.codex-reference .codex-ref-rule-text { min-width: 0; max-width: 76ch; }
+.codex-reference .codex-ref-rule-text h2 { margin: 0 0 18px; font-size: 1.5em; line-height: 1.3; }
+.codex-reference .codex-ref-rule-text h3 { margin: 26px 0 10px; font-size: 1.15em; line-height: 1.4; }
+.codex-reference .codex-ref-rule-text :is(h4,h5,h6) { margin: 20px 0 8px; font-size: 1em; line-height: 1.4; }
+.codex-reference .codex-ref-rule-text p { margin: 0 0 16px; }
+.codex-reference .codex-ref-rule-text li { margin: 5px 0; }
+.codex-reference .codex-ref-rule-source { margin: 20px 0 26px; font-size: .77em; color: var(--text-muted); }
+.codex-reference .codex-ref-rule-source p { margin: 0; }
+.codex-reference table { width: 100%; font-size: inherit; border-collapse: collapse; }
+.codex-reference :is(th,td) { border: 0; border-bottom: 1px solid var(--background-modifier-border); text-align: left; vertical-align: top; padding: 12px 14px; line-height: 1.55; }
+.codex-reference thead th { font-size: .76em; text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted); }
+.codex-reference tbody tr:nth-child(even) { background: var(--background-secondary); }
+.codex-reference-quick { font-size: max(16px, var(--font-text-size)); }
+.codex-reference-quick .codex-ref-tabs { gap: 0 14px; margin-bottom: 14px; }
+.codex-reference-quick .codex-ref-tab { font-size: .85em; min-height: 36px; }
+.codex-reference .codex-ref-quick-table tbody th { width: 25%; font-weight: 650; }
+.codex-reference .codex-ref-quick-table :is(th,td) { padding: 9px 10px; overflow-wrap: normal; word-break: normal; }
+.codex-reference .codex-ref-quick-table p { margin: 0; }
+.codex-reference .codex-ref-quick-table strong { font-weight: 750; }
+@container (max-width: 710px) {
+  .codex-reference .codex-ref-full-layout { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .codex-reference .codex-ref-rule-nav { display: none; }
+  .codex-reference .codex-ref-rule-select-wrap { display: flex; align-items: center; gap: 12px; }
+  .codex-reference .codex-ref-rule-select-wrap label { color: var(--text-muted); font-size: .85em; }
+  .codex-reference .codex-ref-rule-select { width: 100%; height: auto; min-height: 38px; font-size: .95em; padding: 6px 10px; }
+}
+@container (max-width: 360px) {
+  .codex-reference-quick .codex-ref-tabs { gap: 0 12px; }
+  .codex-reference .codex-ref-quick-table :is(th,td) { padding: 8px 6px; }
+  .codex-reference .codex-ref-quick-table tbody th { width: 29%; }
+}

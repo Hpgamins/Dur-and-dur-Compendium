@@ -1,0 +1,20 @@
+---
+title: "Rampage Stunk"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Rampage_Stunk"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Rampage Stunk
+
+- Rampage Stunk** was a wealthy [[Waterdeep|Waterdavian]] merchant with a bad reputation.  Most of his hirelings were thugs and he even employed a [[werewolf]] in his service.  Stunk made much of his money by lending to old noblemen and then foreclosing on their mansions when they couldn't repay him.	 
+
+1. History
+Stunk married into nobility.  He decided that the existing family tomb wasn't grand enough so he purchased several adjacent plots in the [[Waterdeep-City of the Dead|City of the Dead]] with the intention of razing the old tombs so he could build his own on the site.  Unfortunately for Stunk, one of the old tombs was the final resting place of Lord [[Dorgar Adarbrent|Dorgar Adarbrent's]] long dead fiancee.	 
+
+Dorgar used a spellbook belonging to his dead cousin to cause the dead to rise nightly and haunt Stunk's mansion.  The hauntings became more and more intense and were finally ended by a young wizard named [[Gustin Bone]] and his friend [[Sophraea Carver]].  On the night the dead were finally sent back to their tombs, Stunk became lost in the City of the Dead and was found the next morning by Gustin and Sophraea.  The experience aged Stunk many years and drove him insane.	 
+
+1. Appearance
+Stunk was a very large man.  After his close encounters with Waterdeep's ghosts he lost much of his weight and aged many years.

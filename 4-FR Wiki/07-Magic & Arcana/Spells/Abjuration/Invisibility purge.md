@@ -1,0 +1,20 @@
+---
+title: "Invisibility purge"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Invisibility_purge"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Invisibility purge
+
+- Invisibility purge*** was an [[Abjuration]] spell that disabled invisibility effects within a small area.
+
+1. Effects
+Invisible objects and creatures that entered the protected area immediately became visible. If the cause of their invisibility was still in effect, they would return to invisibility upon leaving the protected area. While inside the area, spells, potions, and natural abilities for turning invisible simply failed to function at all. *Invisibility purge* did not have any effect on creatures that were naturally invisible or had no visible form. Creatures already invisible inside the area before the spell was cast were also not affected unless they turned visible and then tried to turn invisible again, or exited the area and then re-entered.
+
+The area of effect for this spell was a  square. This spell could be cast cooperatively by multiple priests, in which case an additional square per priest could be protected, plus the duration increased with each additional caster.
+
+1. Components
+In addition to [[Verbal component|verbal]] [[Somatic component|somatic]] components, casting this spell required a [[Material component|material]] component in the form of a small (no bigger than  in diameter) [[silver]] [[mirror]].

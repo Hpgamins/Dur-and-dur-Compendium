@@ -1,0 +1,42 @@
+---
+title: "Narbeth"
+category: Planes
+source_url: "https://forgottenrealms.fandom.com/wiki/Narbeth"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - planes
+---
+# Narbeth
+
+> [!infobox|right]+
+> # Narbeth
+> ###### Details
+> | | |
+> |---|---|
+> | **Type** | Realm |
+> | **Region** | [[Shalhoond]], [[Hordelands]] |
+> | **Government** | Monarchy |
+> | **Ruler** | Aumanas Raryndur in [[1370 DR]] |
+> | **Races** | Gold elves |
+> | **Demonym** | Narbathan |
+
+- Narbeth** was a realm of [[Sun elf|gold elves]] that occupied the northeast edge of the [[Shalhoond]] in southern [[Hordelands|Taan]] *circa* the [[1370 DR|Year of the Tankard, 1370 DR]].
+
+1. Geography
+Narbeth claimed the edge of the Shalhoond forest east of [[Khopet-Dag]] (aka the Spiderhaunt Peaks)
+
+1. Government
+This realm was a kingdom long ruled by House Raryndur. As of 1370 DR, the ruler was Great King Aumanas Raryndur.
+
+1. Trade
+The elves of Narbeth had very little contact with the world outside their borders, except when protecting those borders.
+
+1. Society
+The Narbathans were not as haughty as most of their high elf kin. Although somewhat reclusive, they had a broader sense of humor and were content in their idyllic home. Their favorite pursuit was hunting on foot in the forest, often led by the Great King. They made (and enjoyed) a strong [[wine]] from berries found in the forest.
+
+1. History
+The throne of Narbeth was held by House Raryndur for millennia. As of 1372 DR, there were no other serious contenders for the throne since a conflict with House Oumryn resulted in the apparent elimination of the Oumryndar sometime in the distant past.
+
+1. Rumors & Legends
+Because of the speed at which they can move through the forest in pursuit of prey, some [[Category-Sages|sage]]s claim the people of Narbeth can *[[Dimension door]]* at will. The abundance of monsters in the Shalhoond, coupled with the Narbathan love of hunting, has led to rumors of [[deepspawn]] inhabiting the forest and the conjecture that the Narbathans put them there in order to have an endless supply of game.

@@ -1,0 +1,18 @@
+---
+title: "Hiro Masaru"
+category: Rulers & Nobles
+source_url: "https://forgottenrealms.fandom.com/wiki/Hiro_Masaru"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - rulers-and-nobles
+---
+# Hiro Masaru
+
+- Hiro Masaru** was a [[samurai]] retainer of the [[Niwa clan]] and shugo-matadai of Kuda in [[Kozakura]] in [[1357 DR]].
+
+1. Activities
+Hiro lived in [[Kuda]] where he had his office. He took care of affairs when [[Niwa Onshi]] was away.
+
+1. Personality
+Hiro was efficient but bored. He hoped for a war or a revolt in order to show his valor.

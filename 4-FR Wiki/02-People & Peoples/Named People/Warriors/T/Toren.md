@@ -1,0 +1,17 @@
+---
+title: "Toren"
+category: Warriors
+source_url: "https://forgottenrealms.fandom.com/wiki/Toren"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - warriors
+---
+# Toren
+
+- Toren** was a [[half-orc]] [[fighter]] and a member of the [[Zhentarim]]. He was a high-ranking member of the [[Zhentarim|Zhent]] occupation army in [[Daggerdale]] in [[1369 DR]].
+
+1. History
+Toren was a brutal half-orc fighter in command of part of the Zhent army in [[Dagger Falls]]. During the kidnapping of [[Randal Morn]], he had many skirmished with the adventures recruited to free the dale's rightful heir.
+ 
+At last, in the final battle against the resistance fighters, Toren and some of his men refused to accept defeat and retreated into a tavern., There they fought to the last man against Morn's forces.

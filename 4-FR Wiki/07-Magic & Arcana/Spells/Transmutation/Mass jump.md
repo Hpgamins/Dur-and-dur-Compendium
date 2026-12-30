@@ -1,0 +1,21 @@
+---
+title: "Mass jump"
+category: Spells
+source_url: "https://forgottenrealms.fandom.com/wiki/Mass_jump"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - spells
+---
+# Mass jump
+
+- Mass jump*** was an [[Arcane magic|arcane]]/[[Divine magic|divine]] [[Transmutation|alteration]] or [[transmutation]] spell that gave a group of creatures the ability to leap great distances for a short time.
+
+1. Effects
+All creatures within 10 ft (3 m) of the caster received this ability when *mass jump* was cast. For the next few minutes, they could leap 30 ft (9.1 m) straight up or forward in a low arc. Backward jumps were limited to 10 ft (3 m). Landing safely or grabbing onto something was the responsibility of the jumper.
+
+1. Components
+In addition to verbal and somatic components, this spell required the hind leg of a grasshopper to be broken at the time of casting.
+
+1. History
+This spell was associated with the pirates roaming the [[Sea of Fallen Stars]] where they used it in boarding actions, jumping from ship to ship before they were close enough to grapple and heave to, giving the element of surprise against those that hadn't seen the maneuver before.

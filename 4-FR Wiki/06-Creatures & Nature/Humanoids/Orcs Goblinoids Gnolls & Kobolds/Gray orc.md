@@ -1,0 +1,62 @@
+---
+title: "Gray orc"
+category: Humanoids
+source_url: "https://forgottenrealms.fandom.com/wiki/Gray_orc"
+attribution: "Forgotten Realms Wiki (forgottenrealms.fandom.com), CC BY-SA 3.0"
+tags:
+  - forgotten-realms
+  - orcs
+---
+# Gray orc
+
+- Gray orcs** were more civilized [[Orc|orcs]] than others who lived in the [[Moonsea]] and [[Hordelands]].
+
+1. Description
+Gray orc males were typically  in height and  in weight, while females were typically  in height and  in weight.
+
+They were rather hairy, with long "manes" of black bristles on their head, shoulders, and back. They had wolfish ears, and their faces were somewhat less porcine than those of [[mountain orc]]s, though they retained the tusks and were still obviously orcish.
+
+In coloring, gray orcs typically had red, orange, or yellow eyes, black hair, and gray skin with mottled patches of darker or lighter shades on the chest and flanks. Unlike mountain orcs, they typically wore more "civilized" clothing, normally in shades of black, brown, blue, and other dark colors.
+
+1. Personality
+Gray orcs were just as savage and barbaric as mountain orcs, but lacked the drive to conquer and enslave of their northern kin. They preferred to trust their hearts and instincts over logic, and were likely to react suddenly and irrationally to events. Given the opportunity to attack a hated rival, a gray orc would not hesitate even if that same rival had defeated them countless times before. Even so, gray orcs were noted to be calmer and more collected than mountain orcs.
+
+1. Abilities
+Gray orcs were strong and fast. Due to their long strides they were capable of rapidly covering significant distances on foot.  
+
+Like other orcs, gray orcs possessed [[darkvision]], but were also sensitive to bright light. And they had a keen sense of smell.
+
+1. Combat
+Gray orcs preferred to wear light armor in combat, as it allowed them to fight relatively unencumbered and to use their speed in battle. Their warriors typically trained as [[fighter]]s, [[barbarian]]s, and occasionally [[ranger]]s.
+
+Gray orcs were skilled with the [[longbow]] and [[greataxe]], as they began training with these weapons in childhood. Gray orcs considered the axe a holy weapon, and a gray orc spent considerable time maintaining his axe, constantly repairing even minor fractures and dents. Their axes were often garishly adorned with tokens of beads, feathers, gems and even small body parts taken from their fallen enemies. Most gray orcs kept a tally of enemies killed with their axe, either by making a notch in the handle or inscribing their target's name on the axe head. 
+
+1. Society
+As nomads, gray orcs established migratory routes that took them across the remote and desolate parts of northeast [[4-FR Wiki/01-World/Settlements/Cities & Metropolises/Faerûn|Faerûn]], traveling between their favorite campsites and caves. Their nomadic travels were seasonal, though they also moved whenever resources in an area ran out. Gray orc tribes were found throughout [[Damara]], the Moonsea, [[Rashemen]], [[Thesk]], [[Vaasa]], [[the Vast]], and the nearby Hordelands.
+
+Gray orcs lived in small tribes of normally at least thirty and up to fifty individuals, led by a single individual, the chieftain, whose main duty was determining when the tribe attacked a target. The position of chieftain was, in reality, a temporary title, as chieftains were often killed before long. 
+
+The [[cleric]]s of a gray orc tribe were the true source of power. The high priest, often a female, was the true leader of the tribe and often retained this title for many years. Gray orcs were zealous and the words of the clerics were tribal law. Some clerics were known to train as [[divine champion]]s or [[Divine disciple]]s if they lived long enough.
+
+Gray orcs were suspicious and untrusting of anyone outside of their tribe, including orcs of other tribes. They often assumed that another tribe was better off and would attack it to steal resources; moreover, their clerics typically viewed any cleric from another tribe as a heretic (despite the fact that both tribes usually worshiped the same deities in the same manner). Gray orcs had no specific hatred for any other species, instead hating all other equally; with the exception of [[kobold]]s and [[goblin]]s, who they sometimes enslaved, and [[ogre]]s, whose strength they admired.
+
+Tribes were known to keep small families of beasts such as [[Giant weasel|dire weasel]], [[dire wolverine]], [[dire boar]], [[owlbear]], and various sorts of vermin a guardians. Taking care of these animals was held as a responsibility of the tribe as a whole. They did not keep anything overly dangerous, since they had learned that keeping an overly dangerous pet was a good way to get their tribe eaten.
+
+   1. Language
+Gray orcs spoke a more verbally complex variation of [[Orc language|Orcish]], similar enough to the common form that anyone who spoke Orcish could understand it. However, many words, inflections, and pronunciations varied wildly between tribes and learning the idiosyncrasies of each tribe normally took a few days to learn. Grey orcs were not, however, literate, nor were they fond of learning new languages. The clerics would at least speak [[Common]] in order to interrogate captives, and potentially [[Giant language|Giant]] and [[Goblin language|Goblin]] in order to converse with potential allies.
+
+   1. Magic
+Most spellcasters among gray orcs were [[Divine magic|divine spellcasters]]. [[Arcane magic|Arcane spellcasters]] were rare, and gray orc [[druid]]s even rarer. During the [[Orcgate Wars]], gray orc clerics had access to many powerful and unique spells; the most potent of these [[magic]]s being their ability to directly call down [[avatar]]s of their [[deity|deities]]. Knowledge of this magic was lost with their defeat, as a result gray orc clerics used more common clerical spells.  
+
+Gray orc spellcasters crafted potions and scrolls for themselves or for the benefit of their tribe. Most magical items found in the possession of gray orcs were most likely stolen or looted.
+
+   1. Religion
+Gray orcs acknowledged [[Gruumsh]] as the most powerful and leader of their deities, but unlike other orcs, gray orcs didn't feel the need to focus their worship solely on Gruumsh. They instead worshiped all the [[Orc pantheon|orc deities]] equally. They often worshiped whichever deity suited their interests and personality, although most gray orcs of a given tribe would worship the same deity.
+
+1. History
+Gray orcs first came to [[Toril]] in the year [[1081 DR]], when the Theurgist Adept [[Thayd]] opened a portal to another world, a savage one dominated by fanatically religious orcish empires. Thayd was executed soon after he opened the portal, before he told anyone else on Toril of its location, and it thus lay dormant for five years until the orcs discovered it in [[1076 DR]] and began to migrate through. They promptly attacked both [[Mulhorand]] and [[Unther]], beginning a six-year conflict that was later named the [[Orcgate Wars]].
+
+The initial attack rapidly escalated into a devastating war, as orcish warriors slew thousands and the orcish clerics wielded new and powerful spells.
+
+Two years after the Battle of the Gods (in [[1069 DR]]), the remaining Mulhorandi and Untheric forces and deities banded together to defeat the orcish hordes so thoroughly that the gray orcs had yet to recover hundreds of years later. Instead they fragmented into hundreds of small tribes, whose constant infighting barred them from regaining their lost power.
+
